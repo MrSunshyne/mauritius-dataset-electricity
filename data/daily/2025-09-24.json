@@ -1,8 +1,8 @@
 {
   "date": "2025-09-24",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-03T09:00:32.774Z",
-  "outageCount": 6,
+  "generated": "2026-12-03T16:06:03.377Z",
+  "outageCount": 7,
   "outages": [
     {
       "date": "Le mercredi 24 septembre 2025 de  08:45:00 à  17:00:00",
@@ -35,13 +35,23 @@
       "id": "be7d9cb7b19d414c38ef6806a5471cd0"
     },
     {
+      "date": "Le mercredi 24 septembre 2025 de 08:30 à 15:00:00",
+      "locality": "POINTE AUX PIMENTS",
+      "localitySlug": "pointe-aux-piments",
+      "streets": "LES ABONNES DE POINTE AUX PIMENTS DANS LES ENVIRONS DE MASS DISCOUNT, CAMP SIPION, MORC BUHORA, MORC HARMONY, MORC AGNIS, MUSLIM ROAD, SOCIAL WELFARE CENTRE ET LA CHAPELLE ROAD.",
+      "district": "pamplemousses",
+      "from": "2025-09-24T04:30:00.000Z",
+      "to": "2025-09-24T11:00:00.000Z",
+      "id": "a0cd90bfeb16058ac49cca311bf5b744"
+    },
+    {
       "date": "Le mercredi 24 septembre 2025 de  00:00:00 à  15:00:00",
       "locality": "GRAND GAUBE",
       "localitySlug": "grand-gaube",
       "streets": "ARYA MANDIR RD ET DANS LES ALENTOURS DE CIMETIERE",
       "district": "rivieredurempart",
       "from": "2025-09-23T20:00:00.000Z",
-      "to": "2025-09-23T11:00:00.000Z",
+      "to": "2025-09-24T11:00:00.000Z",
       "id": "0b675b29a12712a6a75dd5b3481741ee"
     },
     {
