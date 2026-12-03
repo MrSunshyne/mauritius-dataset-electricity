@@ -2,11 +2,18 @@
   "slug": "goodlands",
   "name": "GOODLANDS",
   "district": "rivieredurempart",
-  "generated": "2026-12-03T16:06:03.460Z",
-  "outageCount": 159,
+  "generated": "2026-12-03T16:06:49.691Z",
+  "outageCount": 160,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-11-28",
+  "lastOutage": "2026-12-04",
   "outages": [
+    {
+      "date": "Le vendredi 4 décembre 2026 de  09:00:00 à  14:00:00",
+      "streets": "REGION GOODLANDS, DANS LES PERIMETRES DE CWA RESERVOIR ROAD, MORCELLEMENT UNATH ET TRAFFIC LIGHT BYPASS DE GOODLANDS.",
+      "from": "2026-12-04T05:00:00.000Z",
+      "to": "2026-12-04T10:00:00.000Z",
+      "id": "4d5dbb1c73f4df3d3e637ba11109a0ce"
+    },
     {
       "date": "Le samedi 28 novembre 2026 de 08:30:00 à 12:00:00",
       "streets": "REGION DE GOODLANDS DANS LES PERIMETRES DE LA BANQUE MCB, BANK ROAD ET ROUTE ROYALE",

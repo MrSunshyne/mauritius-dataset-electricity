@@ -2,11 +2,18 @@
   "slug": "rodrigues",
   "name": "RODRIGUES",
   "district": "rodrigues",
-  "generated": "2026-12-03T16:06:03.504Z",
-  "outageCount": 298,
+  "generated": "2026-12-03T16:06:49.747Z",
+  "outageCount": 299,
   "firstOutage": "2022-03-15",
-  "lastOutage": "2026-11-13",
+  "lastOutage": "2026-12-03",
   "outages": [
+    {
+      "date": "Le jeudi 3 décembre 2026 de  08:30:00 à  15:00:00",
+      "streets": "Creve Coeur et Roseaux",
+      "from": "2026-12-03T04:30:00.000Z",
+      "to": "2026-12-03T11:00:00.000Z",
+      "id": "a82c895dedcab40072cccd7f367576de"
+    },
     {
       "date": "Le vendredi 13 novembre 2026 de  08:00:00 à  15:30:00",
       "streets": "Grande Fourche Corail,Cascade Jean Louis,Plaine Corail,Anse Quitor & Dan Coco",

@@ -2,11 +2,18 @@
   "slug": "saint-paul",
   "name": "SAINT PAUL",
   "district": "plainewilhems",
-  "generated": "2026-12-03T16:06:03.508Z",
-  "outageCount": 47,
+  "generated": "2026-12-03T16:06:49.750Z",
+  "outageCount": 48,
   "firstOutage": "2022-04-28",
-  "lastOutage": "2026-10-16",
+  "lastOutage": "2026-12-07",
   "outages": [
+    {
+      "date": "Le lundi 7 décembre 2026 de  08:30:00 à  17:00:00",
+      "streets": "ADMIRALTY & COMMUNICATION CENTRE",
+      "from": "2026-12-07T04:30:00.000Z",
+      "to": "2026-12-07T13:00:00.000Z",
+      "id": "3e9b45c7a62cf836e3f04e014a665259"
+    },
     {
       "date": "Le vendredi 16 octobre 2026 de  09:00:00 à  11:30:00",
       "streets": "Pandit Jawaharlall Nehru Avenue, Une partie de Clairfond Phoenix, Juggroo Lane, Edgard Quirin Road, Barry Road, Impasse Goomany, Morc Noel",

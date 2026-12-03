@@ -2,11 +2,18 @@
   "slug": "plaine-des-papayes",
   "name": "PLAINE DES PAPAYES",
   "district": "pamplemousses",
-  "generated": "2026-12-03T16:06:03.491Z",
-  "outageCount": 47,
+  "generated": "2026-12-03T16:06:49.731Z",
+  "outageCount": 48,
   "firstOutage": "2022-05-22",
-  "lastOutage": "2026-10-07",
+  "lastOutage": "2026-12-06",
   "outages": [
+    {
+      "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  16:00:00",
+      "streets": "MORC VRS PL DES PAPAYES, BOIS MANGUES ET UNE PARTIE DE MORC ST ANDRE",
+      "from": "2026-12-06T04:30:00.000Z",
+      "to": "2026-12-06T12:00:00.000Z",
+      "id": "465efa1a48bb6beb1aeb3f42438db895"
+    },
     {
       "date": "Le mercredi 7 octobre 2026 de  18:45:00 à  23:00:00",
       "streets": "BOIS MANGUES : RESERVOIR ROAD, MIDDLE ROAD, RAMGOOLAM ROAD ET LES ALENTOURS.",

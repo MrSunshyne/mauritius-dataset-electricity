@@ -2,11 +2,25 @@
   "slug": "quatre-bornes",
   "name": "QUATRE-BORNES",
   "district": "plainewilhems",
-  "generated": "2026-12-03T16:06:03.497Z",
-  "outageCount": 423,
+  "generated": "2026-12-03T16:06:49.738Z",
+  "outageCount": 425,
   "firstOutage": "2022-04-01",
-  "lastOutage": "2026-11-14",
+  "lastOutage": "2026-12-03",
   "outages": [
+    {
+      "date": "Le jeudi 3 décembre 2026 de  16:00:00 à  18:00:00",
+      "streets": "RES. PERE LAVAL, AVE FARQUAR, EN PARTIE AVE C.ANTELME, EN PARTIE AVE OLLIER, TOMBEAU LANE ET LES ENVIRONS",
+      "from": "2026-12-03T12:00:00.000Z",
+      "to": "2026-12-03T14:00:00.000Z",
+      "id": "38a148dd32a3ddf48951f27e1d205e35"
+    },
+    {
+      "date": "Le jeudi 3 décembre 2026 de  09:00:00 à  17:30:00",
+      "streets": "CELICOURT ANTELME, SWIMMING POOL PAVILLON, OLLIER, CONTE DE LÍSLE, HITCHCOCK, OXFORD, CAMBRIDGE, ET LES ENVIRONS VIRGIL NAZ",
+      "from": "2026-12-03T05:00:00.000Z",
+      "to": "2026-12-03T13:30:00.000Z",
+      "id": "c26f014bc8978258e5b0eb9773d278ce"
+    },
     {
       "date": "Le samedi 14 novembre 2026 de  09:00:00 à  11:00:00",
       "streets": "ANTELME, MURRAY, VICTORIA, DÉPINAY, APPT CORALIA, AUMEERALLY, HENNESSY, BELLE ROSE AVENUE",

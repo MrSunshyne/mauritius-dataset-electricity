@@ -2,11 +2,25 @@
   "slug": "trou-aux-biches",
   "name": "TROU AUX BICHES",
   "district": "pamplemousses",
-  "generated": "2026-12-03T16:06:03.515Z",
-  "outageCount": 73,
+  "generated": "2026-12-03T16:06:49.760Z",
+  "outageCount": 75,
   "firstOutage": "2022-04-10",
-  "lastOutage": "2026-11-15",
+  "lastOutage": "2026-12-05",
   "outages": [
+    {
+      "date": "Le samedi 5 décembre 2026 de  09:00:00 à  15:30:00",
+      "streets": "MORC JUBHOO TROU AUX BICHES",
+      "from": "2026-12-05T05:00:00.000Z",
+      "to": "2026-12-05T11:30:00.000Z",
+      "id": "61a0200e9ffccbd3a02b0e73a45af355"
+    },
+    {
+      "date": "Le jeudi 3 décembre 2026 de  09:00:00 à  15:30:00",
+      "streets": "DANS LES ENVIRONS DE MORC JUBHOO",
+      "from": "2026-12-03T05:00:00.000Z",
+      "to": "2026-12-03T11:30:00.000Z",
+      "id": "a8062edcc28b89b92fe2f4536615ff8d"
+    },
     {
       "date": "Le dimanche 15 novembre 2026 de  22:15:00 à  23:15:00",
       "streets": "MORC RAMDANEE,PTE AUX BICHES,TRIO RD,PTE AUX PIMENTS",

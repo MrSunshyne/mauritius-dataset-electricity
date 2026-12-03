@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Indian/Mauritius",
+  "generated": "2026-12-03T16:06:49.632Z",
+  "outageCount": 2,
+  "outages": [
+    {
+      "date": "Le lundi 7 décembre 2026 de  08:30:00 à  17:00:00",
+      "locality": "SAINT PAUL",
+      "localitySlug": "saint-paul",
+      "streets": "ADMIRALTY & COMMUNICATION CENTRE",
+      "district": "plainewilhems",
+      "from": "2026-12-07T04:30:00.000Z",
+      "to": "2026-12-07T13:00:00.000Z",
+      "id": "3e9b45c7a62cf836e3f04e014a665259"
+    },
+    {
+      "date": "Le lundi 7 décembre 2026 de  09:00:00 à  15:00:00",
+      "locality": "FOREST SIDE",
+      "localitySlug": "forest-side",
+      "streets": "Camp Bombaye and Cite St Luc",
+      "district": "plainewilhems",
+      "from": "2026-12-07T05:00:00.000Z",
+      "to": "2026-12-07T11:00:00.000Z",
+      "id": "2a78173881e3f526493a85ea748a3eaa"
+    }
+  ]
+}

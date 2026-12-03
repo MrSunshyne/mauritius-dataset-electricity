@@ -2,11 +2,18 @@
   "slug": "forest-side",
   "name": "FOREST SIDE",
   "district": "plainewilhems",
-  "generated": "2026-12-03T16:06:03.459Z",
-  "outageCount": 113,
+  "generated": "2026-12-03T16:06:49.690Z",
+  "outageCount": 114,
   "firstOutage": "2022-07-03",
-  "lastOutage": "2026-11-13",
+  "lastOutage": "2026-12-07",
   "outages": [
+    {
+      "date": "Le lundi 7 décembre 2026 de  09:00:00 à  15:00:00",
+      "streets": "Camp Bombaye and Cite St Luc",
+      "from": "2026-12-07T05:00:00.000Z",
+      "to": "2026-12-07T11:00:00.000Z",
+      "id": "2a78173881e3f526493a85ea748a3eaa"
+    },
     {
       "date": "Le vendredi 13 novembre 2026 de  09:00:00 à  13:00:00",
       "streets": "Part of Cite Atlee",

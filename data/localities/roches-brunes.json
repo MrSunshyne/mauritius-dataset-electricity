@@ -2,11 +2,18 @@
   "slug": "roches-brunes",
   "name": "ROCHES BRUNES",
   "district": "plainewilhems",
-  "generated": "2026-12-03T16:06:03.504Z",
-  "outageCount": 49,
+  "generated": "2026-12-03T16:06:49.746Z",
+  "outageCount": 50,
   "firstOutage": "2022-10-01",
-  "lastOutage": "2026-11-06",
+  "lastOutage": "2026-12-03",
   "outages": [
+    {
+      "date": "Le jeudi 3 décembre 2026 de  15:00:00 à  16:30:00",
+      "streets": ": SCILLA LANE -MAURICE RAFFRAY ROCHES BRUNES",
+      "from": "2026-12-03T11:00:00.000Z",
+      "to": "2026-12-03T12:30:00.000Z",
+      "id": "d803423b50da5fd8bd4709e098f5f138"
+    },
     {
       "date": "Le vendredi 6 novembre 2026 de  15:30:00 à  17:30:00",
       "streets": "EN PARTIE AVE ROCHES BRUNES, AVE MERE THERESA, ESPRIT DELMONT, DEPLEVITZ, MORC ROCHES BRUNES, AVE FRANCETTE, AVE PIGEOT ET LES ENVIRONS",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T16:06:03.520Z",
+  "generated": "2026-12-03T16:06:49.766Z",
   "description": "All outages grouped by locality",
   "localityCount": 459,
   "localities": [
@@ -583,10 +583,10 @@
       "slug": "bon-acceuil",
       "name": "BON  ACCEUIL",
       "district": "flacq",
-      "outageCount": 16,
+      "outageCount": 17,
       "file": "bon-acceuil.json",
       "firstOutage": "2022-03-29",
-      "lastOutage": "2026-06-21"
+      "lastOutage": "2026-12-03"
     },
     {
       "slug": "bonne-mere",
@@ -1519,10 +1519,10 @@
       "slug": "forest-side",
       "name": "FOREST SIDE",
       "district": "plainewilhems",
-      "outageCount": 113,
+      "outageCount": 114,
       "file": "forest-side.json",
       "firstOutage": "2022-07-03",
-      "lastOutage": "2026-11-13"
+      "lastOutage": "2026-12-07"
     },
     {
       "slug": "fuel-village",
@@ -1564,10 +1564,10 @@
       "slug": "goodlands",
       "name": "GOODLANDS",
       "district": "rivieredurempart",
-      "outageCount": 159,
+      "outageCount": 160,
       "file": "goodlands.json",
       "firstOutage": "2022-03-27",
-      "lastOutage": "2026-11-28"
+      "lastOutage": "2026-12-04"
     },
     {
       "slug": "grand-bassin",
@@ -1609,10 +1609,10 @@
       "slug": "grand-gaube",
       "name": "GRAND GAUBE",
       "district": "rivieredurempart",
-      "outageCount": 81,
+      "outageCount": 82,
       "file": "grand-gaube.json",
       "firstOutage": "2022-06-11",
-      "lastOutage": "2026-10-22"
+      "lastOutage": "2026-12-04"
     },
     {
       "slug": "grand-la-fouche-corail",
@@ -2347,10 +2347,10 @@
       "slug": "mesnil",
       "name": "MESNIL",
       "district": "plainewilhems",
-      "outageCount": 12,
+      "outageCount": 13,
       "file": "mesnil.json",
       "firstOutage": "2022-08-10",
-      "lastOutage": "2026-09-18"
+      "lastOutage": "2026-12-06"
     },
     {
       "slug": "midlands",
@@ -2923,10 +2923,10 @@
       "slug": "plaine-des-papayes",
       "name": "PLAINE DES PAPAYES",
       "district": "pamplemousses",
-      "outageCount": 47,
+      "outageCount": 48,
       "file": "plaine-des-papayes.json",
       "firstOutage": "2022-05-22",
-      "lastOutage": "2026-10-07"
+      "lastOutage": "2026-12-06"
     },
     {
       "slug": "plaine-des-roches",
@@ -3175,10 +3175,10 @@
       "slug": "quatre-bornes",
       "name": "QUATRE-BORNES",
       "district": "plainewilhems",
-      "outageCount": 423,
+      "outageCount": 425,
       "file": "quatre-bornes.json",
       "firstOutage": "2022-04-01",
-      "lastOutage": "2026-11-14"
+      "lastOutage": "2026-12-03"
     },
     {
       "slug": "quatre-carreaux",
@@ -3436,10 +3436,10 @@
       "slug": "riviere-noire",
       "name": "RIVIERE NOIRE",
       "district": "blackriver",
-      "outageCount": 58,
+      "outageCount": 59,
       "file": "riviere-noire.json",
       "firstOutage": "2022-06-03",
-      "lastOutage": "2026-11-06"
+      "lastOutage": "2026-12-03"
     },
     {
       "slug": "roche-bois",
@@ -3472,10 +3472,10 @@
       "slug": "roches-brunes",
       "name": "ROCHES BRUNES",
       "district": "plainewilhems",
-      "outageCount": 49,
+      "outageCount": 50,
       "file": "roches-brunes.json",
       "firstOutage": "2022-10-01",
-      "lastOutage": "2026-11-06"
+      "lastOutage": "2026-12-03"
     },
     {
       "slug": "roches-noires",
@@ -3490,10 +3490,10 @@
       "slug": "rodrigues",
       "name": "RODRIGUES",
       "district": "rodrigues",
-      "outageCount": 298,
+      "outageCount": 299,
       "file": "rodrigues.json",
       "firstOutage": "2022-03-15",
-      "lastOutage": "2026-11-13"
+      "lastOutage": "2026-12-03"
     },
     {
       "slug": "rose-belle",
@@ -3616,10 +3616,10 @@
       "slug": "saint-paul",
       "name": "SAINT PAUL",
       "district": "plainewilhems",
-      "outageCount": 47,
+      "outageCount": 48,
       "file": "saint-paul.json",
       "firstOutage": "2022-04-28",
-      "lastOutage": "2026-10-16"
+      "lastOutage": "2026-12-07"
     },
     {
       "slug": "saint-pierre",
@@ -3922,10 +3922,10 @@
       "slug": "trou-aux-biches",
       "name": "TROU AUX BICHES",
       "district": "pamplemousses",
-      "outageCount": 73,
+      "outageCount": 75,
       "file": "trou-aux-biches.json",
       "firstOutage": "2022-04-10",
-      "lastOutage": "2026-11-15"
+      "lastOutage": "2026-12-05"
     },
     {
       "slug": "trou-d-eau-douce",
@@ -4093,10 +4093,10 @@
       "slug": "vuillemin-qmilitaire",
       "name": "VUILLEMIN Q.MILITAIRE",
       "district": "moka",
-      "outageCount": 9,
+      "outageCount": 10,
       "file": "vuillemin-qmilitaire.json",
       "firstOutage": "2022-05-22",
-      "lastOutage": "2026-11-13"
+      "lastOutage": "2026-12-06"
     },
     {
       "slug": "wolmar",

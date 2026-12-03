@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Indian/Mauritius",
+  "generated": "2026-12-03T16:06:49.632Z",
+  "outageCount": 3,
+  "outages": [
+    {
+      "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  16:00:00",
+      "locality": "VUILLEMIN Q.MILITAIRE",
+      "localitySlug": "vuillemin-qmilitaire",
+      "streets": "Village Vuillemin, Daruty street, Farquar street, Ramdin Street ruelles avoisinantes",
+      "district": "moka",
+      "from": "2026-12-06T04:30:00.000Z",
+      "to": "2026-12-06T12:00:00.000Z",
+      "id": "d139cf7cdd7346adf218e4f36ba82188"
+    },
+    {
+      "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  16:00:00",
+      "locality": "PLAINE DES PAPAYES",
+      "localitySlug": "plaine-des-papayes",
+      "streets": "MORC VRS PL DES PAPAYES, BOIS MANGUES ET UNE PARTIE DE MORC ST ANDRE",
+      "district": "pamplemousses",
+      "from": "2026-12-06T04:30:00.000Z",
+      "to": "2026-12-06T12:00:00.000Z",
+      "id": "465efa1a48bb6beb1aeb3f42438db895"
+    },
+    {
+      "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  17:00:00",
+      "locality": "MESNIL",
+      "localitySlug": "mesnil",
+      "streets": ": Route Royale, Mesnil, Banarally Lane, Impasse Ramjaun, Rabindranath Tagore Avenue, Jheengoor Lane, Ally Lane, Sonah Lane, une partie de Parisot Branch Road, CTR Lane, Goolzar Lane, Ameerally Lane, Kullichurn Lane, Pitot Lane, Dhunny Lane 1, Dhunny Lane 2, et les environs",
+      "district": "plainewilhems",
+      "from": "2026-12-06T04:30:00.000Z",
+      "to": "2026-12-06T13:00:00.000Z",
+      "id": "66da15541b68b5b2379a8c51a33733af"
+    }
+  ]
+}

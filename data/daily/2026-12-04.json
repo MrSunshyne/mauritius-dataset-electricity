@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Indian/Mauritius",
+  "generated": "2026-12-03T16:06:49.632Z",
+  "outageCount": 2,
+  "outages": [
+    {
+      "date": "Le vendredi 4 décembre 2026 de  09:00:00 à  14:00:00",
+      "locality": "GOODLANDS",
+      "localitySlug": "goodlands",
+      "streets": "REGION GOODLANDS, DANS LES PERIMETRES DE CWA RESERVOIR ROAD, MORCELLEMENT UNATH ET TRAFFIC LIGHT BYPASS DE GOODLANDS.",
+      "district": "rivieredurempart",
+      "from": "2026-12-04T05:00:00.000Z",
+      "to": "2026-12-04T10:00:00.000Z",
+      "id": "4d5dbb1c73f4df3d3e637ba11109a0ce"
+    },
+    {
+      "date": "Le vendredi 4 décembre 2026 de  09:00:00 à  16:00:00",
+      "locality": "GRAND GAUBE",
+      "localitySlug": "grand-gaube",
+      "streets": "REGION GRAND GAUBE, RUE JOHN KENNEDY ET ROUTE ROYALE",
+      "district": "rivieredurempart",
+      "from": "2026-12-04T05:00:00.000Z",
+      "to": "2026-12-04T12:00:00.000Z",
+      "id": "4ad71824358944a580265ff2e590bd9b"
+    }
+  ]
+}

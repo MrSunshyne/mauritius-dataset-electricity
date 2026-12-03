@@ -1,9 +1,39 @@
 {
   "date": "2026-12-03",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-03T16:06:03.405Z",
-  "outageCount": 1,
+  "generated": "2026-12-03T16:06:49.632Z",
+  "outageCount": 8,
   "outages": [
+    {
+      "date": "Le jeudi 3 décembre 2026 de  11:00:00 à  12:00:00",
+      "locality": "RIVIERE NOIRE",
+      "localitySlug": "riviere-noire",
+      "streets": "Trois Bras,Matala.",
+      "district": "blackriver",
+      "from": "2026-12-03T07:00:00.000Z",
+      "to": "2026-12-03T08:00:00.000Z",
+      "id": "dc31b33e88f9b8bf6376c92873eb405c"
+    },
+    {
+      "date": "Le jeudi 3 decembre 2026 de 14:30  à  16:00:00",
+      "locality": "BON ACCEUIL",
+      "localitySlug": "bon-acceuil",
+      "streets": "GRANDE RETRAITE-BELVEDERE-BRISEE VERDIERE",
+      "district": "moka",
+      "from": "2026-12-03T10:30:00.000Z",
+      "to": "2026-12-03T12:00:00.000Z",
+      "id": "75481a02212e31fea8103e6ec4109848"
+    },
+    {
+      "date": "Le jeudi 3 décembre 2026 de  09:00:00 à  15:30:00",
+      "locality": "TROU AUX BICHES",
+      "localitySlug": "trou-aux-biches",
+      "streets": "DANS LES ENVIRONS DE MORC JUBHOO",
+      "district": "pamplemousses",
+      "from": "2026-12-03T05:00:00.000Z",
+      "to": "2026-12-03T11:30:00.000Z",
+      "id": "a8062edcc28b89b92fe2f4536615ff8d"
+    },
     {
       "date": "Le mardi 03 décembre 2026 de 08:30:00 à 15:00:00",
       "locality": "16EME MILE",
@@ -13,6 +43,46 @@
       "from": "2026-12-03T04:30:00.000Z",
       "to": "2026-12-03T11:00:00.000Z",
       "id": "bf910fff19b6f3ee0a950f2ae31216e8"
+    },
+    {
+      "date": "Le jeudi 3 décembre 2026 de  16:00:00 à  18:00:00",
+      "locality": "QUATRE-BORNES",
+      "localitySlug": "quatre-bornes",
+      "streets": "RES. PERE LAVAL, AVE FARQUAR, EN PARTIE AVE C.ANTELME, EN PARTIE AVE OLLIER, TOMBEAU LANE ET LES ENVIRONS",
+      "district": "plainewilhems",
+      "from": "2026-12-03T12:00:00.000Z",
+      "to": "2026-12-03T14:00:00.000Z",
+      "id": "38a148dd32a3ddf48951f27e1d205e35"
+    },
+    {
+      "date": "Le jeudi 3 décembre 2026 de  09:00:00 à  17:30:00",
+      "locality": "QUATRE-BORNES",
+      "localitySlug": "quatre-bornes",
+      "streets": "CELICOURT ANTELME, SWIMMING POOL PAVILLON, OLLIER, CONTE DE LÍSLE, HITCHCOCK, OXFORD, CAMBRIDGE, ET LES ENVIRONS VIRGIL NAZ",
+      "district": "plainewilhems",
+      "from": "2026-12-03T05:00:00.000Z",
+      "to": "2026-12-03T13:30:00.000Z",
+      "id": "c26f014bc8978258e5b0eb9773d278ce"
+    },
+    {
+      "date": "Le jeudi 3 décembre 2026 de  15:00:00 à  16:30:00",
+      "locality": "ROCHES BRUNES",
+      "localitySlug": "roches-brunes",
+      "streets": ": SCILLA LANE -MAURICE RAFFRAY ROCHES BRUNES",
+      "district": "plainewilhems",
+      "from": "2026-12-03T11:00:00.000Z",
+      "to": "2026-12-03T12:30:00.000Z",
+      "id": "d803423b50da5fd8bd4709e098f5f138"
+    },
+    {
+      "date": "Le jeudi 3 décembre 2026 de  08:30:00 à  15:00:00",
+      "locality": "RODRIGUES",
+      "localitySlug": "rodrigues",
+      "streets": "Creve Coeur et Roseaux",
+      "district": "rodrigues",
+      "from": "2026-12-03T04:30:00.000Z",
+      "to": "2026-12-03T11:00:00.000Z",
+      "id": "a82c895dedcab40072cccd7f367576de"
     }
   ]
 }

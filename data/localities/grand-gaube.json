@@ -2,11 +2,18 @@
   "slug": "grand-gaube",
   "name": "GRAND GAUBE",
   "district": "rivieredurempart",
-  "generated": "2026-12-03T16:06:03.461Z",
-  "outageCount": 81,
+  "generated": "2026-12-03T16:06:49.692Z",
+  "outageCount": 82,
   "firstOutage": "2022-06-11",
-  "lastOutage": "2026-10-22",
+  "lastOutage": "2026-12-04",
   "outages": [
+    {
+      "date": "Le vendredi 4 décembre 2026 de  09:00:00 à  16:00:00",
+      "streets": "REGION GRAND GAUBE, RUE JOHN KENNEDY ET ROUTE ROYALE",
+      "from": "2026-12-04T05:00:00.000Z",
+      "to": "2026-12-04T12:00:00.000Z",
+      "id": "4ad71824358944a580265ff2e590bd9b"
+    },
     {
       "date": "Le jeudi 22 octobre 2026 de  13:40:00 à  14:10:00",
       "streets": "ARYA MANDIR RD, QUARTIER DES LAURIERS ET LES ALENTOURS",
