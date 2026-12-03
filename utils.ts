@@ -63,25 +63,43 @@ function getMauritiusToday(): { now: Date; startOfDay: Date; endOfDay: Date } {
     return { now, startOfDay, endOfDay };
 }
 
-function parseDate(date: string, delimiter = 'from', tz = "+0400") {
-    if (date.length > 0) {
-        let processing: string[] = date.replace(/\s+/g, ' ').trim().split('à');
+const FRENCH_MONTHS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+const withoutAccents = (text: string) => text.normalize('NFD').replace(/\p{Diacritic}/gu, '');
 
-        const opt = {
-            locale: fr,
-        };
+/**
+ * CEB's dates are typed by hand, so the format drifts from "Le jeudi 3 décembre 2026 de
+ * 09:00:00 à 15:30:00". Seen: a month without its accent ("decembre") and a time without
+ * seconds ("14:30"). This brings those back to the usual format before parsing:
+ * months spelled with their accents, "1er" as "1", times as HH:mm:ss (also from "14h30"),
+ * and "a" or "-" between the two times read as "à".
+ */
+function normalizeOutageDate(date: string): string {
+    return date
+        .replace(/\s+/g, ' ')
+        .trim()
+        .replace(/\p{L}+/gu, (word) => FRENCH_MONTHS.find((m) => withoutAccents(m) === withoutAccents(word).toLowerCase()) ?? word)
+        .replace(/\b1er\b/i, '1')
+        .replace(/\b(\d{1,2}) ?[h:] ?(\d{2})(?::(\d{2}))?\b/g, (_, h, m, s) => `${h.padStart(2, '0')}:${m}:${s ?? '00'}`)
+        .replace(/(\d{2}:\d{2}:\d{2}) (?:à|a|-) (\d{2}:\d{2}:\d{2})/, '$1 à $2');
+}
 
-        const from = parse(processing[0].trim() + tz, "'Le' EEEE d MMMM yyyy 'de' HH:mm:ssxx", new Date(), opt)
-        const to = parse(processing[1].trim() + tz, 'HH:mm:ssxx', from, opt)
+/**
+ * Start and end of an outage from CEB's date text. `null` when the text can't be read as a date,
+ * so one badly typed row can't stop the rest from being saved.
+ */
+function parseOutageDate(date: string, tz = "+0400"): { from: Date; to: Date } | null {
+    const [day, end] = normalizeOutageDate(date).split(' à ');
+    if (!day || !end) return null;
 
-        if (delimiter === 'from') {
-            return from
-        } else {
-            return to
-        }
-    } else {
-        return date
-    }
+    // The end time is read with the full day text too: parsing it alone against `from` took the
+    // calendar day from the machine's timezone, so on UTC runners an outage starting before
+    // 04:00 Mauritius time ended the day before it started.
+    const format = "'Le' EEEE d MMMM yyyy 'de' HH:mm:ssxx";
+    const opt = { locale: fr };
+    const from = parse(day + tz, format, new Date(), opt);
+    const to = parse(day.replace(/\d{2}:\d{2}:\d{2}$/, end) + tz, format, new Date(), opt);
+    if (Number.isNaN(from.getTime()) || Number.isNaN(to.getTime())) return null;
+    return { from, to };
 }
 
 /**
@@ -145,18 +163,22 @@ export const extractFromSource = (data: Record<string, string>): InputData => {
             };
         });
 
-        dataset[element] = currentDistrict.map(item => {
-            const from = parseDate(item.date, 'from');
-            const to = parseDate(item.date, 'to');
-            const fromISO = from instanceof Date ? from.toISOString() : '';
+        dataset[element] = currentDistrict.flatMap(item => {
+            // Rows without a date (CEB's empty rows) are kept as before; makeUniq drops them.
+            const dates = item.date ? parseOutageDate(item.date) : null;
+            if (item.date && !dates) {
+                console.warn(`::warning::Skipped an outage whose date can't be read: "${item.date}" (${element}, ${item.locality})`);
+                return [];
+            }
+            const fromISO = dates ? dates.from.toISOString() : '';
 
-            return {
+            return [{
                 ...item,
                 "from": fromISO,
-                "to": to instanceof Date ? to.toISOString() : '',
+                "to": dates ? dates.to.toISOString() : '',
                 "id": createHash('md5').update(JSON.stringify(item)).digest('hex'), // Legacy ID (unchanged for backwards compatibility)
                 "outageId": createHash('md5').update(`${element}-${item.locality}-${fromISO}`).digest('hex') // Stable ID based on district + locality + start time
-            }
+            }]
         })
     }
 
