@@ -2,11 +2,25 @@
   "slug": "phoenix",
   "name": "PHOENIX",
   "district": "plainewilhems",
-  "generated": "2026-12-04T12:00:24.900Z",
-  "outageCount": 128,
+  "generated": "2026-12-04T13:00:24.501Z",
+  "outageCount": 130,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-11-29",
+  "lastOutage": "2026-12-06",
   "outages": [
+    {
+      "date": "Le dimanche 6 décembre 2026 de  09:00:00 à  12:00:00",
+      "streets": "Part of Royal Road Castel, Galea Road Prayag lane and Constatin Lane",
+      "from": "2026-12-06T05:00:00.000Z",
+      "to": "2026-12-06T08:00:00.000Z",
+      "id": "38cb590e7e9c37e9efc8fd0e4bc4846b"
+    },
+    {
+      "date": "Le samedi 5 décembre 2026 de  09:00:00 à  14:00:00",
+      "streets": "Ave Bougainvilla, Morc Boucan",
+      "from": "2026-12-05T05:00:00.000Z",
+      "to": "2026-12-05T10:00:00.000Z",
+      "id": "9dcdc4c598573e6729bca2377465c770"
+    },
     {
       "date": "Le dimanche 29 novembre 2026 de 08:30:00 à 16:00:00",
       "streets": "une partie de Route St Paul, Koenig Lane 1, 2 et 3, Morc Chambor, Morc Soobratty, une partie Royal Road Phoenix, une partie Sawmil Lane et les environs",

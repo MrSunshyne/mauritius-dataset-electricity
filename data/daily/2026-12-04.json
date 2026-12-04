@@ -1,9 +1,19 @@
 {
   "date": "2026-12-04",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-04T12:00:24.719Z",
-  "outageCount": 2,
+  "generated": "2026-12-04T13:00:24.358Z",
+  "outageCount": 3,
   "outages": [
+    {
+      "date": "Le vendredi 4 décembre 2026 de  10:00:00 à  17:00:00",
+      "locality": "PLAINE DE GERSIGNY",
+      "localitySlug": "plaine-de-gersigny",
+      "streets": "Morc Pl De Gersigny",
+      "district": "flacq",
+      "from": "2026-12-04T06:00:00.000Z",
+      "to": "2026-12-04T13:00:00.000Z",
+      "id": "1556cb8bebf098cce882e866afde8378"
+    },
     {
       "date": "Le vendredi 4 décembre 2026 de  09:00:00 à  14:00:00",
       "locality": "GOODLANDS",

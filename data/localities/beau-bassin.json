@@ -2,11 +2,18 @@
   "slug": "beau-bassin",
   "name": "BEAU BASSIN",
   "district": "plainewilhems",
-  "generated": "2026-12-04T12:00:24.762Z",
-  "outageCount": 213,
+  "generated": "2026-12-04T13:00:24.396Z",
+  "outageCount": 214,
   "firstOutage": "2022-03-25",
-  "lastOutage": "2026-11-07",
+  "lastOutage": "2026-12-05",
   "outages": [
+    {
+      "date": "Le samedi 5 décembre 2026 de  08:30:00 à  14:00:00",
+      "streets": "ROYAL ROAD BEAU BASSIN, AVE P. BABOOLALL, AVE ROBERTSON, CITIZEN SPORT, ZUBEIR LIBRE SERVICE, LOTUS COMPLEXE LES ENVIRONS",
+      "from": "2026-12-05T04:30:00.000Z",
+      "to": "2026-12-05T10:00:00.000Z",
+      "id": "66174844e29b91473e42adf6e1a97fb2"
+    },
     {
       "date": "Le samedi 7 novembre 2026 de  10:15:00 à  10:45:00",
       "streets": "Rues Pope Henessy,Maingard,S.Bharati",

@@ -2,11 +2,18 @@
   "slug": "rodrigues",
   "name": "RODRIGUES",
   "district": "rodrigues",
-  "generated": "2026-12-04T12:00:24.937Z",
-  "outageCount": 299,
+  "generated": "2026-12-04T13:00:24.530Z",
+  "outageCount": 300,
   "firstOutage": "2022-03-15",
-  "lastOutage": "2026-12-03",
+  "lastOutage": "2026-12-05",
   "outages": [
+    {
+      "date": "Le samedi 5 décembre 2026 de  08:30:00 à  15:00:00",
+      "streets": "Quatre vents,Dans Samy,Tamarin,Anse Raffin.",
+      "from": "2026-12-05T04:30:00.000Z",
+      "to": "2026-12-05T11:00:00.000Z",
+      "id": "a44a7a8df3e832c401b93c7c93a396d9"
+    },
     {
       "date": "Le jeudi 3 décembre 2026 de  08:30:00 à  15:00:00",
       "streets": "Creve Coeur et Roseaux",

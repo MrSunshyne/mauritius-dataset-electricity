@@ -1,9 +1,29 @@
 {
   "date": "2026-12-06",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-04T12:00:24.719Z",
-  "outageCount": 3,
+  "generated": "2026-12-04T13:00:24.358Z",
+  "outageCount": 9,
   "outages": [
+    {
+      "date": "Le dimanche 6 décembre 2026 de  08:00:00 à  16:00:00",
+      "locality": "BEAU CHAMP FLACQ",
+      "localitySlug": "beau-champ-flacq",
+      "streets": "Beau Champ près du Mandiram, Incinérateur, Ernest Florent près du terrain de foot, CWA Beau Champ, La Nourice, MCML, CWA Trois Ilots , Trois Ilots Poultry et les régions avoisinant",
+      "district": "flacq",
+      "from": "2026-12-06T04:00:00.000Z",
+      "to": "2026-12-06T12:00:00.000Z",
+      "id": "2494b3fe9f9062e6cced2048fac95f9d"
+    },
+    {
+      "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  16:30:00",
+      "locality": "MAHEBOURG",
+      "localitySlug": "mahebourg",
+      "streets": "Mahebourg habitant dans le périmètre : Lapasse Street, Marianne Street, Delices Street, Flammand Street, Cent Gaulettes Street, Camizard Street, Champagne Street, Karan Lane, Bambous Street, Gourdin Street, Nyon Street, Suffren Street, Doolar Lane, Gopala Lane, Rue St Martin et une partie de la Route Royale Mahebourg",
+      "district": "grandport",
+      "from": "2026-12-06T04:30:00.000Z",
+      "to": "2026-12-06T12:30:00.000Z",
+      "id": "58952d5618ae210d1fe9f8543304931f"
+    },
     {
       "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  16:00:00",
       "locality": "VUILLEMIN Q.MILITAIRE",
@@ -13,6 +33,16 @@
       "from": "2026-12-06T04:30:00.000Z",
       "to": "2026-12-06T12:00:00.000Z",
       "id": "d139cf7cdd7346adf218e4f36ba82188"
+    },
+    {
+      "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  15:30:00",
+      "locality": "SAINT PIERRE",
+      "localitySlug": "saint-pierre",
+      "streets": "MTS MOKA, MORC MERRY TOWN, MORC MONTOCCHIO, OXFORD AVENUE, HELVETIA ET LES ENVIRONS.",
+      "district": "moka",
+      "from": "2026-12-06T04:30:00.000Z",
+      "to": "2026-12-06T11:30:00.000Z",
+      "id": "f11d7ff03b1af8ddae78c7ac8cb52d54"
     },
     {
       "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  16:00:00",
@@ -33,6 +63,36 @@
       "from": "2026-12-06T04:30:00.000Z",
       "to": "2026-12-06T13:00:00.000Z",
       "id": "66da15541b68b5b2379a8c51a33733af"
+    },
+    {
+      "date": "Le dimanche 6 décembre 2026 de  09:00:00 à  12:00:00",
+      "locality": "PHOENIX",
+      "localitySlug": "phoenix",
+      "streets": "Part of Royal Road Castel, Galea Road Prayag lane and Constatin Lane",
+      "district": "plainewilhems",
+      "from": "2026-12-06T05:00:00.000Z",
+      "to": "2026-12-06T08:00:00.000Z",
+      "id": "38cb590e7e9c37e9efc8fd0e4bc4846b"
+    },
+    {
+      "date": "Le dimanche 6 décembre 2026 de  14:00:00 à  15:00:00",
+      "locality": "QUATRE-BORNES",
+      "localitySlug": "quatre-bornes",
+      "streets": "BERTHAUD, OLLIER, ANTELME, RAJCOOMAR LANE, WESTERN BOUNDARY, NORTHERN BOUNDARY, NAZ, ROTIN I & II ET LES ENVIRONS",
+      "district": "plainewilhems",
+      "from": "2026-12-06T10:00:00.000Z",
+      "to": "2026-12-06T11:00:00.000Z",
+      "id": "8bbd53d43d2dcad97159da826c1a8621"
+    },
+    {
+      "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  09:30:00",
+      "locality": "QUATRE-BORNES",
+      "localitySlug": "quatre-bornes",
+      "streets": "BERTHAUD, OLLIER, ANTELME, RAJCOOMAR LANE, WESTERN BOUNDARY, NORTHERN BOUNDARY, NAZ, ROTIN I & II ET LES ENVIRONS",
+      "district": "plainewilhems",
+      "from": "2026-12-06T04:30:00.000Z",
+      "to": "2026-12-06T05:30:00.000Z",
+      "id": "a8f59906de64e8a794ee944ee501a3a8"
     }
   ]
 }

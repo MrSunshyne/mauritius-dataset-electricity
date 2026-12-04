@@ -1,9 +1,19 @@
 {
   "date": "2026-12-05",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-04T12:00:24.719Z",
-  "outageCount": 1,
+  "generated": "2026-12-04T13:00:24.358Z",
+  "outageCount": 6,
   "outages": [
+    {
+      "date": "Le samedi 5 décembre 2026 de  08:30:00 à  15:30:00",
+      "locality": "SAINT PIERRE",
+      "localitySlug": "saint-pierre",
+      "streets": "LA LAURA VILLAGE, ROSELYN COTTAGE, CWA LA LAURA, LVM, CHEMIN SERVIETTE ET LES ENVIRONS",
+      "district": "moka",
+      "from": "2026-12-05T04:30:00.000Z",
+      "to": "2026-12-05T11:30:00.000Z",
+      "id": "bb6c8cd2362307fefeaa8be1eae0ee0c"
+    },
     {
       "date": "Le samedi 5 décembre 2026 de  09:00:00 à  15:30:00",
       "locality": "TROU AUX BICHES",
@@ -13,6 +23,46 @@
       "from": "2026-12-05T05:00:00.000Z",
       "to": "2026-12-05T11:30:00.000Z",
       "id": "61a0200e9ffccbd3a02b0e73a45af355"
+    },
+    {
+      "date": "Le samedi 5 décembre 2026 de  09:00:00 à  14:00:00",
+      "locality": "PHOENIX",
+      "localitySlug": "phoenix",
+      "streets": "Ave Bougainvilla, Morc Boucan",
+      "district": "plainewilhems",
+      "from": "2026-12-05T05:00:00.000Z",
+      "to": "2026-12-05T10:00:00.000Z",
+      "id": "9dcdc4c598573e6729bca2377465c770"
+    },
+    {
+      "date": "Le samedi 5 décembre 2026 de  08:30:00 à  14:00:00",
+      "locality": "BEAU BASSIN",
+      "localitySlug": "beau-bassin",
+      "streets": "ROYAL ROAD BEAU BASSIN, AVE P. BABOOLALL, AVE ROBERTSON, CITIZEN SPORT, ZUBEIR LIBRE SERVICE, LOTUS COMPLEXE LES ENVIRONS",
+      "district": "plainewilhems",
+      "from": "2026-12-05T04:30:00.000Z",
+      "to": "2026-12-05T10:00:00.000Z",
+      "id": "66174844e29b91473e42adf6e1a97fb2"
+    },
+    {
+      "date": "Le samedi 5 décembre 2026 de  09:00:00 à  13:00:00",
+      "locality": "SAINTE CROIX",
+      "localitySlug": "sainte-croix",
+      "streets": "Dans les environs des Rues :  Allee Père Laval, Isodore Bouquet, Sainte Marie, Arpenteur et Sainte Croix Road",
+      "district": "portlouis",
+      "from": "2026-12-05T05:00:00.000Z",
+      "to": "2026-12-05T09:00:00.000Z",
+      "id": "427ed48a7bf5bc05c4f51cb7d2c73b8d"
+    },
+    {
+      "date": "Le samedi 5 décembre 2026 de  08:30:00 à  15:00:00",
+      "locality": "RODRIGUES",
+      "localitySlug": "rodrigues",
+      "streets": "Quatre vents,Dans Samy,Tamarin,Anse Raffin.",
+      "district": "rodrigues",
+      "from": "2026-12-05T04:30:00.000Z",
+      "to": "2026-12-05T11:00:00.000Z",
+      "id": "a44a7a8df3e832c401b93c7c93a396d9"
     }
   ]
 }

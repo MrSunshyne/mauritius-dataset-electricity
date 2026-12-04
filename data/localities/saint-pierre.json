@@ -2,11 +2,25 @@
   "slug": "saint-pierre",
   "name": "SAINT PIERRE",
   "district": "moka",
-  "generated": "2026-12-04T12:00:24.946Z",
-  "outageCount": 83,
+  "generated": "2026-12-04T13:00:24.538Z",
+  "outageCount": 85,
   "firstOutage": "2022-03-13",
-  "lastOutage": "2026-11-15",
+  "lastOutage": "2026-12-06",
   "outages": [
+    {
+      "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  15:30:00",
+      "streets": "MTS MOKA, MORC MERRY TOWN, MORC MONTOCCHIO, OXFORD AVENUE, HELVETIA ET LES ENVIRONS.",
+      "from": "2026-12-06T04:30:00.000Z",
+      "to": "2026-12-06T11:30:00.000Z",
+      "id": "f11d7ff03b1af8ddae78c7ac8cb52d54"
+    },
+    {
+      "date": "Le samedi 5 décembre 2026 de  08:30:00 à  15:30:00",
+      "streets": "LA LAURA VILLAGE, ROSELYN COTTAGE, CWA LA LAURA, LVM, CHEMIN SERVIETTE ET LES ENVIRONS",
+      "from": "2026-12-05T04:30:00.000Z",
+      "to": "2026-12-05T11:30:00.000Z",
+      "id": "bb6c8cd2362307fefeaa8be1eae0ee0c"
+    },
     {
       "date": "Le dimanche 15 novembre 2026 de  08:30:00 à  15:30:00",
       "streets": "CHA ST PIERRE, NICOLIERE RD ST PIERRE, HOUSING ESTATE, ST PIERRE VILLAGE, COMMERCIAL BUSINESS, MARKET ST PIERRE, PATISSERIE ESCOFFIER, MCB ST PIERRE, FARMERS CENTRE ET LES ENVIRONS",

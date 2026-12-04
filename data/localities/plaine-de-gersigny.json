@@ -2,11 +2,18 @@
   "slug": "plaine-de-gersigny",
   "name": "PLAINE DE GERSIGNY",
   "district": "flacq",
-  "generated": "2026-12-04T12:00:24.902Z",
-  "outageCount": 5,
+  "generated": "2026-12-04T13:00:24.503Z",
+  "outageCount": 6,
   "firstOutage": "2024-10-09",
-  "lastOutage": "2026-09-27",
+  "lastOutage": "2026-12-04",
   "outages": [
+    {
+      "date": "Le vendredi 4 décembre 2026 de  10:00:00 à  17:00:00",
+      "streets": "Morc Pl De Gersigny",
+      "from": "2026-12-04T06:00:00.000Z",
+      "to": "2026-12-04T13:00:00.000Z",
+      "id": "1556cb8bebf098cce882e866afde8378"
+    },
     {
       "date": "Le dimanche 27 septembre 2026 de  08:15:00 à  15:00:00",
       "streets": "Plaine De Gersigny et Flacq, dans le périmètre de Morc. VRS Plaines De Gersigny, SIMS, La Cure, CWA et Eagle Clinic.",

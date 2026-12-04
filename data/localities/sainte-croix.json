@@ -2,11 +2,18 @@
   "slug": "sainte-croix",
   "name": "SAINTE CROIX",
   "district": "portlouis",
-  "generated": "2026-12-04T12:00:24.947Z",
-  "outageCount": 104,
+  "generated": "2026-12-04T13:00:24.538Z",
+  "outageCount": 105,
   "firstOutage": "2022-04-26",
-  "lastOutage": "2026-11-17",
+  "lastOutage": "2026-12-05",
   "outages": [
+    {
+      "date": "Le samedi 5 décembre 2026 de  09:00:00 à  13:00:00",
+      "streets": "Dans les environs des Rues :  Allee Père Laval, Isodore Bouquet, Sainte Marie, Arpenteur et Sainte Croix Road",
+      "from": "2026-12-05T05:00:00.000Z",
+      "to": "2026-12-05T09:00:00.000Z",
+      "id": "427ed48a7bf5bc05c4f51cb7d2c73b8d"
+    },
     {
       "date": "Le mardi 17 novembre 2026 de  10:30:00 à  13:30:00",
       "streets": "Rue Ducray,Bazaar",

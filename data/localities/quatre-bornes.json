@@ -2,11 +2,25 @@
   "slug": "quatre-bornes",
   "name": "QUATRE-BORNES",
   "district": "plainewilhems",
-  "generated": "2026-12-04T12:00:24.919Z",
-  "outageCount": 425,
+  "generated": "2026-12-04T13:00:24.517Z",
+  "outageCount": 427,
   "firstOutage": "2022-04-01",
-  "lastOutage": "2026-12-03",
+  "lastOutage": "2026-12-06",
   "outages": [
+    {
+      "date": "Le dimanche 6 décembre 2026 de  14:00:00 à  15:00:00",
+      "streets": "BERTHAUD, OLLIER, ANTELME, RAJCOOMAR LANE, WESTERN BOUNDARY, NORTHERN BOUNDARY, NAZ, ROTIN I & II ET LES ENVIRONS",
+      "from": "2026-12-06T10:00:00.000Z",
+      "to": "2026-12-06T11:00:00.000Z",
+      "id": "8bbd53d43d2dcad97159da826c1a8621"
+    },
+    {
+      "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  09:30:00",
+      "streets": "BERTHAUD, OLLIER, ANTELME, RAJCOOMAR LANE, WESTERN BOUNDARY, NORTHERN BOUNDARY, NAZ, ROTIN I & II ET LES ENVIRONS",
+      "from": "2026-12-06T04:30:00.000Z",
+      "to": "2026-12-06T05:30:00.000Z",
+      "id": "a8f59906de64e8a794ee944ee501a3a8"
+    },
     {
       "date": "Le jeudi 3 décembre 2026 de  16:00:00 à  18:00:00",
       "streets": "RES. PERE LAVAL, AVE FARQUAR, EN PARTIE AVE C.ANTELME, EN PARTIE AVE OLLIER, TOMBEAU LANE ET LES ENVIRONS",

@@ -2,11 +2,18 @@
   "slug": "mahebourg",
   "name": "MAHEBOURG",
   "district": "grandport",
-  "generated": "2026-12-04T12:00:24.862Z",
-  "outageCount": 95,
+  "generated": "2026-12-04T13:00:24.473Z",
+  "outageCount": 96,
   "firstOutage": "2022-04-07",
-  "lastOutage": "2026-11-28",
+  "lastOutage": "2026-12-06",
   "outages": [
+    {
+      "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  16:30:00",
+      "streets": "Mahebourg habitant dans le périmètre : Lapasse Street, Marianne Street, Delices Street, Flammand Street, Cent Gaulettes Street, Camizard Street, Champagne Street, Karan Lane, Bambous Street, Gourdin Street, Nyon Street, Suffren Street, Doolar Lane, Gopala Lane, Rue St Martin et une partie de la Route Royale Mahebourg",
+      "from": "2026-12-06T04:30:00.000Z",
+      "to": "2026-12-06T12:30:00.000Z",
+      "id": "58952d5618ae210d1fe9f8543304931f"
+    },
     {
       "date": "Le samedi 28 novembre 2026 de 08:30:00 à 17:00:00",
       "streets": "Mahebourg habitant dans le périmètre et les rues suivantes : Rue Colony, Rue Maurice, Rue Bazaar, Rue De La Boulangerie, Rue Labourdonnais, Arya Samaj Street, Rue Hollandais, Rue De La Passe et une partie de la Rue Marianne Mahebourg",
