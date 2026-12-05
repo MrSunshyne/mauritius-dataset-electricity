@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-05T12:00:24.357Z",
-  "outageCount": 11,
+  "generated": "2026-12-05T13:00:23.114Z",
+  "outageCount": 12,
   "outages": [
     {
       "date": "Le samedi 5 décembre 2026 de  08:30:00 à  16:00:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-05T05:35:00.000Z",
       "to": "2026-12-05T07:40:00.000Z",
       "id": "17245ecbc769cf4bc1814ac9fb95f1b3"
+    },
+    {
+      "date": "Le samedi 5 décembre 2026 de  16:40:00 à  19:45:00",
+      "locality": "PAMPLEMOUSSES",
+      "localitySlug": "pamplemousses",
+      "streets": "MORC MAISON BLANCHE",
+      "district": "pamplemousses",
+      "from": "2026-12-05T12:40:00.000Z",
+      "to": "2026-12-05T15:45:00.000Z",
+      "id": "9bb1eae386b9ac3cc2f2e1ffff2e3e41"
     },
     {
       "date": "Le samedi 5 décembre 2026 de  09:00:00 à  14:00:00",
