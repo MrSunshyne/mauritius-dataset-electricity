@@ -2,11 +2,18 @@
   "slug": "vallee-des-pretres",
   "name": "VALLEE DES PRETRES",
   "district": "portlouis",
-  "generated": "2026-12-05T13:00:23.300Z",
-  "outageCount": 91,
+  "generated": "2026-12-05T14:00:25.568Z",
+  "outageCount": 92,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-11-03",
+  "lastOutage": "2026-12-05",
   "outages": [
+    {
+      "date": "Le samedi 5 décembre 2026 de  15:30:00 à  18:30:00",
+      "streets": "WHOLE OF VALEE DES PRETRES AND RESERVOIR LA CURE AND THE SURROUNDINGS.",
+      "from": "2026-12-05T11:30:00.000Z",
+      "to": "2026-12-05T14:30:00.000Z",
+      "id": "7685f6ba80a5aca19ac7f1e8bc2a277a"
+    },
     {
       "date": "Le mardi 3 novembre 2026 de  10:30:00 à  11:30:00",
       "streets": "CARO LALO VALLEY DES PRETE",

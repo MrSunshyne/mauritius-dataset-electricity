@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-05T13:00:23.114Z",
-  "outageCount": 12,
+  "generated": "2026-12-05T14:00:25.333Z",
+  "outageCount": 13,
   "outages": [
     {
       "date": "Le samedi 5 décembre 2026 de  08:30:00 à  16:00:00",
@@ -103,6 +103,16 @@
       "from": "2026-12-05T10:45:00.000Z",
       "to": "2026-12-05T12:45:00.000Z",
       "id": "624e979b8cc07709d60d885868c4086f"
+    },
+    {
+      "date": "Le samedi 5 décembre 2026 de  15:30:00 à  18:30:00",
+      "locality": "VALLEE DES PRETRES",
+      "localitySlug": "vallee-des-pretres",
+      "streets": "WHOLE OF VALEE DES PRETRES AND RESERVOIR LA CURE AND THE SURROUNDINGS.",
+      "district": "portlouis",
+      "from": "2026-12-05T11:30:00.000Z",
+      "to": "2026-12-05T14:30:00.000Z",
+      "id": "7685f6ba80a5aca19ac7f1e8bc2a277a"
     },
     {
       "date": "Le samedi 5 décembre 2026 de  11:00:00 à  16:00:00",
