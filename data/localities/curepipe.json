@@ -2,11 +2,18 @@
   "slug": "curepipe",
   "name": "CUREPIPE",
   "district": "plainewilhems",
-  "generated": "2026-12-05T07:00:25.174Z",
-  "outageCount": 249,
+  "generated": "2026-12-05T08:00:30.173Z",
+  "outageCount": 250,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-11-15",
+  "lastOutage": "2026-12-05",
   "outages": [
+    {
+      "date": "Le samedi 5 décembre 2026 de  11:30:00 à  12:45:00",
+      "streets": "LECLEZIO STREET ET LES ALENTOURS",
+      "from": "2026-12-05T07:30:00.000Z",
+      "to": "2026-12-05T08:45:00.000Z",
+      "id": "9bf6c39eb57e2ff5dd0144ba76afead3"
+    },
     {
       "date": "Le dimanche 15 novembre 2026 de  08:30:00 à  17:00:00",
       "streets": "UNE PARTIE DE SIR CHARLES LEES ST, MAUREL ST, BAISSAC ST, COMMERSON, RUE LA CROIX, DUPERRE ST, BOULLE ST, HENRI ST, VICTOR HUGO, FLAT ST ANTOINE, MORC SENNEVILLE, MORC DALAIS",

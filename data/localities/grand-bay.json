@@ -2,11 +2,18 @@
   "slug": "grand-bay",
   "name": "GRAND BAY",
   "district": "rivieredurempart",
-  "generated": "2026-12-05T07:00:25.191Z",
-  "outageCount": 135,
+  "generated": "2026-12-05T08:00:30.271Z",
+  "outageCount": 136,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-11-18",
+  "lastOutage": "2026-12-05",
   "outages": [
+    {
+      "date": "Le samedi 5 décembre 2026 de  11:00:00 à  15:00:00",
+      "streets": "CHEMIN 20 PIED ET DANS LES ALENTOURS DE AQUAMARINE VILLAGE",
+      "from": "2026-12-05T07:00:00.000Z",
+      "to": "2026-12-05T11:00:00.000Z",
+      "id": "6f9287ed9c05091f669e377a792fd508"
+    },
     {
       "date": "Le mercredi 18 novembre 2026 de  09:00:00 à  13:00:00",
       "streets": "COASTAL RD, POLICE STATION, TELECOM, CHA, SOTTISE ROAD, AVENUE GERANIUM, DISPENSARY AND MORC BOUCAN",

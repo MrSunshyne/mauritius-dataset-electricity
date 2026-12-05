@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-05T07:00:25.080Z",
-  "outageCount": 8,
+  "generated": "2026-12-05T08:00:30.103Z",
+  "outageCount": 10,
   "outages": [
     {
       "date": "Le samedi 5 décembre 2026 de  08:30:00 à  15:30:00",
@@ -65,6 +65,16 @@
       "id": "bac2950ea7f0447b92407b9dfb53debf"
     },
     {
+      "date": "Le samedi 5 décembre 2026 de  11:30:00 à  12:45:00",
+      "locality": "CUREPIPE",
+      "localitySlug": "curepipe",
+      "streets": "LECLEZIO STREET ET LES ALENTOURS",
+      "district": "plainewilhems",
+      "from": "2026-12-05T07:30:00.000Z",
+      "to": "2026-12-05T08:45:00.000Z",
+      "id": "9bf6c39eb57e2ff5dd0144ba76afead3"
+    },
+    {
       "date": "Le samedi 5 décembre 2026 de  09:00:00 à  13:00:00",
       "locality": "SAINTE CROIX",
       "localitySlug": "sainte-croix",
@@ -73,6 +83,16 @@
       "from": "2026-12-05T05:00:00.000Z",
       "to": "2026-12-05T09:00:00.000Z",
       "id": "427ed48a7bf5bc05c4f51cb7d2c73b8d"
+    },
+    {
+      "date": "Le samedi 5 décembre 2026 de  11:00:00 à  15:00:00",
+      "locality": "GRAND BAY",
+      "localitySlug": "grand-bay",
+      "streets": "CHEMIN 20 PIED ET DANS LES ALENTOURS DE AQUAMARINE VILLAGE",
+      "district": "rivieredurempart",
+      "from": "2026-12-05T07:00:00.000Z",
+      "to": "2026-12-05T11:00:00.000Z",
+      "id": "6f9287ed9c05091f669e377a792fd508"
     },
     {
       "date": "Le samedi 5 décembre 2026 de  08:30:00 à  15:00:00",
