@@ -2,11 +2,18 @@
   "slug": "roche-bois",
   "name": "ROCHE BOIS",
   "district": "portlouis",
-  "generated": "2026-12-05T10:00:42.659Z",
-  "outageCount": 43,
+  "generated": "2026-12-05T11:00:38.123Z",
+  "outageCount": 44,
   "firstOutage": "2022-04-30",
-  "lastOutage": "2026-11-15",
+  "lastOutage": "2026-12-05",
   "outages": [
+    {
+      "date": "Le samedi 5 décembre 2026 de  14:45:00 à  16:45:00",
+      "streets": "BAXIPEA 1,2, COCOTERIE",
+      "from": "2026-12-05T10:45:00.000Z",
+      "to": "2026-12-05T12:45:00.000Z",
+      "id": "624e979b8cc07709d60d885868c4086f"
+    },
     {
       "date": "Le dimanche 15 novembre 2026 de  08:30:00 à  15:00:00",
       "streets": "Dans les environs des Rues Cocoterie, Sainte Famille, Tamarin, Balisage et Karo Kalyptus",
