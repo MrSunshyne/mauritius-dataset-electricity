@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-04T22:50:39.975Z",
-  "outageCount": 6,
+  "generated": "2026-12-05T06:00:21.167Z",
+  "outageCount": 8,
   "outages": [
     {
       "date": "Le samedi 5 décembre 2026 de  08:30:00 à  15:30:00",
@@ -25,6 +25,16 @@
       "id": "61a0200e9ffccbd3a02b0e73a45af355"
     },
     {
+      "date": "Le samedi 5 décembre 2026 de  09:35:00 à  11:40:00",
+      "locality": "NOTRE DAME",
+      "localitySlug": "notre-dame",
+      "streets": "DANS LES ALENTOURS DE MOSQUE ET CITE NOTRE DAME",
+      "district": "pamplemousses",
+      "from": "2026-12-05T05:35:00.000Z",
+      "to": "2026-12-05T07:40:00.000Z",
+      "id": "17245ecbc769cf4bc1814ac9fb95f1b3"
+    },
+    {
       "date": "Le samedi 5 décembre 2026 de  09:00:00 à  14:00:00",
       "locality": "PHOENIX",
       "localitySlug": "phoenix",
@@ -43,6 +53,16 @@
       "from": "2026-12-05T04:30:00.000Z",
       "to": "2026-12-05T10:00:00.000Z",
       "id": "66174844e29b91473e42adf6e1a97fb2"
+    },
+    {
+      "date": "Le samedi 5 décembre 2026 de  10:00:00 à  13:00:00",
+      "locality": "BEAU BASSIN",
+      "localitySlug": "beau-bassin",
+      "streets": "POPE HENESSY ST ET DANS LES ALENTOURS DU RESTAURANT ROYAL CHOICE",
+      "district": "plainewilhems",
+      "from": "2026-12-05T06:00:00.000Z",
+      "to": "2026-12-05T09:00:00.000Z",
+      "id": "bac2950ea7f0447b92407b9dfb53debf"
     },
     {
       "date": "Le samedi 5 décembre 2026 de  09:00:00 à  13:00:00",

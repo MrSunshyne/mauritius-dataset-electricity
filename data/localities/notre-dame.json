@@ -2,11 +2,18 @@
   "slug": "notre-dame",
   "name": "NOTRE DAME",
   "district": "pamplemousses",
-  "generated": "2026-12-04T22:50:40.060Z",
-  "outageCount": 46,
+  "generated": "2026-12-05T06:00:21.246Z",
+  "outageCount": 47,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-11-13",
+  "lastOutage": "2026-12-05",
   "outages": [
+    {
+      "date": "Le samedi 5 décembre 2026 de  09:35:00 à  11:40:00",
+      "streets": "DANS LES ALENTOURS DE MOSQUE ET CITE NOTRE DAME",
+      "from": "2026-12-05T05:35:00.000Z",
+      "to": "2026-12-05T07:40:00.000Z",
+      "id": "17245ecbc769cf4bc1814ac9fb95f1b3"
+    },
     {
       "date": "Le vendredi 13 novembre 2026 de  16:00:00 à  20:00:00",
       "streets": "KING ROAD, OSMAN ROAD ET DANS ENVIRONS.",

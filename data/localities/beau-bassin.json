@@ -2,11 +2,18 @@
   "slug": "beau-bassin",
   "name": "BEAU BASSIN",
   "district": "plainewilhems",
-  "generated": "2026-12-04T22:50:40.000Z",
-  "outageCount": 214,
+  "generated": "2026-12-05T06:00:21.189Z",
+  "outageCount": 215,
   "firstOutage": "2022-03-25",
   "lastOutage": "2026-12-05",
   "outages": [
+    {
+      "date": "Le samedi 5 décembre 2026 de  10:00:00 à  13:00:00",
+      "streets": "POPE HENESSY ST ET DANS LES ALENTOURS DU RESTAURANT ROYAL CHOICE",
+      "from": "2026-12-05T06:00:00.000Z",
+      "to": "2026-12-05T09:00:00.000Z",
+      "id": "bac2950ea7f0447b92407b9dfb53debf"
+    },
     {
       "date": "Le samedi 5 décembre 2026 de  08:30:00 à  14:00:00",
       "streets": "ROYAL ROAD BEAU BASSIN, AVE P. BABOOLALL, AVE ROBERTSON, CITIZEN SPORT, ZUBEIR LIBRE SERVICE, LOTUS COMPLEXE LES ENVIRONS",
