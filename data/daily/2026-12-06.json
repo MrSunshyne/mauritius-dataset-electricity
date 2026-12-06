@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-06T07:00:21.822Z",
-  "outageCount": 14,
+  "generated": "2026-12-06T08:00:21.671Z",
+  "outageCount": 15,
   "outages": [
     {
       "date": "Le dimanche 6 décembre 2026 de  08:00:00 à  16:00:00",
@@ -133,6 +133,16 @@
       "from": "2026-12-06T09:30:00.000Z",
       "to": "2026-12-06T10:30:00.000Z",
       "id": "e5e0e490755959cb43fdbe14e516d7a6"
+    },
+    {
+      "date": "Le dimanche 6 décembre 2026 de  11:15:00 à  12:30:00",
+      "locality": "PIERREFONDS",
+      "localitySlug": "pierrefonds",
+      "streets": "MORCELLEMENT PIERREFONDS.",
+      "district": "plainewilhems",
+      "from": "2026-12-06T07:15:00.000Z",
+      "to": "2026-12-06T08:30:00.000Z",
+      "id": "96f369e0cf5a7fae51e792e6c5e67c23"
     },
     {
       "date": "Le dimanche 6 décembre 2026 de  08:00:00 à  12:00:00",

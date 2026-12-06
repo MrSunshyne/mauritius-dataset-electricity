@@ -2,11 +2,18 @@
   "slug": "pierrefonds",
   "name": "PIERREFONDS",
   "district": "plainewilhems",
-  "generated": "2026-12-06T07:00:21.985Z",
-  "outageCount": 4,
+  "generated": "2026-12-06T08:00:21.814Z",
+  "outageCount": 5,
   "firstOutage": "2025-08-07",
-  "lastOutage": "2026-02-22",
+  "lastOutage": "2026-12-06",
   "outages": [
+    {
+      "date": "Le dimanche 6 décembre 2026 de  11:15:00 à  12:30:00",
+      "streets": "MORCELLEMENT PIERREFONDS.",
+      "from": "2026-12-06T07:15:00.000Z",
+      "to": "2026-12-06T08:30:00.000Z",
+      "id": "96f369e0cf5a7fae51e792e6c5e67c23"
+    },
     {
       "date": "Le dimanche 22 février 2026 de  10:10:00 à  10:40:00",
       "streets": "MORC PIERREFONDS",
