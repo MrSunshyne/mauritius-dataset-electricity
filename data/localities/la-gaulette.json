@@ -2,11 +2,18 @@
   "slug": "la-gaulette",
   "name": "LA GAULETTE",
   "district": "blackriver",
-  "generated": "2026-12-06T16:00:28.524Z",
-  "outageCount": 20,
+  "generated": "2026-12-06T17:00:24.926Z",
+  "outageCount": 21,
   "firstOutage": "2022-07-20",
-  "lastOutage": "2026-09-21",
+  "lastOutage": "2026-12-06",
   "outages": [
+    {
+      "date": "Le dimanche 6 décembre 2026 de  20:00:00 à  01:30:00",
+      "streets": "MORC LA FLECHE LA GAULETTE",
+      "from": "2026-12-06T16:00:00.000Z",
+      "to": "2026-12-05T21:30:00.000Z",
+      "id": "7dbb9210c803bb52b45703e58a688bbc"
+    },
     {
       "date": "Le lundi 21 septembre 2026 de  20:55:00 à  00:00:00",
       "streets": "VRS LA GAULETTE 2",
