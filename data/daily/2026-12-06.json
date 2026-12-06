@@ -1,8 +1,8 @@
 {
   "date": "2026-12-06",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-06T06:00:21.746Z",
-  "outageCount": 13,
+  "generated": "2026-12-06T07:00:21.822Z",
+  "outageCount": 14,
   "outages": [
     {
       "date": "Le dimanche 6 décembre 2026 de  08:00:00 à  16:00:00",
@@ -123,6 +123,16 @@
       "from": "2026-12-06T04:30:00.000Z",
       "to": "2026-12-06T05:30:00.000Z",
       "id": "cacae503c7e881d017c7940ac5351c12"
+    },
+    {
+      "date": "Le dimanche 6 décembre 2026 de  13:30:00 à  14:30:00",
+      "locality": "SAINT MARTIN R-HILL",
+      "localitySlug": "saint-martin-r-hill",
+      "streets": "PORKER ST MARTIN, CWA ST MARTIN, ST ANTOINE/MEDINE",
+      "district": "plainewilhems",
+      "from": "2026-12-06T09:30:00.000Z",
+      "to": "2026-12-06T10:30:00.000Z",
+      "id": "e5e0e490755959cb43fdbe14e516d7a6"
     },
     {
       "date": "Le dimanche 6 décembre 2026 de  08:00:00 à  12:00:00",

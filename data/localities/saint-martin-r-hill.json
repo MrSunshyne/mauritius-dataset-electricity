@@ -2,11 +2,18 @@
   "slug": "saint-martin-r-hill",
   "name": "SAINT MARTIN R-HILL",
   "district": "plainewilhems",
-  "generated": "2026-12-06T06:00:21.985Z",
-  "outageCount": 30,
+  "generated": "2026-12-06T07:00:22.025Z",
+  "outageCount": 31,
   "firstOutage": "2022-05-28",
   "lastOutage": "2026-12-06",
   "outages": [
+    {
+      "date": "Le dimanche 6 décembre 2026 de  13:30:00 à  14:30:00",
+      "streets": "PORKER ST MARTIN, CWA ST MARTIN, ST ANTOINE/MEDINE",
+      "from": "2026-12-06T09:30:00.000Z",
+      "to": "2026-12-06T10:30:00.000Z",
+      "id": "e5e0e490755959cb43fdbe14e516d7a6"
+    },
     {
       "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  09:30:00",
       "streets": "PORKER ST MARTIN, CWA ST MARTIN, ST ANTOINE/MEDINE",
