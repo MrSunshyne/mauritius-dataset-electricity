@@ -2,8 +2,8 @@
   "slug": "trefles",
   "name": "TREFLES",
   "district": "plainewilhems",
-  "generated": "2026-12-06T13:00:35.924Z",
-  "outageCount": 21,
+  "generated": "2026-12-06T14:00:57.438Z",
+  "outageCount": 22,
   "firstOutage": "2022-09-25",
   "lastOutage": "2026-12-06",
   "outages": [
@@ -13,6 +13,13 @@
       "from": "2026-12-06T12:00:00.000Z",
       "to": "2026-12-06T18:00:00.000Z",
       "id": "a16fcdef35273f847ea5ef79b3105a8f"
+    },
+    {
+      "date": "Le dimanche 6 décembre 2026 de  11:00:00 à  22:00:00",
+      "streets": "DR FERIERE/MANILLAL/GUYROZEMONT/PANCHOO",
+      "from": "2026-12-06T07:00:00.000Z",
+      "to": "2026-12-06T18:00:00.000Z",
+      "id": "dbc83b59a5888450e8ba9a7b4dd36d3e"
     },
     {
       "date": "Le dimanche 20 septembre 2026 de  08:30:00 à  15:00:00",
