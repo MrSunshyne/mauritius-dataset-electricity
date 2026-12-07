@@ -1,8 +1,8 @@
 {
   "date": "2026-12-07",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-07T11:00:26.507Z",
-  "outageCount": 7,
+  "generated": "2026-12-07T12:00:26.866Z",
+  "outageCount": 8,
   "outages": [
     {
       "date": "Le lundi 7 décembre 2026 de  10:30:00 à  12:00:00",
@@ -43,6 +43,16 @@
       "from": "2026-12-07T01:00:00.000Z",
       "to": "2026-12-07T06:00:00.000Z",
       "id": "08bc8a602c4e29137a4bb7d672466131"
+    },
+    {
+      "date": "Le lundi 7 décembre 2026 de  15:45:00 à  16:30:00",
+      "locality": "VALLEE DES PRETRES",
+      "localitySlug": "vallee-des-pretres",
+      "streets": "WHOLE OF VALLEE DES PRETRES, PART OF ROUTE MILITAIRE, CITE LA CURE, SAINTE CROIX.",
+      "district": "portlouis",
+      "from": "2026-12-07T11:45:00.000Z",
+      "to": "2026-12-07T12:30:00.000Z",
+      "id": "56264d24856ab011beabadf51f4735d1"
     },
     {
       "date": "Le lundi 7 décembre 2026 de  09:45:00 à  12:45:00",

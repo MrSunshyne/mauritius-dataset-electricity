@@ -2,11 +2,18 @@
   "slug": "vallee-des-pretres",
   "name": "VALLEE DES PRETRES",
   "district": "portlouis",
-  "generated": "2026-12-07T11:00:26.741Z",
-  "outageCount": 92,
+  "generated": "2026-12-07T12:00:27.130Z",
+  "outageCount": 93,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-12-05",
+  "lastOutage": "2026-12-07",
   "outages": [
+    {
+      "date": "Le lundi 7 décembre 2026 de  15:45:00 à  16:30:00",
+      "streets": "WHOLE OF VALLEE DES PRETRES, PART OF ROUTE MILITAIRE, CITE LA CURE, SAINTE CROIX.",
+      "from": "2026-12-07T11:45:00.000Z",
+      "to": "2026-12-07T12:30:00.000Z",
+      "id": "56264d24856ab011beabadf51f4735d1"
+    },
     {
       "date": "Le samedi 5 décembre 2026 de  15:30:00 à  18:30:00",
       "streets": "WHOLE OF VALEE DES PRETRES AND RESERVOIR LA CURE AND THE SURROUNDINGS.",
