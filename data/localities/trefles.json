@@ -2,11 +2,18 @@
   "slug": "trefles",
   "name": "TREFLES",
   "district": "plainewilhems",
-  "generated": "2026-12-06T22:08:20.346Z",
-  "outageCount": 22,
+  "generated": "2026-12-07T06:00:31.463Z",
+  "outageCount": 23,
   "firstOutage": "2022-09-25",
-  "lastOutage": "2026-12-06",
+  "lastOutage": "2026-12-07",
   "outages": [
+    {
+      "date": "Le lundi 7 décembre 2026 de  05:00:00 à  10:00:00",
+      "streets": "GUY ROZEMONT ST, PANCHOO ST & SURROUNDINGS",
+      "from": "2026-12-07T01:00:00.000Z",
+      "to": "2026-12-07T06:00:00.000Z",
+      "id": "08bc8a602c4e29137a4bb7d672466131"
+    },
     {
       "date": "Le dimanche 6 décembre 2026 de  16:00:00 à  22:00:00",
       "streets": "TREFLES ROSE HILL",

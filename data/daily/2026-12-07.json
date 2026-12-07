@@ -1,8 +1,8 @@
 {
   "date": "2026-12-07",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-06T22:08:20.157Z",
-  "outageCount": 2,
+  "generated": "2026-12-07T06:00:31.215Z",
+  "outageCount": 4,
   "outages": [
     {
       "date": "Le lundi 7 décembre 2026 de  08:30:00 à  17:00:00",
@@ -23,6 +23,26 @@
       "from": "2026-12-07T05:00:00.000Z",
       "to": "2026-12-07T11:00:00.000Z",
       "id": "2a78173881e3f526493a85ea748a3eaa"
+    },
+    {
+      "date": "Le lundi 7 décembre 2026 de  05:00:00 à  10:00:00",
+      "locality": "TREFLES",
+      "localitySlug": "trefles",
+      "streets": "GUY ROZEMONT ST, PANCHOO ST & SURROUNDINGS",
+      "district": "plainewilhems",
+      "from": "2026-12-07T01:00:00.000Z",
+      "to": "2026-12-07T06:00:00.000Z",
+      "id": "08bc8a602c4e29137a4bb7d672466131"
+    },
+    {
+      "date": "Le lundi 7 décembre 2026 de  09:45:00 à  12:45:00",
+      "locality": "GRAND BAY",
+      "localitySlug": "grand-bay",
+      "streets": "EN PARTIE 20 PIED RD, OLD MILL RD, DANS LES ALENTOURS DE OASIS ET HAPPY HOUSE",
+      "district": "rivieredurempart",
+      "from": "2026-12-07T05:45:00.000Z",
+      "to": "2026-12-07T08:45:00.000Z",
+      "id": "c0d86dd56e634f495fb71e7242169617"
     }
   ]
 }
