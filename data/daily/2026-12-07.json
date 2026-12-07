@@ -1,8 +1,8 @@
 {
   "date": "2026-12-07",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-07T10:00:27.048Z",
-  "outageCount": 5,
+  "generated": "2026-12-07T11:00:26.507Z",
+  "outageCount": 7,
   "outages": [
     {
       "date": "Le lundi 7 décembre 2026 de  10:30:00 à  12:00:00",
@@ -53,6 +53,26 @@
       "from": "2026-12-07T05:45:00.000Z",
       "to": "2026-12-07T08:45:00.000Z",
       "id": "c0d86dd56e634f495fb71e7242169617"
+    },
+    {
+      "date": "Le lundi 7 décembre 2026 de  14:30:00 à  16:30:00",
+      "locality": "PEREYBERE",
+      "localitySlug": "pereybere",
+      "streets": "ALLEE COCOTIERS ET LES ALENTOURS",
+      "district": "rivieredurempart",
+      "from": "2026-12-07T10:30:00.000Z",
+      "to": "2026-12-07T12:30:00.000Z",
+      "id": "09a651fa5e25e3743613701db9a06a0a"
+    },
+    {
+      "date": "Le lundi 7 décembre 2026 de  14:00:00 à  17:00:00",
+      "locality": "PEREYBERE",
+      "localitySlug": "pereybere",
+      "streets": "ALLEE COCO ET LES ALENTOURS DE PEREYBERE",
+      "district": "rivieredurempart",
+      "from": "2026-12-07T10:00:00.000Z",
+      "to": "2026-12-07T13:00:00.000Z",
+      "id": "8ae68853e33ef141c30c8d13a23af38d"
     }
   ]
 }
