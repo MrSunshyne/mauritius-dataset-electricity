@@ -2,11 +2,18 @@
   "slug": "riviere-noire",
   "name": "RIVIERE NOIRE",
   "district": "blackriver",
-  "generated": "2026-12-07T07:00:26.752Z",
-  "outageCount": 59,
+  "generated": "2026-12-07T08:00:28.376Z",
+  "outageCount": 60,
   "firstOutage": "2022-06-03",
-  "lastOutage": "2026-12-03",
+  "lastOutage": "2026-12-09",
   "outages": [
+    {
+      "date": "Le mercredi 9 décembre 2026 de  08:30:00 à  16:00:00",
+      "streets": "Morc Ramdanee",
+      "from": "2026-12-09T04:30:00.000Z",
+      "to": "2026-12-09T12:00:00.000Z",
+      "id": "2f5d123083c345048cd774ff554dd56f"
+    },
     {
       "date": "Le jeudi 3 décembre 2026 de  11:00:00 à  12:00:00",
       "streets": "Trois Bras,Matala.",
