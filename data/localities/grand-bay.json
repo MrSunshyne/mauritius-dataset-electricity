@@ -2,11 +2,18 @@
   "slug": "grand-bay",
   "name": "GRAND BAY",
   "district": "rivieredurempart",
-  "generated": "2026-12-07T16:00:22.477Z",
-  "outageCount": 137,
+  "generated": "2026-12-07T17:00:25.552Z",
+  "outageCount": 138,
   "firstOutage": "2022-03-20",
   "lastOutage": "2026-12-07",
   "outages": [
+    {
+      "date": "Le lundi 7 décembre 2026 de  19:00:00 à  00:00:00",
+      "streets": "CHEMIN SOTTISE ET DANS LES ENVIRONS DOMAINE LAGRANGE/LUCIOUS SPA.",
+      "from": "2026-12-07T15:00:00.000Z",
+      "to": "2026-12-06T20:00:00.000Z",
+      "id": "87ae0317cbd31842c31e28b645605161"
+    },
     {
       "date": "Le lundi 7 décembre 2026 de  09:45:00 à  12:45:00",
       "streets": "EN PARTIE 20 PIED RD, OLD MILL RD, DANS LES ALENTOURS DE OASIS ET HAPPY HOUSE",

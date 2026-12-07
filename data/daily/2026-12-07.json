@@ -1,8 +1,8 @@
 {
   "date": "2026-12-07",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-07T16:00:22.422Z",
-  "outageCount": 9,
+  "generated": "2026-12-07T17:00:25.455Z",
+  "outageCount": 10,
   "outages": [
     {
       "date": "Le lundi 7 décembre 2026 de  10:30:00 à  12:00:00",
@@ -93,6 +93,16 @@
       "from": "2026-12-07T12:00:00.000Z",
       "to": "2026-12-07T16:00:00.000Z",
       "id": "77f58713040b16813cf878afcc612ba4"
+    },
+    {
+      "date": "Le lundi 7 décembre 2026 de  19:00:00 à  00:00:00",
+      "locality": "GRAND BAY",
+      "localitySlug": "grand-bay",
+      "streets": "CHEMIN SOTTISE ET DANS LES ENVIRONS DOMAINE LAGRANGE/LUCIOUS SPA.",
+      "district": "rivieredurempart",
+      "from": "2026-12-07T15:00:00.000Z",
+      "to": "2026-12-06T20:00:00.000Z",
+      "id": "87ae0317cbd31842c31e28b645605161"
     }
   ]
 }
