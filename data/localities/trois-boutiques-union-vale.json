@@ -2,11 +2,18 @@
   "slug": "trois-boutiques-union-vale",
   "name": "TROIS BOUTIQUES UNION VALE",
   "district": "grandport",
-  "generated": "2026-12-07T06:00:31.466Z",
-  "outageCount": 19,
+  "generated": "2026-12-07T07:00:26.785Z",
+  "outageCount": 20,
   "firstOutage": "2022-05-12",
-  "lastOutage": "2026-11-16",
+  "lastOutage": "2026-12-07",
   "outages": [
+    {
+      "date": "Le lundi 7 décembre 2026 de  10:30:00 à  12:00:00",
+      "streets": "SSR ROAD, LE BOUCHON RD",
+      "from": "2026-12-07T06:30:00.000Z",
+      "to": "2026-12-07T08:00:00.000Z",
+      "id": "3b9e6e78a40a231e5bf414ce9d0d5411"
+    },
     {
       "date": "Le lundi 16 novembre 2026 de  09:00:00 à  16:00:00",
       "streets": "Trois Boutiques habitant dans le périmètre : Morcellement Pitchurn Trois Boutiques",

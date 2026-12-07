@@ -1,9 +1,19 @@
 {
   "date": "2026-12-07",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-07T06:00:31.215Z",
-  "outageCount": 4,
+  "generated": "2026-12-07T07:00:26.520Z",
+  "outageCount": 5,
   "outages": [
+    {
+      "date": "Le lundi 7 décembre 2026 de  10:30:00 à  12:00:00",
+      "locality": "TROIS BOUTIQUES UNION VALE",
+      "localitySlug": "trois-boutiques-union-vale",
+      "streets": "SSR ROAD, LE BOUCHON RD",
+      "district": "grandport",
+      "from": "2026-12-07T06:30:00.000Z",
+      "to": "2026-12-07T08:00:00.000Z",
+      "id": "3b9e6e78a40a231e5bf414ce9d0d5411"
+    },
     {
       "date": "Le lundi 7 décembre 2026 de  08:30:00 à  17:00:00",
       "locality": "SAINT PAUL",
