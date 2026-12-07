@@ -2,11 +2,18 @@
   "slug": "calodyne",
   "name": "CALODYNE",
   "district": "rivieredurempart",
-  "generated": "2026-12-07T12:00:26.931Z",
-  "outageCount": 47,
+  "generated": "2026-12-07T13:00:35.211Z",
+  "outageCount": 48,
   "firstOutage": "2022-09-10",
-  "lastOutage": "2026-10-13",
+  "lastOutage": "2026-12-07",
   "outages": [
+    {
+      "date": "Le lundi 7 décembre 2026 de  16:00:00 à  20:00:00",
+      "streets": "QUARTIER DES LAURIERS ET DANS LES ALENTOURS CIMETIERE.",
+      "from": "2026-12-07T12:00:00.000Z",
+      "to": "2026-12-07T16:00:00.000Z",
+      "id": "77f58713040b16813cf878afcc612ba4"
+    },
     {
       "date": "Le mardi 13 octobre 2026 de  08:30:00 à  16:00:00",
       "streets": "RUE DU TRESOR ET CHEVREAU LANE CALODYNE",

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-07",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-07T12:00:26.866Z",
-  "outageCount": 8,
+  "generated": "2026-12-07T13:00:35.147Z",
+  "outageCount": 9,
   "outages": [
     {
       "date": "Le lundi 7 décembre 2026 de  10:30:00 à  12:00:00",
@@ -83,6 +83,16 @@
       "from": "2026-12-07T10:00:00.000Z",
       "to": "2026-12-07T13:00:00.000Z",
       "id": "8ae68853e33ef141c30c8d13a23af38d"
+    },
+    {
+      "date": "Le lundi 7 décembre 2026 de  16:00:00 à  20:00:00",
+      "locality": "CALODYNE",
+      "localitySlug": "calodyne",
+      "streets": "QUARTIER DES LAURIERS ET DANS LES ALENTOURS CIMETIERE.",
+      "district": "rivieredurempart",
+      "from": "2026-12-07T12:00:00.000Z",
+      "to": "2026-12-07T16:00:00.000Z",
+      "id": "77f58713040b16813cf878afcc612ba4"
     }
   ]
 }
