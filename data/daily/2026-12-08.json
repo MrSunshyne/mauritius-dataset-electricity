@@ -1,9 +1,19 @@
 {
   "date": "2026-12-08",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-08T17:00:26.430Z",
-  "outageCount": 7,
+  "generated": "2026-12-08T17:21:45.048Z",
+  "outageCount": 8,
   "outages": [
+    {
+      "date": "Le mardi 8 décembre 2026 de  21:20:00 à  00:30:00",
+      "locality": "CHAMAREL",
+      "localitySlug": "chamarel",
+      "streets": "DARIFAT LANE, ROYAL RD ET LES ALENTOURS",
+      "district": "blackriver",
+      "from": "2026-12-08T17:20:00.000Z",
+      "to": "2026-12-07T20:30:00.000Z",
+      "id": "8ed5ea04c84b32684a195dde8c59b6b0"
+    },
     {
       "date": "Le mardi 8 décembre 2026 de  10:00:00 à  11:30:00",
       "locality": "PELLEGRIN SEBASTOPOL",
