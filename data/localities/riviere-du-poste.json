@@ -2,11 +2,18 @@
   "slug": "riviere-du-poste",
   "name": "RIVIERE DU POSTE",
   "district": "grandport",
-  "generated": "2026-12-08T10:00:25.717Z",
-  "outageCount": 22,
+  "generated": "2026-12-08T11:00:29.441Z",
+  "outageCount": 23,
   "firstOutage": "2022-09-24",
-  "lastOutage": "2026-11-11",
+  "lastOutage": "2026-12-10",
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  16:00:00",
+      "streets": "Riviere Du Poste et Joli Bois",
+      "from": "2026-12-10T05:00:00.000Z",
+      "to": "2026-12-10T12:00:00.000Z",
+      "id": "ca6f2a14c4cf8875cdfa88b2115ff23b"
+    },
     {
       "date": "Le mercredi 11 novembre 2026 de  09:00:00 à  16:00:00",
       "streets": "BALA RD -ROYAL RD RIV DU POSTE",

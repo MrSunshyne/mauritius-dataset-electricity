@@ -2,11 +2,18 @@
   "slug": "vacoas",
   "name": "VACOAS",
   "district": "plainewilhems",
-  "generated": "2026-12-08T10:00:25.745Z",
-  "outageCount": 282,
+  "generated": "2026-12-08T11:00:29.477Z",
+  "outageCount": 283,
   "firstOutage": "2022-03-17",
-  "lastOutage": "2026-11-15",
+  "lastOutage": "2026-12-12",
   "outages": [
+    {
+      "date": "Le samedi 12 décembre 2026 de  08:30:00 à  14:00:00",
+      "streets": "Ministry of National Infrastructure, Ministry of Public Infrastructure, Land Transport and Shipping",
+      "from": "2026-12-12T04:30:00.000Z",
+      "to": "2026-12-12T10:00:00.000Z",
+      "id": "57b68283789ca3de7dd235de788d04a0"
+    },
     {
       "date": "Le dimanche 15 novembre 2026 de  08:30:00 à  17:00:00",
       "streets": "une partie de Route Bonne-Terre, une partie de Route Clairfonds No.3, une partie de Route Vingta No.1, No.2 et No.3, une partie de Rue Mahant Kabir, Morcellement Co-operative, Cite Rittoo, une partie Route Solferino No.1,Morcellement Fleuriot, Avenue Remi-Ollier, Gopee Lane, Mungroo Lane, une partie de Solferino No. 1 et No.3 ,Solferino No.2, Kistoo lane",
