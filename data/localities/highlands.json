@@ -2,11 +2,18 @@
   "slug": "highlands",
   "name": "HIGHLANDS",
   "district": "plainewilhems",
-  "generated": "2026-12-08T07:00:24.634Z",
-  "outageCount": 90,
+  "generated": "2026-12-08T08:00:28.157Z",
+  "outageCount": 91,
   "firstOutage": "2022-04-13",
-  "lastOutage": "2026-11-04",
+  "lastOutage": "2026-12-08",
   "outages": [
+    {
+      "date": "Le mardi 8 décembre 2026 de  11:45:00 à  12:45:00",
+      "streets": "MORC PURMESSUR HIGHLANDS",
+      "from": "2026-12-08T07:45:00.000Z",
+      "to": "2026-12-08T08:45:00.000Z",
+      "id": "e19ff8e65d87216cd6d1b73da6797cc3"
+    },
     {
       "date": "Le mercredi 4 novembre 2026 de  14:00:00 à  17:00:00",
       "streets": "Highlands Phoenix: une partie de Highlands Branch Road, Joomun Lane, Dattier Lane, Amical Lane, Hurhungee Lane, Highlands Staff Quarters, une partie de Morcellement MTMD",

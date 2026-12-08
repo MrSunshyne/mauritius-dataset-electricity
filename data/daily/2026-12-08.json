@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-08T07:00:24.555Z",
-  "outageCount": 4,
+  "generated": "2026-12-08T08:00:28.035Z",
+  "outageCount": 5,
   "outages": [
     {
       "date": "Le mardi 8 décembre 2026 de  10:00:00 à  11:30:00",
@@ -15,14 +15,14 @@
       "id": "9e920d97bae62269f5ed12ba43a195bf"
     },
     {
-      "date": "Le mardi 8 décembre 2026 de  09:30:00 à  12:00:00",
+      "date": "Le mardi 8 décembre 2026 de  09:30:00 à  14:30:00",
       "locality": "TRIOLET",
       "localitySlug": "triolet",
       "streets": "BON AIR ROAD",
       "district": "pamplemousses",
       "from": "2026-12-08T05:30:00.000Z",
-      "to": "2026-12-08T08:00:00.000Z",
-      "id": "79c551716cc0d4faa18d60e29277a664"
+      "to": "2026-12-08T10:30:00.000Z",
+      "id": "74f172d7f635b3829f38f6bfd0d48ca6"
     },
     {
       "date": "Le mardi 8 décembre 2026 de  08:00:00 à  13:00:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-08T04:00:00.000Z",
       "to": "2026-12-08T09:00:00.000Z",
       "id": "c43dcd707a65b321ccfd7a1cf9ee0ce1"
+    },
+    {
+      "date": "Le mardi 8 décembre 2026 de  11:45:00 à  12:45:00",
+      "locality": "HIGHLANDS",
+      "localitySlug": "highlands",
+      "streets": "MORC PURMESSUR HIGHLANDS",
+      "district": "plainewilhems",
+      "from": "2026-12-08T07:45:00.000Z",
+      "to": "2026-12-08T08:45:00.000Z",
+      "id": "e19ff8e65d87216cd6d1b73da6797cc3"
     },
     {
       "date": "Le mardi 8 décembre 2026 de  08:30:00 à  15:00:00",
