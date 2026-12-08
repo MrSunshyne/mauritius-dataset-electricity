@@ -1,9 +1,39 @@
 {
   "date": "2026-12-08",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-07T18:00:30.438Z",
-  "outageCount": 1,
+  "generated": "2026-12-08T05:51:40.706Z",
+  "outageCount": 4,
   "outages": [
+    {
+      "date": "Le mardi 8 décembre 2026 de  10:00:00 à  11:30:00",
+      "locality": "PELLEGRIN SEBASTOPOL",
+      "localitySlug": "pellegrin-sebastopol",
+      "streets": "PART OF VILLAGE PELLEGRIN SEBASTOPOL",
+      "district": "flacq",
+      "from": "2026-12-08T06:00:00.000Z",
+      "to": "2026-12-08T07:30:00.000Z",
+      "id": "9e920d97bae62269f5ed12ba43a195bf"
+    },
+    {
+      "date": "Le mardi 8 décembre 2026 de  09:30:00 à  12:00:00",
+      "locality": "TRIOLET",
+      "localitySlug": "triolet",
+      "streets": "BON AIR ROAD",
+      "district": "pamplemousses",
+      "from": "2026-12-08T05:30:00.000Z",
+      "to": "2026-12-08T08:00:00.000Z",
+      "id": "79c551716cc0d4faa18d60e29277a664"
+    },
+    {
+      "date": "Le mardi 8 décembre 2026 de  08:00:00 à  13:00:00",
+      "locality": "RICHE TERRE",
+      "localitySlug": "riche-terre",
+      "streets": "Atlas Printing & Co Ltd & Esko & Co. Ltd",
+      "district": "pamplemousses",
+      "from": "2026-12-08T04:00:00.000Z",
+      "to": "2026-12-08T09:00:00.000Z",
+      "id": "c43dcd707a65b321ccfd7a1cf9ee0ce1"
+    },
     {
       "date": "Le mardi 8 décembre 2026 de  08:30:00 à  15:00:00",
       "locality": "RODRIGUES",

@@ -2,11 +2,18 @@
   "slug": "riche-terre",
   "name": "RICHE TERRE",
   "district": "pamplemousses",
-  "generated": "2026-12-07T18:00:30.559Z",
-  "outageCount": 52,
+  "generated": "2026-12-08T05:51:40.929Z",
+  "outageCount": 53,
   "firstOutage": "2022-04-03",
-  "lastOutage": "2026-11-13",
+  "lastOutage": "2026-12-08",
   "outages": [
+    {
+      "date": "Le mardi 8 décembre 2026 de  08:00:00 à  13:00:00",
+      "streets": "Atlas Printing & Co Ltd & Esko & Co. Ltd",
+      "from": "2026-12-08T04:00:00.000Z",
+      "to": "2026-12-08T09:00:00.000Z",
+      "id": "c43dcd707a65b321ccfd7a1cf9ee0ce1"
+    },
     {
       "date": "Le vendredi 13 novembre 2026 de  18:05:00 à  23:00:00",
       "streets": "CHEMIN ROMA, RESIDENCE ROMA, DANS LES ALENTOURS USINE SORBET.",

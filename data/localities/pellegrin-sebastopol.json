@@ -2,11 +2,18 @@
   "slug": "pellegrin-sebastopol",
   "name": "PELLEGRIN SEBASTOPOL",
   "district": "flacq",
-  "generated": "2026-12-07T18:00:30.523Z",
-  "outageCount": 4,
+  "generated": "2026-12-08T05:51:40.892Z",
+  "outageCount": 5,
   "firstOutage": "2022-05-15",
-  "lastOutage": "2026-05-11",
+  "lastOutage": "2026-12-08",
   "outages": [
+    {
+      "date": "Le mardi 8 décembre 2026 de  10:00:00 à  11:30:00",
+      "streets": "PART OF VILLAGE PELLEGRIN SEBASTOPOL",
+      "from": "2026-12-08T06:00:00.000Z",
+      "to": "2026-12-08T07:30:00.000Z",
+      "id": "9e920d97bae62269f5ed12ba43a195bf"
+    },
     {
       "date": "Le lundi 11 mai 2026 de  13:40:00 à  15:15:00",
       "streets": "DANS LES ENVIRONS COLLEGE JSS.",

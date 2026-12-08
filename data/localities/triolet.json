@@ -2,11 +2,18 @@
   "slug": "triolet",
   "name": "TRIOLET",
   "district": "pamplemousses",
-  "generated": "2026-12-07T18:00:30.577Z",
-  "outageCount": 154,
+  "generated": "2026-12-08T05:51:40.976Z",
+  "outageCount": 155,
   "firstOutage": "2022-04-08",
-  "lastOutage": "2026-11-07",
+  "lastOutage": "2026-12-08",
   "outages": [
+    {
+      "date": "Le mardi 8 décembre 2026 de  09:30:00 à  12:00:00",
+      "streets": "BON AIR ROAD",
+      "from": "2026-12-08T05:30:00.000Z",
+      "to": "2026-12-08T08:00:00.000Z",
+      "id": "79c551716cc0d4faa18d60e29277a664"
+    },
     {
       "date": "Le samedi 7 novembre 2026 de  09:45:00 à  14:00:00",
       "streets": "Terminus",
