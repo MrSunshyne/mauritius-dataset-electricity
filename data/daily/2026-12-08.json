@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-08T14:00:29.737Z",
-  "outageCount": 6,
+  "generated": "2026-12-08T15:00:31.946Z",
+  "outageCount": 7,
   "outages": [
     {
       "date": "Le mardi 8 décembre 2026 de  10:00:00 à  11:30:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-08T04:00:00.000Z",
       "to": "2026-12-08T09:00:00.000Z",
       "id": "c43dcd707a65b321ccfd7a1cf9ee0ce1"
+    },
+    {
+      "date": "Le mardi 8 décembre 2026 de  18:15:00 à  22:00:00",
+      "locality": "TRIOLET",
+      "localitySlug": "triolet",
+      "streets": "8EME MILLE : ROUTE ROYALE DANS LES ENVIRONS COLLEGE INTERNATIONAL, PHARMACIE BIOMED, ORCHARD KIDS.",
+      "district": "pamplemousses",
+      "from": "2026-12-08T14:15:00.000Z",
+      "to": "2026-12-08T18:00:00.000Z",
+      "id": "66bd2cec2c37f7a0575bc8cb192da81e"
     },
     {
       "date": "Le mardi 8 décembre 2026 de  11:45:00 à  12:45:00",
