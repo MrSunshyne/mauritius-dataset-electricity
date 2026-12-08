@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-08T11:00:29.229Z",
-  "outageCount": 1,
+  "generated": "2026-12-08T12:00:25.929Z",
+  "outageCount": 2,
   "outages": [
     {
       "date": "Le mercredi 9 décembre 2026 de  08:30:00 à  16:00:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-09T04:30:00.000Z",
       "to": "2026-12-09T12:00:00.000Z",
       "id": "2f5d123083c345048cd774ff554dd56f"
+    },
+    {
+      "date": "Le mercredi 9 décembre 2026 de  08:30:00 à  12:00:00",
+      "locality": "RODRIGUES",
+      "localitySlug": "rodrigues",
+      "streets": "Marechal, Papayes, Mangues, Montagne Du Sable, Grand La Fouche Mangues et La Ferme Manick",
+      "district": "rodrigues",
+      "from": "2026-12-09T04:30:00.000Z",
+      "to": "2026-12-09T08:00:00.000Z",
+      "id": "9974cc00cb7cec5f9ed029cac8a7298e"
     }
   ]
 }

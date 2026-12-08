@@ -2,11 +2,18 @@
   "slug": "rodrigues",
   "name": "RODRIGUES",
   "district": "rodrigues",
-  "generated": "2026-12-08T11:00:29.446Z",
-  "outageCount": 301,
+  "generated": "2026-12-08T12:00:26.091Z",
+  "outageCount": 302,
   "firstOutage": "2022-03-15",
-  "lastOutage": "2026-12-08",
+  "lastOutage": "2026-12-09",
   "outages": [
+    {
+      "date": "Le mercredi 9 décembre 2026 de  08:30:00 à  12:00:00",
+      "streets": "Marechal, Papayes, Mangues, Montagne Du Sable, Grand La Fouche Mangues et La Ferme Manick",
+      "from": "2026-12-09T04:30:00.000Z",
+      "to": "2026-12-09T08:00:00.000Z",
+      "id": "9974cc00cb7cec5f9ed029cac8a7298e"
+    },
     {
       "date": "Le mardi 8 décembre 2026 de  08:30:00 à  15:00:00",
       "streets": "Tamarin,Anse Raffin",
