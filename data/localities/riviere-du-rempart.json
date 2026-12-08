@@ -2,11 +2,18 @@
   "slug": "riviere-du-rempart",
   "name": "RIVIERE DU REMPART",
   "district": "rivieredurempart",
-  "generated": "2026-12-08T12:00:26.087Z",
-  "outageCount": 78,
+  "generated": "2026-12-08T13:00:21.466Z",
+  "outageCount": 79,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-11-11",
+  "lastOutage": "2026-12-08",
   "outages": [
+    {
+      "date": "Le mardi 8 décembre 2026 de  16:35:00 à  19:35:00",
+      "streets": "SCHOENFIELD ROAD UP TILL LA CROISEE BHOGUN.",
+      "from": "2026-12-08T12:35:00.000Z",
+      "to": "2026-12-08T15:35:00.000Z",
+      "id": "cc1e51b2201d25095e7b420c65affcaf"
+    },
     {
       "date": "Le mercredi 11 novembre 2026 de  21:00:00 à  01:30:00",
       "streets": "MORC NOCE DE CANA, CITE CHA, FLAMBOYANT & SURROUNDINGS",

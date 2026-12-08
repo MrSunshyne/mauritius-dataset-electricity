@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-08T12:00:25.929Z",
-  "outageCount": 5,
+  "generated": "2026-12-08T13:00:21.310Z",
+  "outageCount": 6,
   "outages": [
     {
       "date": "Le mardi 8 décembre 2026 de  10:00:00 à  11:30:00",
@@ -43,6 +43,16 @@
       "from": "2026-12-08T07:45:00.000Z",
       "to": "2026-12-08T08:45:00.000Z",
       "id": "e19ff8e65d87216cd6d1b73da6797cc3"
+    },
+    {
+      "date": "Le mardi 8 décembre 2026 de  16:35:00 à  19:35:00",
+      "locality": "RIVIERE DU REMPART",
+      "localitySlug": "riviere-du-rempart",
+      "streets": "SCHOENFIELD ROAD UP TILL LA CROISEE BHOGUN.",
+      "district": "rivieredurempart",
+      "from": "2026-12-08T12:35:00.000Z",
+      "to": "2026-12-08T15:35:00.000Z",
+      "id": "cc1e51b2201d25095e7b420c65affcaf"
     },
     {
       "date": "Le mardi 8 décembre 2026 de  08:30:00 à  15:00:00",
