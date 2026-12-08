@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-08T17:21:45.048Z",
-  "outageCount": 8,
+  "generated": "2026-12-08T18:00:23.176Z",
+  "outageCount": 10,
   "outages": [
     {
       "date": "Le mardi 8 décembre 2026 de  21:20:00 à  00:30:00",
@@ -65,6 +65,16 @@
       "id": "e19ff8e65d87216cd6d1b73da6797cc3"
     },
     {
+      "date": "Le mardi 8 décembre 2026 de  22:00:00 à  01:00:00",
+      "locality": "EAU COULEE",
+      "localitySlug": "eau-coulee",
+      "streets": "RUE GIQUEL, ANGRAS CATHAN ET LES ALENTOURS",
+      "district": "plainewilhems",
+      "from": "2026-12-08T18:00:00.000Z",
+      "to": "2026-12-07T21:00:00.000Z",
+      "id": "5b3e2e4ed4eaf20f3766980eaad8715d"
+    },
+    {
       "date": "Le mardi 8 décembre 2026 de  16:35:00 à  19:35:00",
       "locality": "RIVIERE DU REMPART",
       "localitySlug": "riviere-du-rempart",
@@ -73,6 +83,16 @@
       "from": "2026-12-08T12:35:00.000Z",
       "to": "2026-12-08T15:35:00.000Z",
       "id": "cc1e51b2201d25095e7b420c65affcaf"
+    },
+    {
+      "date": "Le mardi 8 décembre 2026 de  21:35:00 à  01:00:00",
+      "locality": "CAP MALHEUREUX",
+      "localitySlug": "cap-malheureux",
+      "streets": "GARYB LANE ET LES ALENTOURS",
+      "district": "rivieredurempart",
+      "from": "2026-12-08T17:35:00.000Z",
+      "to": "2026-12-07T21:00:00.000Z",
+      "id": "afd5d10ec628a7374d5cc6a03be6c935"
     },
     {
       "date": "Le mardi 8 décembre 2026 de  08:30:00 à  15:00:00",

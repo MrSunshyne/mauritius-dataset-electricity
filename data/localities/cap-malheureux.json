@@ -2,11 +2,18 @@
   "slug": "cap-malheureux",
   "name": "CAP MALHEUREUX",
   "district": "rivieredurempart",
-  "generated": "2026-12-08T17:21:45.125Z",
-  "outageCount": 62,
+  "generated": "2026-12-08T18:00:23.221Z",
+  "outageCount": 63,
   "firstOutage": "2022-07-14",
-  "lastOutage": "2026-11-11",
+  "lastOutage": "2026-12-08",
   "outages": [
+    {
+      "date": "Le mardi 8 décembre 2026 de  21:35:00 à  01:00:00",
+      "streets": "GARYB LANE ET LES ALENTOURS",
+      "from": "2026-12-08T17:35:00.000Z",
+      "to": "2026-12-07T21:00:00.000Z",
+      "id": "afd5d10ec628a7374d5cc6a03be6c935"
+    },
     {
       "date": "Le mercredi 11 novembre 2026 de  18:00:00 à  22:00:00",
       "streets": "ROUTE ROYALE DANS LES ENVIRONS L-EGLISE.",

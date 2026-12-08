@@ -2,11 +2,18 @@
   "slug": "eau-coulee",
   "name": "EAU COULEE",
   "district": "plainewilhems",
-  "generated": "2026-12-08T17:21:45.151Z",
-  "outageCount": 69,
+  "generated": "2026-12-08T18:00:23.234Z",
+  "outageCount": 70,
   "firstOutage": "2022-03-23",
-  "lastOutage": "2026-11-16",
+  "lastOutage": "2026-12-08",
   "outages": [
+    {
+      "date": "Le mardi 8 décembre 2026 de  22:00:00 à  01:00:00",
+      "streets": "RUE GIQUEL, ANGRAS CATHAN ET LES ALENTOURS",
+      "from": "2026-12-08T18:00:00.000Z",
+      "to": "2026-12-07T21:00:00.000Z",
+      "id": "5b3e2e4ed4eaf20f3766980eaad8715d"
+    },
     {
       "date": "Le lundi 16 novembre 2026 de  07:00:00 à  13:00:00",
       "streets": "RUE CHARLES REGNAUD ET LES ALENTOURS COMPLEXE MUNICIPAL.",
