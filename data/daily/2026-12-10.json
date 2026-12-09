@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-09T12:00:27.641Z",
-  "outageCount": 1,
+  "generated": "2026-12-09T13:00:28.513Z",
+  "outageCount": 2,
   "outages": [
     {
       "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  16:00:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-10T05:00:00.000Z",
       "to": "2026-12-10T12:00:00.000Z",
       "id": "ca6f2a14c4cf8875cdfa88b2115ff23b"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  08:30:00 à  16:00:00",
+      "locality": "RODRIGUES",
+      "localitySlug": "rodrigues",
+      "streets": "Grand La Fouche Corail",
+      "district": "rodrigues",
+      "from": "2026-12-10T04:30:00.000Z",
+      "to": "2026-12-10T12:00:00.000Z",
+      "id": "e92b893c6a3d08dff4fdf28c369fffc8"
     }
   ]
 }

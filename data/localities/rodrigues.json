@@ -2,11 +2,18 @@
   "slug": "rodrigues",
   "name": "RODRIGUES",
   "district": "rodrigues",
-  "generated": "2026-12-09T12:00:27.850Z",
-  "outageCount": 302,
+  "generated": "2026-12-09T13:00:28.745Z",
+  "outageCount": 303,
   "firstOutage": "2022-03-15",
-  "lastOutage": "2026-12-09",
+  "lastOutage": "2026-12-10",
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  08:30:00 à  16:00:00",
+      "streets": "Grand La Fouche Corail",
+      "from": "2026-12-10T04:30:00.000Z",
+      "to": "2026-12-10T12:00:00.000Z",
+      "id": "e92b893c6a3d08dff4fdf28c369fffc8"
+    },
     {
       "date": "Le mercredi 9 décembre 2026 de  08:30:00 à  12:00:00",
       "streets": "Marechal, Papayes, Mangues, Montagne Du Sable, Grand La Fouche Mangues et La Ferme Manick",
