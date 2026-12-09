@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-09T16:00:24.976Z",
-  "outageCount": 14,
+  "generated": "2026-12-09T17:00:27.047Z",
+  "outageCount": 15,
   "outages": [
     {
       "date": "Le mercredi 9 décembre 2026 de  08:30:00 à  16:00:00",
@@ -73,6 +73,16 @@
       "from": "2026-12-09T07:35:00.000Z",
       "to": "2026-12-09T09:35:00.000Z",
       "id": "4d09a6d0e645e547424f0b9f5ca5d6a3"
+    },
+    {
+      "date": "Le mercredi 9 décembre 2026 de  20:30:00 à  00:30:00",
+      "locality": "MON GOUT",
+      "localitySlug": "mon-gout",
+      "streets": "TAGORE ROAD & SURROUNDINGS",
+      "district": "pamplemousses",
+      "from": "2026-12-09T16:30:00.000Z",
+      "to": "2026-12-08T20:30:00.000Z",
+      "id": "83912385196becc6c34aeeb9edb00c55"
     },
     {
       "date": "Le mercredi 9 décembre 2026 de  14:15:00 à  16:45:00",

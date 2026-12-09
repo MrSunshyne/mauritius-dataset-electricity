@@ -2,11 +2,18 @@
   "slug": "mon-gout",
   "name": "MON GOUT",
   "district": "pamplemousses",
-  "generated": "2026-12-09T16:00:25.131Z",
-  "outageCount": 21,
+  "generated": "2026-12-09T17:00:27.174Z",
+  "outageCount": 22,
   "firstOutage": "2022-06-08",
-  "lastOutage": "2026-10-02",
+  "lastOutage": "2026-12-09",
   "outages": [
+    {
+      "date": "Le mercredi 9 décembre 2026 de  20:30:00 à  00:30:00",
+      "streets": "TAGORE ROAD & SURROUNDINGS",
+      "from": "2026-12-09T16:30:00.000Z",
+      "to": "2026-12-08T20:30:00.000Z",
+      "id": "83912385196becc6c34aeeb9edb00c55"
+    },
     {
       "date": "Le vendredi 2 octobre 2026 de  01:00:00 à  04:00:00",
       "streets": "SHIVALA ROAD MON GOUT",
