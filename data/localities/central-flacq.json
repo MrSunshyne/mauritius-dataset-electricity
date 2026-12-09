@@ -2,11 +2,18 @@
   "slug": "central-flacq",
   "name": "CENTRAL FLACQ",
   "district": "flacq",
-  "generated": "2026-12-09T07:00:27.116Z",
-  "outageCount": 82,
+  "generated": "2026-12-09T08:00:27.037Z",
+  "outageCount": 83,
   "firstOutage": "2022-03-13",
-  "lastOutage": "2026-10-29",
+  "lastOutage": "2026-12-09",
   "outages": [
+    {
+      "date": "Le mercredi 9 décembre 2026 de  11:15:00 à  12:15:00",
+      "streets": "CENTRAL FLACQ",
+      "from": "2026-12-09T07:15:00.000Z",
+      "to": "2026-12-09T08:15:00.000Z",
+      "id": "29ee6ca7c3989d0c93600ab4784264de"
+    },
     {
       "date": "Le jeudi 29 octobre 2026 de  15:30:00 à  17:30:00",
       "streets": "CASINO MIAMI ET LES ALENTOURS",

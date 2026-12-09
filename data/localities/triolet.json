@@ -2,11 +2,18 @@
   "slug": "triolet",
   "name": "TRIOLET",
   "district": "pamplemousses",
-  "generated": "2026-12-09T07:00:27.258Z",
-  "outageCount": 156,
+  "generated": "2026-12-09T08:00:27.190Z",
+  "outageCount": 157,
   "firstOutage": "2022-04-08",
-  "lastOutage": "2026-12-08",
+  "lastOutage": "2026-12-09",
   "outages": [
+    {
+      "date": "Le mercredi 9 décembre 2026 de  11:35:00 à  13:35:00",
+      "streets": "DISPENSARY RD",
+      "from": "2026-12-09T07:35:00.000Z",
+      "to": "2026-12-09T09:35:00.000Z",
+      "id": "4d09a6d0e645e547424f0b9f5ca5d6a3"
+    },
     {
       "date": "Le mardi 8 décembre 2026 de  18:15:00 à  22:00:00",
       "streets": "8EME MILLE : ROUTE ROYALE DANS LES ENVIRONS COLLEGE INTERNATIONAL, PHARMACIE BIOMED, ORCHARD KIDS.",
