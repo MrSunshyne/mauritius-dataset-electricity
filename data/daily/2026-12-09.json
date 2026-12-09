@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-09T11:00:27.976Z",
-  "outageCount": 13,
+  "generated": "2026-12-09T12:00:27.641Z",
+  "outageCount": 14,
   "outages": [
     {
       "date": "Le mercredi 9 décembre 2026 de  08:30:00 à  16:00:00",
@@ -23,6 +23,16 @@
       "from": "2026-12-09T05:30:00.000Z",
       "to": "2026-12-09T06:30:00.000Z",
       "id": "da4007fe528df83b1ae20ffb4dd0da72"
+    },
+    {
+      "date": "Le mercredi 9 décembre 2026 de  15:30:00 à  18:00:00",
+      "locality": "ALBION",
+      "localitySlug": "albion",
+      "streets": "ALBION, ST MARTIN & CANOT",
+      "district": "blackriver",
+      "from": "2026-12-09T11:30:00.000Z",
+      "to": "2026-12-09T14:00:00.000Z",
+      "id": "c625e7737cf7655050701717e019e2a2"
     },
     {
       "date": "Le mercredi 9 décembre 2026 de  08:25:00 à  12:15:00",

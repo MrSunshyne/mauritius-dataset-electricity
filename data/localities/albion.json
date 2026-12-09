@@ -2,11 +2,18 @@
   "slug": "albion",
   "name": "ALBION",
   "district": "blackriver",
-  "generated": "2026-12-09T11:00:28.004Z",
-  "outageCount": 142,
+  "generated": "2026-12-09T12:00:27.667Z",
+  "outageCount": 143,
   "firstOutage": "2022-06-06",
   "lastOutage": "2026-12-09",
   "outages": [
+    {
+      "date": "Le mercredi 9 décembre 2026 de  15:30:00 à  18:00:00",
+      "streets": "ALBION, ST MARTIN & CANOT",
+      "from": "2026-12-09T11:30:00.000Z",
+      "to": "2026-12-09T14:00:00.000Z",
+      "id": "c625e7737cf7655050701717e019e2a2"
+    },
     {
       "date": "Le mercredi 9 décembre 2026 de  09:30:00 à  10:30:00",
       "streets": "DAUPHIN AVE,CORDONNIER AVEMORC RAFFRAY",
