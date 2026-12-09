@@ -2,11 +2,18 @@
   "slug": "cap-malheureux",
   "name": "CAP MALHEUREUX",
   "district": "rivieredurempart",
-  "generated": "2026-12-09T02:58:48.997Z",
-  "outageCount": 63,
+  "generated": "2026-12-09T06:00:29.400Z",
+  "outageCount": 64,
   "firstOutage": "2022-07-14",
-  "lastOutage": "2026-12-08",
+  "lastOutage": "2026-12-09",
   "outages": [
+    {
+      "date": "Le mercredi 9 décembre 2026 de  08:15:00 à  11:00:00",
+      "streets": "MARIAMEN TEMPLE RD AND NEARBY REGION",
+      "from": "2026-12-09T04:15:00.000Z",
+      "to": "2026-12-09T07:00:00.000Z",
+      "id": "03d1640635c0282b0a2c44c6d53c83aa"
+    },
     {
       "date": "Le mardi 8 décembre 2026 de  21:35:00 à  01:00:00",
       "streets": "GARYB LANE ET LES ALENTOURS",

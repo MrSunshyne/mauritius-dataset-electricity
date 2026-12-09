@@ -2,11 +2,18 @@
   "slug": "saint-antoine",
   "name": "SAINT ANTOINE",
   "district": "rivieredurempart",
-  "generated": "2026-12-09T02:58:49.116Z",
-  "outageCount": 12,
+  "generated": "2026-12-09T06:00:29.467Z",
+  "outageCount": 13,
   "firstOutage": "2023-11-21",
-  "lastOutage": "2026-07-03",
+  "lastOutage": "2026-12-09",
   "outages": [
+    {
+      "date": "Le mercredi 9 décembre 2026 de  08:00:00 à  11:00:00",
+      "streets": "MORC ST ANTOINE",
+      "from": "2026-12-09T04:00:00.000Z",
+      "to": "2026-12-09T07:00:00.000Z",
+      "id": "a7e581fab6c4368c9586dadae811c9bf"
+    },
     {
       "date": "Le vendredi 3 juillet 2026 de  16:10:00 à  19:00:00",
       "streets": "MORC SAINT ANTOINE NEAR PEEROO CAR WASH & GUEST HOUSE",

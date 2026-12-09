@@ -2,11 +2,18 @@
   "slug": "morc-saint-andre",
   "name": "MORC SAINT ANDRE",
   "district": "pamplemousses",
-  "generated": "2026-12-09T02:58:49.062Z",
-  "outageCount": 57,
+  "generated": "2026-12-09T06:00:29.439Z",
+  "outageCount": 58,
   "firstOutage": "2022-04-12",
-  "lastOutage": "2026-11-14",
+  "lastOutage": "2026-12-09",
   "outages": [
+    {
+      "date": "Le mercredi 9 décembre 2026 de  08:20:00 à  11:00:00",
+      "streets": "ROYAL RD,MANILALL RD",
+      "from": "2026-12-09T04:20:00.000Z",
+      "to": "2026-12-09T07:00:00.000Z",
+      "id": "324f9aac2629ca084046e7b584d1a476"
+    },
     {
       "date": "Le samedi 14 novembre 2026 de  09:00:00 à  12:00:00",
       "streets": "ROYAL ROAD, SCHOOL LANE & SURROUNDINGS",

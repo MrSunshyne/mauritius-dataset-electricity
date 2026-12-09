@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-09T02:58:48.942Z",
-  "outageCount": 2,
+  "generated": "2026-12-09T06:00:29.363Z",
+  "outageCount": 9,
   "outages": [
     {
       "date": "Le mercredi 9 décembre 2026 de  08:30:00 à  16:00:00",
@@ -13,6 +13,76 @@
       "from": "2026-12-09T04:30:00.000Z",
       "to": "2026-12-09T12:00:00.000Z",
       "id": "2f5d123083c345048cd774ff554dd56f"
+    },
+    {
+      "date": "Le mercredi 9 décembre 2026 de  09:30:00 à  10:30:00",
+      "locality": "ALBION",
+      "localitySlug": "albion",
+      "streets": "DAUPHIN AVE,CORDONNIER AVEMORC RAFFRAY",
+      "district": "blackriver",
+      "from": "2026-12-09T05:30:00.000Z",
+      "to": "2026-12-09T06:30:00.000Z",
+      "id": "da4007fe528df83b1ae20ffb4dd0da72"
+    },
+    {
+      "date": "Le mercredi 9 décembre 2026 de  08:25:00 à  11:00:00",
+      "locality": "CONSTANCE",
+      "localitySlug": "constance",
+      "streets": "SUGAR ESTATE,MORC VERGER",
+      "district": "flacq",
+      "from": "2026-12-09T04:25:00.000Z",
+      "to": "2026-12-09T07:00:00.000Z",
+      "id": "7b59536127fc90ad109954ae8e658e61"
+    },
+    {
+      "date": "Le mercredi 9 décembre 2026 de  08:20:00 à  11:00:00",
+      "locality": "MORC SAINT ANDRE",
+      "localitySlug": "morc-saint-andre",
+      "streets": "ROYAL RD,MANILALL RD",
+      "district": "pamplemousses",
+      "from": "2026-12-09T04:20:00.000Z",
+      "to": "2026-12-09T07:00:00.000Z",
+      "id": "324f9aac2629ca084046e7b584d1a476"
+    },
+    {
+      "date": "Le mercredi 9 décembre 2026 de  09:00:00 à  12:00:00",
+      "locality": "PAILLES",
+      "localitySlug": "pailles",
+      "streets": "Les abonnes de  Pailles Road habitant dans les environs des Rues Canal Dayot, Dr Henri Perrot, Alphonse Rolando, James Russell, Pitchen et Battery",
+      "district": "portlouis",
+      "from": "2026-12-09T05:00:00.000Z",
+      "to": "2026-12-09T08:00:00.000Z",
+      "id": "911e3d57844858e1e51750dda3cd7a69"
+    },
+    {
+      "date": "Le mercredi 9 décembre 2026 de  09:00:00 à  16:00:00",
+      "locality": "CAMP CHAPELON",
+      "localitySlug": "camp-chapelon",
+      "streets": "Dans les environs des Rues Arthur Rayeroux et Rosnay",
+      "district": "portlouis",
+      "from": "2026-12-09T05:00:00.000Z",
+      "to": "2026-12-09T12:00:00.000Z",
+      "id": "2cea6b2d9ed75fad67c641330a043875"
+    },
+    {
+      "date": "Le mercredi 9 décembre 2026 de  08:00:00 à  11:00:00",
+      "locality": "SAINT ANTOINE",
+      "localitySlug": "saint-antoine",
+      "streets": "MORC ST ANTOINE",
+      "district": "rivieredurempart",
+      "from": "2026-12-09T04:00:00.000Z",
+      "to": "2026-12-09T07:00:00.000Z",
+      "id": "a7e581fab6c4368c9586dadae811c9bf"
+    },
+    {
+      "date": "Le mercredi 9 décembre 2026 de  08:15:00 à  11:00:00",
+      "locality": "CAP MALHEUREUX",
+      "localitySlug": "cap-malheureux",
+      "streets": "MARIAMEN TEMPLE RD AND NEARBY REGION",
+      "district": "rivieredurempart",
+      "from": "2026-12-09T04:15:00.000Z",
+      "to": "2026-12-09T07:00:00.000Z",
+      "id": "03d1640635c0282b0a2c44c6d53c83aa"
     },
     {
       "date": "Le mercredi 9 décembre 2026 de  08:30:00 à  12:00:00",
