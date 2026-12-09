@@ -2,11 +2,18 @@
   "slug": "cite-chebel",
   "name": "CITE CHEBEL",
   "district": "plainewilhems",
-  "generated": "2026-12-09T10:00:22.342Z",
-  "outageCount": 41,
+  "generated": "2026-12-09T11:00:28.059Z",
+  "outageCount": 42,
   "firstOutage": "2022-03-15",
-  "lastOutage": "2026-09-17",
+  "lastOutage": "2026-12-09",
   "outages": [
+    {
+      "date": "Le mercredi 9 décembre 2026 de  14:15:00 à  16:45:00",
+      "streets": "Chebel Rd",
+      "from": "2026-12-09T10:15:00.000Z",
+      "to": "2026-12-09T12:45:00.000Z",
+      "id": "9fd03f282eee7d13a8a6a6059646d9e7"
+    },
     {
       "date": "Le jeudi 17 septembre 2026 de  08:30:00 à  15:30:00",
       "streets": "Res. Chebeque, Centre Municipale Sir Gaetan Duval, Res. Lotus, WMA Chebeque et les environs",

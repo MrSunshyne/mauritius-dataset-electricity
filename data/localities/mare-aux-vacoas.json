@@ -2,11 +2,18 @@
   "slug": "mare-aux-vacoas",
   "name": "MARE AUX VACOAS",
   "district": "plainewilhems",
-  "generated": "2026-12-09T10:00:22.394Z",
-  "outageCount": 1,
+  "generated": "2026-12-09T11:00:28.121Z",
+  "outageCount": 2,
   "firstOutage": "2025-12-17",
-  "lastOutage": "2025-12-17",
+  "lastOutage": "2026-12-09",
   "outages": [
+    {
+      "date": "Le mercredi 9 décembre 2026 de  09:30:00 à  15:00:00",
+      "streets": "FROM MARE AUX VACOAS TO  PETRIN",
+      "from": "2026-12-09T05:30:00.000Z",
+      "to": "2026-12-09T11:00:00.000Z",
+      "id": "63bb24451305124db32131108fe94a77"
+    },
     {
       "date": "Le mercredi 17 décembre 2025 de  09:20:00 à  15:00:00",
       "streets": "JET RANGE, PLAINE SOFIE & ARNAUD",
