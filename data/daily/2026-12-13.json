@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-10T13:00:25.924Z",
-  "outageCount": 4,
+  "generated": "2026-12-10T14:00:46.056Z",
+  "outageCount": 6,
   "outages": [
     {
       "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
@@ -13,6 +13,26 @@
       "from": "2026-12-13T04:30:00.000Z",
       "to": "2026-12-13T11:00:00.000Z",
       "id": "f496a4cc31ca83df604f224abe7e0a6a"
+    },
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  16:00:00",
+      "locality": "MIDLANDS",
+      "localitySlug": "midlands",
+      "streets": "Les abonnes du village de Midlands",
+      "district": "plainewilhems",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T12:00:00.000Z",
+      "id": "318e382ecc4ccf70f2c6c9b1a816693d"
+    },
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  14:30:00",
+      "locality": "FOREST SIDE",
+      "localitySlug": "forest-side",
+      "streets": "Les abonnes de Forest Side dans les perimetres de Residence La Colombe et Residence Les Jasmines.",
+      "district": "plainewilhems",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T10:30:00.000Z",
+      "id": "7ef0ecb5ead63f2dace791581a01eb0f"
     },
     {
       "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
