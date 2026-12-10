@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-10T07:00:42.686Z",
-  "outageCount": 9,
+  "generated": "2026-12-10T08:00:29.396Z",
+  "outageCount": 11,
   "outages": [
     {
       "date": "Le jeudi 10 décembre 2026 de  09:15:00 à  09:45:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-10T04:30:00.000Z",
       "to": "2026-12-10T07:00:00.000Z",
       "id": "1094758dd572f780f735831fa8d687a4"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  11:40:00 à  13:45:00",
+      "locality": "CIRCONSTANCE",
+      "localitySlug": "circonstance",
+      "streets": "CIRCONSTANCE VILLAGE",
+      "district": "moka",
+      "from": "2026-12-10T07:40:00.000Z",
+      "to": "2026-12-10T09:45:00.000Z",
+      "id": "2cd9f3f6ae64b98ed94a708e703f6949"
     },
     {
       "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  13:00:00",
@@ -83,6 +93,16 @@
       "from": "2026-12-10T04:00:00.000Z",
       "to": "2026-12-10T12:00:00.000Z",
       "id": "7055243834bb2086aa797915294e8412"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  08:00:00 à  16:00:00",
+      "locality": "CAMP CHAPELON",
+      "localitySlug": "camp-chapelon",
+      "streets": "Dans les environs des Rues Arthur Rayeroux et Rosnay",
+      "district": "portlouis",
+      "from": "2026-12-10T04:00:00.000Z",
+      "to": "2026-12-10T12:00:00.000Z",
+      "id": "c539f537f897bf20d6a4deddbe38f8ff"
     },
     {
       "date": "Le jeudi 10 décembre 2026 de  08:30:00 à  16:00:00",

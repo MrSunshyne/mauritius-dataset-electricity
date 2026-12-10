@@ -2,11 +2,18 @@
   "slug": "vallee-des-pretres",
   "name": "VALLEE DES PRETRES",
   "district": "portlouis",
-  "generated": "2026-12-10T07:00:42.831Z",
-  "outageCount": 93,
+  "generated": "2026-12-10T08:00:29.606Z",
+  "outageCount": 94,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-12-07",
+  "lastOutage": "2026-12-13",
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
+      "streets": "Dans les environs de NHDC MEDIA, La croisee Vallee des Pretres et une partie de la Rue Paul Taureau",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T11:00:00.000Z",
+      "id": "18aa9c3104c614b85c5c36760366bc0b"
+    },
     {
       "date": "Le lundi 7 décembre 2026 de  15:45:00 à  16:30:00",
       "streets": "WHOLE OF VALLEE DES PRETRES, PART OF ROUTE MILITAIRE, CITE LA CURE, SAINTE CROIX.",

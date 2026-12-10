@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Indian/Mauritius",
+  "generated": "2026-12-10T08:00:29.396Z",
+  "outageCount": 3,
+  "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
+      "locality": "VALLEE DES PRETRES",
+      "localitySlug": "vallee-des-pretres",
+      "streets": "Dans les environs de NHDC MEDIA, La croisee Vallee des Pretres et une partie de la Rue Paul Taureau",
+      "district": "portlouis",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T11:00:00.000Z",
+      "id": "18aa9c3104c614b85c5c36760366bc0b"
+    },
+    {
+      "date": "Le dimanche 13 décembre 2026 de  09:00:00 à  14:00:00",
+      "locality": "PORT-LOUIS",
+      "localitySlug": "port-louis",
+      "streets": "Les abonnes de Ward IV Port Louis habitant dans les environs des Rues Wellington, Volcy Pougnet, Independence, Harris, Jenner et Justice",
+      "district": "portlouis",
+      "from": "2026-12-13T05:00:00.000Z",
+      "to": "2026-12-13T10:00:00.000Z",
+      "id": "c707a6a1c46ed14fce7ff3363c4631cd"
+    },
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:30:00",
+      "locality": "TRANQUEBAR",
+      "localitySlug": "tranquebar",
+      "streets": "Dans les environs des Rues Langlois, Bathfield, John Kennedy, Guillaume Giquel, Crownland Tory et Du Pouce",
+      "district": "portlouis",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T11:30:00.000Z",
+      "id": "2df5ee348151718bb637cd237ab3b79a"
+    }
+  ]
+}

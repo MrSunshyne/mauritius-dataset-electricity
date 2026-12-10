@@ -2,11 +2,18 @@
   "slug": "camp-chapelon",
   "name": "CAMP CHAPELON",
   "district": "portlouis",
-  "generated": "2026-12-10T07:00:42.725Z",
-  "outageCount": 11,
+  "generated": "2026-12-10T08:00:29.444Z",
+  "outageCount": 12,
   "firstOutage": "2022-03-16",
-  "lastOutage": "2026-12-09",
+  "lastOutage": "2026-12-10",
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  08:00:00 à  16:00:00",
+      "streets": "Dans les environs des Rues Arthur Rayeroux et Rosnay",
+      "from": "2026-12-10T04:00:00.000Z",
+      "to": "2026-12-10T12:00:00.000Z",
+      "id": "c539f537f897bf20d6a4deddbe38f8ff"
+    },
     {
       "date": "Le mercredi 9 décembre 2026 de  09:00:00 à  16:00:00",
       "streets": "Dans les environs des Rues Arthur Rayeroux et Rosnay",

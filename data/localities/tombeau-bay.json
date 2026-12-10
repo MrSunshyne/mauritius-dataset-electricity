@@ -2,11 +2,18 @@
   "slug": "tombeau-bay",
   "name": "TOMBEAU BAY",
   "district": "pamplemousses",
-  "generated": "2026-12-10T07:00:42.823Z",
-  "outageCount": 148,
+  "generated": "2026-12-10T08:00:29.597Z",
+  "outageCount": 149,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-10-29",
+  "lastOutage": "2026-12-12",
   "outages": [
+    {
+      "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:00:00",
+      "streets": "Dans les environs des Rues Tresor, Aigle, Clinique du Nord, Grand Mere Grand Pere, Bay Village et une partie de la route cotiere",
+      "from": "2026-12-12T04:30:00.000Z",
+      "to": "2026-12-12T11:00:00.000Z",
+      "id": "0bb1b972cbc3c7236ab350c847a897da"
+    },
     {
       "date": "Le jeudi 29 octobre 2026 de  23:25:00 à  02:00:00",
       "streets": "Roche Bois,Tombeau Bay,Fort George",

@@ -1,9 +1,19 @@
 {
   "date": "2026-12-12",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-10T07:00:42.687Z",
-  "outageCount": 3,
+  "generated": "2026-12-10T08:00:29.396Z",
+  "outageCount": 4,
   "outages": [
+    {
+      "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:00:00",
+      "locality": "TOMBEAU BAY",
+      "localitySlug": "tombeau-bay",
+      "streets": "Dans les environs des Rues Tresor, Aigle, Clinique du Nord, Grand Mere Grand Pere, Bay Village et une partie de la route cotiere",
+      "district": "pamplemousses",
+      "from": "2026-12-12T04:30:00.000Z",
+      "to": "2026-12-12T11:00:00.000Z",
+      "id": "0bb1b972cbc3c7236ab350c847a897da"
+    },
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  14:00:00",
       "locality": "VACOAS",
