@@ -2,11 +2,18 @@
   "slug": "goodlands",
   "name": "GOODLANDS",
   "district": "rivieredurempart",
-  "generated": "2026-12-09T19:34:00.620Z",
-  "outageCount": 160,
+  "generated": "2026-12-10T06:00:26.953Z",
+  "outageCount": 161,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-12-04",
+  "lastOutage": "2026-12-12",
   "outages": [
+    {
+      "date": "Le samedi 12 décembre 2026 de  07:30:00 à  08:30:00",
+      "streets": "REGION GOODLANDS, DANS LES PERIMETRES DE MORCELLEMNT ST ANTOINE, NEW MORCELLEMENT GOODLANDS, BEAU PLATEAU ROAD, ROYAL ROAD, MORCELLEMENT PETIT VILLAGE ET MLLE JEANNE",
+      "from": "2026-12-12T03:30:00.000Z",
+      "to": "2026-12-12T04:30:00.000Z",
+      "id": "5f3ce17cad2f064a7a2e0882d98e5059"
+    },
     {
       "date": "Le vendredi 4 décembre 2026 de  09:00:00 à  14:00:00",
       "streets": "REGION GOODLANDS, DANS LES PERIMETRES DE CWA RESERVOIR ROAD, MORCELLEMENT UNATH ET TRAFFIC LIGHT BYPASS DE GOODLANDS.",

@@ -2,11 +2,32 @@
   "slug": "16eme-mile",
   "name": "16EME MILE",
   "district": "plainewilhems",
-  "generated": "2026-12-09T19:34:00.552Z",
-  "outageCount": 73,
+  "generated": "2026-12-10T06:00:26.890Z",
+  "outageCount": 76,
   "firstOutage": "2022-05-31",
-  "lastOutage": "2026-12-06",
+  "lastOutage": "2026-12-10",
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  10:45:00",
+      "streets": "ROYAL ROAD PLAINE MAGNIEN",
+      "from": "2026-12-10T05:00:00.000Z",
+      "to": "2026-12-10T06:45:00.000Z",
+      "id": "ecea845443a42571fd3eeb4c8d38db02"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  08:30:00 à  11:00:00",
+      "streets": "CLUNNY",
+      "from": "2026-12-10T04:30:00.000Z",
+      "to": "2026-12-10T07:00:00.000Z",
+      "id": "fae18bf9ed1b5b3c96a1c389e7f672e9"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  08:00:00 à  16:00:00",
+      "streets": "Dans les environs des Rues Arthur Rayeroux et Rosnay",
+      "from": "2026-12-10T04:00:00.000Z",
+      "to": "2026-12-10T12:00:00.000Z",
+      "id": "7055243834bb2086aa797915294e8412"
+    },
     {
       "date": "Le dimanche 6 décembre 2026 de  13:30:00 à  14:30:00",
       "streets": "PORKER ST MARTIN, CWA ST MARTIN, ST ANTOINE/MEDINE",

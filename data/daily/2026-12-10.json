@@ -1,9 +1,19 @@
 {
   "date": "2026-12-10",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-09T19:34:00.530Z",
-  "outageCount": 2,
+  "generated": "2026-12-10T06:00:26.871Z",
+  "outageCount": 7,
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  09:15:00 à  09:45:00",
+      "locality": "ALBION",
+      "localitySlug": "albion",
+      "streets": "UNE PARTIE DE MORC TERRE ALBION",
+      "district": "blackriver",
+      "from": "2026-12-10T05:15:00.000Z",
+      "to": "2026-12-10T05:45:00.000Z",
+      "id": "cc73e5d11ae8f319424b4e20241a3158"
+    },
     {
       "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  16:00:00",
       "locality": "RIVIERE DU POSTE",
@@ -13,6 +23,46 @@
       "from": "2026-12-10T05:00:00.000Z",
       "to": "2026-12-10T12:00:00.000Z",
       "id": "ca6f2a14c4cf8875cdfa88b2115ff23b"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  10:45:00",
+      "locality": "16EME MILE",
+      "localitySlug": "16eme-mile",
+      "streets": "ROYAL ROAD PLAINE MAGNIEN",
+      "district": "plainewilhems",
+      "from": "2026-12-10T05:00:00.000Z",
+      "to": "2026-12-10T06:45:00.000Z",
+      "id": "ecea845443a42571fd3eeb4c8d38db02"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  09:30:00 à  12:30:00",
+      "locality": "FOREST SIDE",
+      "localitySlug": "forest-side",
+      "streets": "DR BOUR/CITE ST LUC",
+      "district": "plainewilhems",
+      "from": "2026-12-10T05:30:00.000Z",
+      "to": "2026-12-10T08:30:00.000Z",
+      "id": "15b7d385c58a1cd99c5017c58e86ab9b"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  08:30:00 à  11:00:00",
+      "locality": "16EME MILE",
+      "localitySlug": "16eme-mile",
+      "streets": "CLUNNY",
+      "district": "plainewilhems",
+      "from": "2026-12-10T04:30:00.000Z",
+      "to": "2026-12-10T07:00:00.000Z",
+      "id": "fae18bf9ed1b5b3c96a1c389e7f672e9"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  08:00:00 à  16:00:00",
+      "locality": "16EME MILE",
+      "localitySlug": "16eme-mile",
+      "streets": "Dans les environs des Rues Arthur Rayeroux et Rosnay",
+      "district": "plainewilhems",
+      "from": "2026-12-10T04:00:00.000Z",
+      "to": "2026-12-10T12:00:00.000Z",
+      "id": "7055243834bb2086aa797915294e8412"
     },
     {
       "date": "Le jeudi 10 décembre 2026 de  08:30:00 à  16:00:00",

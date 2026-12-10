@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-09T19:34:00.530Z",
-  "outageCount": 1,
+  "generated": "2026-12-10T06:00:26.871Z",
+  "outageCount": 2,
   "outages": [
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  14:00:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-12T04:30:00.000Z",
       "to": "2026-12-12T10:00:00.000Z",
       "id": "57b68283789ca3de7dd235de788d04a0"
+    },
+    {
+      "date": "Le samedi 12 décembre 2026 de  07:30:00 à  08:30:00",
+      "locality": "GOODLANDS",
+      "localitySlug": "goodlands",
+      "streets": "REGION GOODLANDS, DANS LES PERIMETRES DE MORCELLEMNT ST ANTOINE, NEW MORCELLEMENT GOODLANDS, BEAU PLATEAU ROAD, ROYAL ROAD, MORCELLEMENT PETIT VILLAGE ET MLLE JEANNE",
+      "district": "rivieredurempart",
+      "from": "2026-12-12T03:30:00.000Z",
+      "to": "2026-12-12T04:30:00.000Z",
+      "id": "5f3ce17cad2f064a7a2e0882d98e5059"
     }
   ]
 }
