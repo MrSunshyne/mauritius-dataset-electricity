@@ -1,9 +1,19 @@
 {
   "date": "2026-12-12",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-10T09:00:24.749Z",
-  "outageCount": 4,
+  "generated": "2026-12-10T10:00:24.520Z",
+  "outageCount": 5,
   "outages": [
+    {
+      "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:00:00",
+      "locality": "SAINT PIERRE",
+      "localitySlug": "saint-pierre",
+      "streets": "MORC BLUE PRINT, VRS L’AVENIR, SHIVALA ROAD, MOHIT ROAD, MORC FRANGIPANE ET LES ENVIRONS",
+      "district": "moka",
+      "from": "2026-12-12T04:30:00.000Z",
+      "to": "2026-12-12T11:00:00.000Z",
+      "id": "9dc0a8695aada5ea6daa52b3828aced0"
+    },
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:00:00",
       "locality": "TOMBEAU BAY",
