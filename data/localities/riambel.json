@@ -2,11 +2,18 @@
   "slug": "riambel",
   "name": "RIAMBEL",
   "district": "savanne",
-  "generated": "2026-12-10T10:00:24.683Z",
-  "outageCount": 37,
+  "generated": "2026-12-10T11:00:26.094Z",
+  "outageCount": 38,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-12-06",
+  "lastOutage": "2026-12-10",
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  14:30:00 à  17:00:00",
+      "streets": "COASTAL RD & SURROUNDINGS",
+      "from": "2026-12-10T10:30:00.000Z",
+      "to": "2026-12-10T13:00:00.000Z",
+      "id": "8510d0e38b5f477842ef0f2de2de9d3d"
+    },
     {
       "date": "Le dimanche 6 décembre 2026 de  08:00:00 à  12:00:00",
       "streets": "COASTAL RD AND SURROUNDING REGION",
