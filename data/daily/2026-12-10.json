@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-10T15:00:34.353Z",
-  "outageCount": 14,
+  "generated": "2026-12-10T16:00:29.057Z",
+  "outageCount": 16,
   "outages": [
     {
       "date": "Le jeudi 10 décembre 2026 de  09:15:00 à  09:45:00",
@@ -115,6 +115,16 @@
       "id": "15e5505dbe0cdc118419db723df29e9a"
     },
     {
+      "date": "Le jeudi 10 décembre 2026 de  19:00:00 à  22:00:00",
+      "locality": "QUATRE-BORNES",
+      "localitySlug": "quatre-bornes",
+      "streets": "AVE NAZ -AVENUE DUPERRE QUATRE-BORNES",
+      "district": "plainewilhems",
+      "from": "2026-12-10T15:00:00.000Z",
+      "to": "2026-12-10T18:00:00.000Z",
+      "id": "f15788dc4e49db7a5e0fca7087049a95"
+    },
+    {
       "date": "Le jeudi 10 décembre 2026 de  08:00:00 à  16:00:00",
       "locality": "CAMP CHAPELON",
       "localitySlug": "camp-chapelon",
@@ -143,6 +153,16 @@
       "from": "2026-12-10T04:30:00.000Z",
       "to": "2026-12-10T12:00:00.000Z",
       "id": "e92b893c6a3d08dff4fdf28c369fffc8"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  18:45:00 à  20:00:00",
+      "locality": "RODRIGUES",
+      "localitySlug": "rodrigues",
+      "streets": "GRANDE MONTAGNE-BRULEE RODRIGUES",
+      "district": "rodrigues",
+      "from": "2026-12-10T14:45:00.000Z",
+      "to": "2026-12-10T16:00:00.000Z",
+      "id": "3effd25c243bfa8264f5d1779ff6aa12"
     }
   ]
 }

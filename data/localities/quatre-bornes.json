@@ -2,11 +2,18 @@
   "slug": "quatre-bornes",
   "name": "QUATRE-BORNES",
   "district": "plainewilhems",
-  "generated": "2026-12-10T15:00:34.557Z",
-  "outageCount": 428,
+  "generated": "2026-12-10T16:00:29.223Z",
+  "outageCount": 429,
   "firstOutage": "2022-04-01",
-  "lastOutage": "2026-12-06",
+  "lastOutage": "2026-12-10",
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  19:00:00 à  22:00:00",
+      "streets": "AVE NAZ -AVENUE DUPERRE QUATRE-BORNES",
+      "from": "2026-12-10T15:00:00.000Z",
+      "to": "2026-12-10T18:00:00.000Z",
+      "id": "f15788dc4e49db7a5e0fca7087049a95"
+    },
     {
       "date": "Le dimanche 6 décembre 2026 de  14:00:00 à  15:00:00",
       "streets": "BERTHAUD, OLLIER, ANTELME, RAJCOOMAR LANE, WESTERN BOUNDARY, NORTHERN BOUNDARY, NAZ, ROTIN I & II ET LES ENVIRONS",

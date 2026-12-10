@@ -2,11 +2,18 @@
   "slug": "rodrigues",
   "name": "RODRIGUES",
   "district": "rodrigues",
-  "generated": "2026-12-10T15:00:34.576Z",
-  "outageCount": 303,
+  "generated": "2026-12-10T16:00:29.236Z",
+  "outageCount": 304,
   "firstOutage": "2022-03-15",
   "lastOutage": "2026-12-10",
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  18:45:00 à  20:00:00",
+      "streets": "GRANDE MONTAGNE-BRULEE RODRIGUES",
+      "from": "2026-12-10T14:45:00.000Z",
+      "to": "2026-12-10T16:00:00.000Z",
+      "id": "3effd25c243bfa8264f5d1779ff6aa12"
+    },
     {
       "date": "Le jeudi 10 décembre 2026 de  08:30:00 à  16:00:00",
       "streets": "Grand La Fouche Corail",
