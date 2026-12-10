@@ -2,11 +2,18 @@
   "slug": "petit-raffray",
   "name": "PETIT RAFFRAY",
   "district": "rivieredurempart",
-  "generated": "2026-12-10T06:00:27.006Z",
-  "outageCount": 88,
+  "generated": "2026-12-10T07:00:42.787Z",
+  "outageCount": 89,
   "firstOutage": "2022-03-25",
-  "lastOutage": "2026-11-05",
+  "lastOutage": "2026-12-12",
   "outages": [
+    {
+      "date": "Le samedi 12 décembre 2026 de  08:30:00 à  14:00:00",
+      "streets": "REGION PETIT RAFFRAY, DANS LES PERIMETRES DE CAMP DOMAINE ROAD ET ROYALE ROAD, PETIT RAFFRAY",
+      "from": "2026-12-12T04:30:00.000Z",
+      "to": "2026-12-12T10:00:00.000Z",
+      "id": "4d10d7d71dc580c60b0ff67a6532cc15"
+    },
     {
       "date": "Le jeudi 5 novembre 2026 de  21:40:00 à  02:00:00",
       "streets": "LES CHARMOSES & SURROUNDINGS",

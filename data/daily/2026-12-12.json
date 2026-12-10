@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-10T06:00:26.871Z",
-  "outageCount": 2,
+  "generated": "2026-12-10T07:00:42.687Z",
+  "outageCount": 3,
   "outages": [
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  14:00:00",
@@ -23,6 +23,16 @@
       "from": "2026-12-12T03:30:00.000Z",
       "to": "2026-12-12T04:30:00.000Z",
       "id": "5f3ce17cad2f064a7a2e0882d98e5059"
+    },
+    {
+      "date": "Le samedi 12 décembre 2026 de  08:30:00 à  14:00:00",
+      "locality": "PETIT RAFFRAY",
+      "localitySlug": "petit-raffray",
+      "streets": "REGION PETIT RAFFRAY, DANS LES PERIMETRES DE CAMP DOMAINE ROAD ET ROYALE ROAD, PETIT RAFFRAY",
+      "district": "rivieredurempart",
+      "from": "2026-12-12T04:30:00.000Z",
+      "to": "2026-12-12T10:00:00.000Z",
+      "id": "4d10d7d71dc580c60b0ff67a6532cc15"
     }
   ]
 }

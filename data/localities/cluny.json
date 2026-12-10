@@ -2,11 +2,18 @@
   "slug": "cluny",
   "name": "CLUNY",
   "district": "grandport",
-  "generated": "2026-12-10T06:00:26.936Z",
-  "outageCount": 17,
+  "generated": "2026-12-10T07:00:42.739Z",
+  "outageCount": 18,
   "firstOutage": "2022-05-07",
-  "lastOutage": "2026-10-04",
+  "lastOutage": "2026-12-10",
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  08:30:00 à  11:00:00",
+      "streets": "CLUNNY",
+      "from": "2026-12-10T04:30:00.000Z",
+      "to": "2026-12-10T07:00:00.000Z",
+      "id": "1094758dd572f780f735831fa8d687a4"
+    },
     {
       "date": "Le dimanche 4 octobre 2026 de  08:30:00 à  17:00:00",
       "streets": "Eau Bleu, Eau Bleu Poultry, CWA Eau Bleu Tostée, MTS Bananes, CWA Cluny, Route Royale Cluny et Bananes",

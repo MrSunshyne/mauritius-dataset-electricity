@@ -2,11 +2,18 @@
   "slug": "calebasses",
   "name": "CALEBASSES",
   "district": "pamplemousses",
-  "generated": "2026-12-10T06:00:26.916Z",
-  "outageCount": 42,
+  "generated": "2026-12-10T07:00:42.725Z",
+  "outageCount": 43,
   "firstOutage": "2022-05-15",
-  "lastOutage": "2026-11-23",
+  "lastOutage": "2026-12-10",
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  13:00:00",
+      "streets": "ARSENAL ROAD CALEBASSES",
+      "from": "2026-12-10T05:00:00.000Z",
+      "to": "2026-12-10T09:00:00.000Z",
+      "id": "24876ca34d124d915facf6d17483b7dd"
+    },
     {
       "date": "Le lundi 23 novembre 2026 de  07:00:00 à  12:00:00",
       "streets": "NEW TRUNK RD CALBASSE ET DANS LES ALENTOURS DE PINPOINT",

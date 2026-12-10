@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-10T06:00:26.871Z",
-  "outageCount": 7,
+  "generated": "2026-12-10T07:00:42.686Z",
+  "outageCount": 9,
   "outages": [
     {
       "date": "Le jeudi 10 décembre 2026 de  09:15:00 à  09:45:00",
@@ -23,6 +23,26 @@
       "from": "2026-12-10T05:00:00.000Z",
       "to": "2026-12-10T12:00:00.000Z",
       "id": "ca6f2a14c4cf8875cdfa88b2115ff23b"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  08:30:00 à  11:00:00",
+      "locality": "CLUNY",
+      "localitySlug": "cluny",
+      "streets": "CLUNNY",
+      "district": "grandport",
+      "from": "2026-12-10T04:30:00.000Z",
+      "to": "2026-12-10T07:00:00.000Z",
+      "id": "1094758dd572f780f735831fa8d687a4"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  13:00:00",
+      "locality": "CALEBASSES",
+      "localitySlug": "calebasses",
+      "streets": "ARSENAL ROAD CALEBASSES",
+      "district": "pamplemousses",
+      "from": "2026-12-10T05:00:00.000Z",
+      "to": "2026-12-10T09:00:00.000Z",
+      "id": "24876ca34d124d915facf6d17483b7dd"
     },
     {
       "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  10:45:00",
