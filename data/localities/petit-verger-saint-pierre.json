@@ -2,11 +2,18 @@
   "slug": "petit-verger-saint-pierre",
   "name": "PETIT VERGER SAINT PIERRE",
   "district": "moka",
-  "generated": "2026-12-10T08:00:29.533Z",
-  "outageCount": 16,
+  "generated": "2026-12-10T09:00:24.840Z",
+  "outageCount": 17,
   "firstOutage": "2022-07-07",
-  "lastOutage": "2026-07-04",
+  "lastOutage": "2026-12-10",
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  12:10:00 à  15:10:00",
+      "streets": "UNE PARTIE DE PETIT VERGER",
+      "from": "2026-12-10T08:10:00.000Z",
+      "to": "2026-12-10T11:10:00.000Z",
+      "id": "8401d0baa89f96c46aa4bdb2fd161733"
+    },
     {
       "date": "Le samedi 4 juillet 2026 de  08:30:00 à  15:30:00",
       "streets": "Bois Cheri Rd, Le Pouce, Riv. Baptiste, School Lane et Eglise St Pierre",

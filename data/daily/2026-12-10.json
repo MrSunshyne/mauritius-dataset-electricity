@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-10T08:00:29.396Z",
-  "outageCount": 11,
+  "generated": "2026-12-10T09:00:24.749Z",
+  "outageCount": 13,
   "outages": [
     {
       "date": "Le jeudi 10 décembre 2026 de  09:15:00 à  09:45:00",
@@ -43,6 +43,16 @@
       "from": "2026-12-10T07:40:00.000Z",
       "to": "2026-12-10T09:45:00.000Z",
       "id": "2cd9f3f6ae64b98ed94a708e703f6949"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  12:10:00 à  15:10:00",
+      "locality": "PETIT VERGER SAINT PIERRE",
+      "localitySlug": "petit-verger-saint-pierre",
+      "streets": "UNE PARTIE DE PETIT VERGER",
+      "district": "moka",
+      "from": "2026-12-10T08:10:00.000Z",
+      "to": "2026-12-10T11:10:00.000Z",
+      "id": "8401d0baa89f96c46aa4bdb2fd161733"
     },
     {
       "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  13:00:00",
@@ -93,6 +103,16 @@
       "from": "2026-12-10T04:00:00.000Z",
       "to": "2026-12-10T12:00:00.000Z",
       "id": "7055243834bb2086aa797915294e8412"
+    },
+    {
+      "date": "Le jeudi 10 décembre 2026 de  12:30:00 à  13:45:00",
+      "locality": "FOREST SIDE",
+      "localitySlug": "forest-side",
+      "streets": "CITE BOUR",
+      "district": "plainewilhems",
+      "from": "2026-12-10T08:30:00.000Z",
+      "to": "2026-12-10T09:45:00.000Z",
+      "id": "15e5505dbe0cdc118419db723df29e9a"
     },
     {
       "date": "Le jeudi 10 décembre 2026 de  08:00:00 à  16:00:00",

@@ -2,11 +2,18 @@
   "slug": "forest-side",
   "name": "FOREST SIDE",
   "district": "plainewilhems",
-  "generated": "2026-12-10T08:00:29.478Z",
-  "outageCount": 115,
+  "generated": "2026-12-10T09:00:24.807Z",
+  "outageCount": 116,
   "firstOutage": "2022-07-03",
   "lastOutage": "2026-12-10",
   "outages": [
+    {
+      "date": "Le jeudi 10 décembre 2026 de  12:30:00 à  13:45:00",
+      "streets": "CITE BOUR",
+      "from": "2026-12-10T08:30:00.000Z",
+      "to": "2026-12-10T09:45:00.000Z",
+      "id": "15e5505dbe0cdc118419db723df29e9a"
+    },
     {
       "date": "Le jeudi 10 décembre 2026 de  09:30:00 à  12:30:00",
       "streets": "DR BOUR/CITE ST LUC",
