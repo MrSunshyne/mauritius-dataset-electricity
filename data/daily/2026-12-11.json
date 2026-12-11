@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-11T11:00:26.134Z",
-  "outageCount": 8,
+  "generated": "2026-12-11T12:00:20.428Z",
+  "outageCount": 9,
   "outages": [
     {
       "date": "Le vendredi 11 décembre 2026 de  09:54:00 à  11:00:00",
@@ -15,24 +15,34 @@
       "id": "cf1f6287e2a4fe1e88766d2378f7d3a6"
     },
     {
-      "date": "Le vendredi 11 décembre 2026 de  13:55:00 à  17:00:00",
+      "date": "Le vendredi 11 décembre 2026 de  13:55:00 à  18:00:00",
       "locality": "ALBION",
       "localitySlug": "albion",
       "streets": "AVE ST GERAN, AVE VICTORY ET DANS LES ALENTOURS DE LA PLAGE",
       "district": "blackriver",
       "from": "2026-12-11T09:55:00.000Z",
-      "to": "2026-12-11T13:00:00.000Z",
-      "id": "1dc15e529d4d9592bee337d2e5b6016b"
+      "to": "2026-12-11T14:00:00.000Z",
+      "id": "a67523d8dbc01657bf2be5eb1d11c299"
     },
     {
-      "date": "Le vendredi 11 décembre 2026 de  12:10:00 à  15:00:00",
+      "date": "Le vendredi 11 décembre 2026 de  12:10:00 à  17:00:00",
       "locality": "CENTRAL FLACQ",
       "localitySlug": "central-flacq",
       "streets": "HOSPITAL LANE ET LES ALENTOURS",
       "district": "flacq",
       "from": "2026-12-11T08:10:00.000Z",
-      "to": "2026-12-11T11:00:00.000Z",
-      "id": "18fdb40ad55c806d614dd283c58d4cde"
+      "to": "2026-12-11T13:00:00.000Z",
+      "id": "6983a59c7bfa54684aae801b2f073b8c"
+    },
+    {
+      "date": "Le vendredi 11 décembre 2026 de  15:30:00 à  17:00:00",
+      "locality": "MONTAGNE BLANCHE",
+      "localitySlug": "montagne-blanche",
+      "streets": "LA POSTE ET LES ALENTOURS",
+      "district": "moka",
+      "from": "2026-12-11T11:30:00.000Z",
+      "to": "2026-12-11T13:00:00.000Z",
+      "id": "fc5a91b35fce1c7e94e6ce644bd02866"
     },
     {
       "date": "Le vendredi 11 décembre 2026 de  08:50:00 à  10:00:00",
