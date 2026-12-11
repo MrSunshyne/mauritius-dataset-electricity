@@ -1,8 +1,18 @@
 {
-  "generated": "2026-12-11T06:00:28.402Z",
+  "generated": "2026-12-11T07:00:24.870Z",
   "timezone": "Indian/Mauritius",
   "description": "Daily files contain all outages that occurred on that date in Mauritius time",
   "available": [
+    {
+      "date": "2026-12-17",
+      "file": "2026-12-17.json",
+      "outageCount": 1
+    },
+    {
+      "date": "2026-12-16",
+      "file": "2026-12-16.json",
+      "outageCount": 1
+    },
     {
       "date": "2026-12-14",
       "file": "2026-12-14.json",
@@ -11,7 +21,7 @@
     {
       "date": "2026-12-13",
       "file": "2026-12-13.json",
-      "outageCount": 8
+      "outageCount": 10
     },
     {
       "date": "2026-12-12",

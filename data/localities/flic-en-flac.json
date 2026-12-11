@@ -2,11 +2,18 @@
   "slug": "flic-en-flac",
   "name": "FLIC-EN-FLAC",
   "district": "blackriver",
-  "generated": "2026-12-11T06:00:28.508Z",
-  "outageCount": 249,
+  "generated": "2026-12-11T07:00:24.964Z",
+  "outageCount": 250,
   "firstOutage": "2022-03-16",
-  "lastOutage": "2026-12-14",
+  "lastOutage": "2026-12-16",
   "outages": [
+    {
+      "date": "Le mercredi 16 décembre 2026 de  08:30:00 à  15:30:00",
+      "streets": "Morc Anna Flic en Flac, L’Ave Moulin Cassé, Ave des Truites, Ave des Marlins, Ave des Merrous, Ave des Marsoins, Ave des Capitaines, Ave Sunset, Ave Soufleur, Morc Bismic, Ave des Aigle, Ave des Serins, Ave des Cocotiers, Ave des Faucons, Ave Petite Marie e Ave des Verger",
+      "from": "2026-12-16T04:30:00.000Z",
+      "to": "2026-12-16T11:30:00.000Z",
+      "id": "8687cf08a620de1cafe91e809e23c7ae"
+    },
     {
       "date": "Le lundi 14 décembre 2026 de  08:30:00 à  16:00:00",
       "streets": "Dane le Morc de Chazal L’Ave des Pelicans, Ave des Albatross, Ave des Mouettes, Ave des Perroquets, Ave des Pivers, Ave des Toucans, Ave des Tourtereaux, Ave des Bengalis, Ave des Oies, Ave des Manguiers, Ave des Kestrels et une partie d’Ave Carrière",

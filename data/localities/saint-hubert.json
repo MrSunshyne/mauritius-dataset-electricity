@@ -2,11 +2,18 @@
   "slug": "saint-hubert",
   "name": "SAINT HUBERT",
   "district": "grandport",
-  "generated": "2026-12-11T06:00:28.630Z",
-  "outageCount": 15,
+  "generated": "2026-12-11T07:00:25.061Z",
+  "outageCount": 16,
   "firstOutage": "2022-05-13",
-  "lastOutage": "2026-09-10",
+  "lastOutage": "2026-12-17",
   "outages": [
+    {
+      "date": "Le jeudi 17 décembre 2026 de  08:30:00 à  14:00:00",
+      "streets": "Saint Hubert, Saint Hilaire, Riche En Eau, Mare Chicose, Beau Jardin et Le Val",
+      "from": "2026-12-17T04:30:00.000Z",
+      "to": "2026-12-17T10:00:00.000Z",
+      "id": "b85454c56c9e94b8da020e23b683cbe5"
+    },
     {
       "date": "Le jeudi 10 septembre 2026 de  20:45:00 à  01:00:00",
       "streets": "ROYAL RD AND NEARBY REGION",
