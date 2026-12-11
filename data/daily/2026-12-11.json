@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-11T15:00:25.083Z",
-  "outageCount": 9,
+  "generated": "2026-12-11T16:00:26.130Z",
+  "outageCount": 10,
   "outages": [
     {
       "date": "Le vendredi 11 décembre 2026 de  09:54:00 à  11:00:00",
@@ -73,6 +73,16 @@
       "from": "2026-12-11T05:00:00.000Z",
       "to": "2026-12-11T08:00:00.000Z",
       "id": "c4ee6ab5ee7a83c81d5888d33fae88de"
+    },
+    {
+      "date": "Le vendredi 11 décembre 2026 de  19:30:00 à  00:00:00",
+      "locality": "VALLEE DES PRETRES",
+      "localitySlug": "vallee-des-pretres",
+      "streets": "Part of Military Road (Centre), Paul Taureau, NHDC Vallee Des Pretes, Ste Croix (St Gabriel, Ste Marie, Cite La Cure, Morc. La Vallee), Pere Laval, Capitaine Pontre, Morc Raffray Le Hochet T.Rouge.",
+      "district": "portlouis",
+      "from": "2026-12-11T15:30:00.000Z",
+      "to": "2026-12-10T20:00:00.000Z",
+      "id": "2d021a38f6cfab7708214acc3b177a43"
     },
     {
       "date": "Le vendredi 11 décembre 2026 de  08:00:00 à  17:00:00",
