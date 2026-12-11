@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-11T10:00:29.568Z",
-  "outageCount": 7,
+  "generated": "2026-12-11T11:00:26.134Z",
+  "outageCount": 8,
   "outages": [
     {
       "date": "Le vendredi 11 décembre 2026 de  09:54:00 à  11:00:00",
@@ -73,6 +73,16 @@
       "from": "2026-12-11T04:00:00.000Z",
       "to": "2026-12-11T12:00:00.000Z",
       "id": "f863b7c28c2749bc68140103f52cd184"
+    },
+    {
+      "date": "Le vendredi 11 décembre 2026 de  14:55:00 à  17:00:00",
+      "locality": "GRAND BASSIN",
+      "localitySlug": "grand-bassin",
+      "streets": "PLAIN PAUL MBC ET LES ALENTOURS",
+      "district": "savanne",
+      "from": "2026-12-11T10:55:00.000Z",
+      "to": "2026-12-11T13:00:00.000Z",
+      "id": "74158bf28991c00b236f0e42901e5cdd"
     }
   ]
 }

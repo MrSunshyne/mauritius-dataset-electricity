@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-11T10:00:29.568Z",
-  "outageCount": 6,
+  "generated": "2026-12-11T11:00:26.134Z",
+  "outageCount": 7,
   "outages": [
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:30:00",
@@ -63,6 +63,16 @@
       "from": "2026-12-12T04:30:00.000Z",
       "to": "2026-12-12T10:00:00.000Z",
       "id": "4d10d7d71dc580c60b0ff67a6532cc15"
+    },
+    {
+      "date": "Le samedi 12 décembre 2026 de  09:00:00 à  15:00:00",
+      "locality": "RODRIGUES",
+      "localitySlug": "rodrigues",
+      "streets": "SAINT FRANCOIS, ANSE ALI",
+      "district": "rodrigues",
+      "from": "2026-12-12T05:00:00.000Z",
+      "to": "2026-12-12T11:00:00.000Z",
+      "id": "b379a0971928694eb427a446a089bcce"
     }
   ]
 }

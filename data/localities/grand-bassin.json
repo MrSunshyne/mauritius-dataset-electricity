@@ -2,11 +2,18 @@
   "slug": "grand-bassin",
   "name": "GRAND BASSIN",
   "district": "savanne",
-  "generated": "2026-12-11T10:00:29.652Z",
-  "outageCount": 3,
+  "generated": "2026-12-11T11:00:26.188Z",
+  "outageCount": 4,
   "firstOutage": "2022-12-04",
-  "lastOutage": "2024-11-17",
+  "lastOutage": "2026-12-11",
   "outages": [
+    {
+      "date": "Le vendredi 11 décembre 2026 de  14:55:00 à  17:00:00",
+      "streets": "PLAIN PAUL MBC ET LES ALENTOURS",
+      "from": "2026-12-11T10:55:00.000Z",
+      "to": "2026-12-11T13:00:00.000Z",
+      "id": "74158bf28991c00b236f0e42901e5cdd"
+    },
     {
       "date": "Le dimanche 17 novembre 2024 de  10:00:00 à  12:00:00",
       "streets": "GRAND BASSIN",

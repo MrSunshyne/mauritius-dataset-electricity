@@ -2,11 +2,18 @@
   "slug": "palmar",
   "name": "PALMAR",
   "district": "flacq",
-  "generated": "2026-12-11T10:00:29.693Z",
-  "outageCount": 18,
+  "generated": "2026-12-11T11:00:26.215Z",
+  "outageCount": 19,
   "firstOutage": "2022-10-21",
-  "lastOutage": "2026-06-25",
+  "lastOutage": "2026-12-13",
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:00:00 à  16:00:00",
+      "streets": "DANS LES ENVIRONS DE COASTAL ROAD, VILLA BAY APPARTMENTS, CENTRE ISLAMIC, LES BADAMIERS APPARTMENTS, BRAHMAKUMARI ET LES REGIONS AVOISINANTS",
+      "from": "2026-12-13T04:00:00.000Z",
+      "to": "2026-12-13T12:00:00.000Z",
+      "id": "7615799edb8be6aaae40fd8410b85feb"
+    },
     {
       "date": "Le jeudi 25 juin 2026 de  09:00:00 à  11:00:00",
       "streets": "La route côtière près l’hôtel C Mauritius et l’hôtel Seasense.",

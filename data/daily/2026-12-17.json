@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-11T10:00:29.568Z",
-  "outageCount": 1,
+  "generated": "2026-12-11T11:00:26.134Z",
+  "outageCount": 2,
   "outages": [
     {
       "date": "Le jeudi 17 décembre 2026 de  08:30:00 à  14:00:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-17T04:30:00.000Z",
       "to": "2026-12-17T10:00:00.000Z",
       "id": "b85454c56c9e94b8da020e23b683cbe5"
+    },
+    {
+      "date": "Le jeudi 17 décembre 2026 de  08:30:00 à  15:00:00",
+      "locality": "HOLLYROOD",
+      "localitySlug": "hollyrood",
+      "streets": "Hollyrood No 1, une partie de Route Desvergues, Route Begue, Route Bonnefin, Chemin Reservoir Chemin La Source et les environs",
+      "district": "plainewilhems",
+      "from": "2026-12-17T04:30:00.000Z",
+      "to": "2026-12-17T11:00:00.000Z",
+      "id": "578715ff8762f6455482df78b1807388"
     }
   ]
 }

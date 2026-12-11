@@ -2,11 +2,18 @@
   "slug": "hollyrood",
   "name": "HOLLYROOD",
   "district": "plainewilhems",
-  "generated": "2026-12-11T10:00:29.660Z",
-  "outageCount": 34,
+  "generated": "2026-12-11T11:00:26.194Z",
+  "outageCount": 35,
   "firstOutage": "2022-05-17",
-  "lastOutage": "2026-07-06",
+  "lastOutage": "2026-12-17",
   "outages": [
+    {
+      "date": "Le jeudi 17 décembre 2026 de  08:30:00 à  15:00:00",
+      "streets": "Hollyrood No 1, une partie de Route Desvergues, Route Begue, Route Bonnefin, Chemin Reservoir Chemin La Source et les environs",
+      "from": "2026-12-17T04:30:00.000Z",
+      "to": "2026-12-17T11:00:00.000Z",
+      "id": "578715ff8762f6455482df78b1807388"
+    },
     {
       "date": "Le lundi 6 juillet 2026 de  15:00:00 à  17:00:00",
       "streets": ": Hollyrood No. 1, une partie de Route Quinze-Cantons No. 2, une partie de Route Dévergues, une partie de Route La Marie, Route Begue, Route Bonnefin, Chemin Réservoirs, Dudhee Lane, Chemin La Source, Mootoo Lane et les environs",
