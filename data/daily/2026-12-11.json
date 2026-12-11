@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-11T08:00:32.170Z",
-  "outageCount": 4,
+  "generated": "2026-12-11T09:00:27.569Z",
+  "outageCount": 6,
   "outages": [
     {
       "date": "Le vendredi 11 décembre 2026 de  09:54:00 à  11:00:00",
@@ -15,6 +15,16 @@
       "id": "cf1f6287e2a4fe1e88766d2378f7d3a6"
     },
     {
+      "date": "Le vendredi 11 décembre 2026 de  12:10:00 à  15:00:00",
+      "locality": "CENTRAL FLACQ",
+      "localitySlug": "central-flacq",
+      "streets": "HOSPITAL LANE ET LES ALENTOURS",
+      "district": "flacq",
+      "from": "2026-12-11T08:10:00.000Z",
+      "to": "2026-12-11T11:00:00.000Z",
+      "id": "18fdb40ad55c806d614dd283c58d4cde"
+    },
+    {
       "date": "Le vendredi 11 décembre 2026 de  08:50:00 à  10:00:00",
       "locality": "FOND DU SAC",
       "localitySlug": "fond-du-sac",
@@ -23,6 +33,16 @@
       "from": "2026-12-11T04:50:00.000Z",
       "to": "2026-12-11T06:00:00.000Z",
       "id": "8a93c937a03fd09a82d7c1f26c5f09be"
+    },
+    {
+      "date": "Le vendredi 11 décembre 2026 de  12:00:00 à  13:15:00",
+      "locality": "FOREST SIDE",
+      "localitySlug": "forest-side",
+      "streets": "CELICOURT ANTHELME, LOUIS DE ROCHECOUSTE, GUSTAVE BESTEL ET DANS LES ALENTOURS DE COLLEGE IMPERIAL",
+      "district": "plainewilhems",
+      "from": "2026-12-11T08:00:00.000Z",
+      "to": "2026-12-11T09:15:00.000Z",
+      "id": "17f9aab4f7dcceb76b9150ce7e9a4ab8"
     },
     {
       "date": "Le vendredi 11 décembre 2026 de  09:00:00 à  12:00:00",
