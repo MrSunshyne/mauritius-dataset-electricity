@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T21:32:37.851Z",
+  "generated": "2026-12-11T06:00:28.665Z",
   "description": "All outages grouped by locality",
   "localityCount": 459,
   "localities": [
@@ -25,10 +25,10 @@
       "slug": "albion",
       "name": "ALBION",
       "district": "blackriver",
-      "outageCount": 144,
+      "outageCount": 145,
       "file": "albion.json",
       "firstOutage": "2022-06-06",
-      "lastOutage": "2026-12-10"
+      "lastOutage": "2026-12-12"
     },
     {
       "slug": "allee-brillant-castel",
@@ -1483,10 +1483,10 @@
       "slug": "flic-en-flac",
       "name": "FLIC-EN-FLAC",
       "district": "blackriver",
-      "outageCount": 247,
+      "outageCount": 249,
       "file": "flic-en-flac.json",
       "firstOutage": "2022-03-16",
-      "lastOutage": "2026-11-14"
+      "lastOutage": "2026-12-14"
     },
     {
       "slug": "floreal",
@@ -1501,10 +1501,10 @@
       "slug": "fond-du-sac",
       "name": "FOND DU SAC",
       "district": "pamplemousses",
-      "outageCount": 48,
+      "outageCount": 49,
       "file": "fond-du-sac.json",
       "firstOutage": "2022-06-16",
-      "lastOutage": "2026-11-07"
+      "lastOutage": "2026-12-11"
     },
     {
       "slug": "fond-la-bonte",
@@ -2158,10 +2158,10 @@
       "slug": "lower-vale",
       "name": "LOWER VALE",
       "district": "rivieredurempart",
-      "outageCount": 22,
+      "outageCount": 23,
       "file": "lower-vale.json",
       "firstOutage": "2022-08-18",
-      "lastOutage": "2026-09-25"
+      "lastOutage": "2026-12-13"
     },
     {
       "slug": "mahebourg",
@@ -2500,10 +2500,10 @@
       "slug": "montagne-blanche",
       "name": "MONTAGNE BLANCHE",
       "district": "moka",
-      "outageCount": 48,
+      "outageCount": 49,
       "file": "montagne-blanche.json",
       "firstOutage": "2022-03-23",
-      "lastOutage": "2026-10-29"
+      "lastOutage": "2026-12-14"
     },
     {
       "slug": "montagne-cabris-est",
@@ -3013,10 +3013,10 @@
       "slug": "pointe-aux-sables",
       "name": "POINTE AUX SABLES",
       "district": "portlouis",
-      "outageCount": 155,
+      "outageCount": 156,
       "file": "pointe-aux-sables.json",
       "firstOutage": "2022-03-30",
-      "lastOutage": "2026-11-29"
+      "lastOutage": "2026-12-13"
     },
     {
       "slug": "pointe-d-esny",
@@ -4021,7 +4021,7 @@
       "slug": "vallee-des-pretres",
       "name": "VALLEE DES PRETRES",
       "district": "portlouis",
-      "outageCount": 94,
+      "outageCount": 95,
       "file": "vallee-des-pretres.json",
       "firstOutage": "2022-03-27",
       "lastOutage": "2026-12-13"

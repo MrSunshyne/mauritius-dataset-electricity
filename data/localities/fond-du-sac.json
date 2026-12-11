@@ -2,11 +2,18 @@
   "slug": "fond-du-sac",
   "name": "FOND DU SAC",
   "district": "pamplemousses",
-  "generated": "2026-12-10T21:32:37.485Z",
-  "outageCount": 48,
+  "generated": "2026-12-11T06:00:28.510Z",
+  "outageCount": 49,
   "firstOutage": "2022-06-16",
-  "lastOutage": "2026-11-07",
+  "lastOutage": "2026-12-11",
   "outages": [
+    {
+      "date": "Le vendredi 11 décembre 2026 de  08:50:00 à  10:00:00",
+      "streets": "MAHARANA PRATAP ST",
+      "from": "2026-12-11T04:50:00.000Z",
+      "to": "2026-12-11T06:00:00.000Z",
+      "id": "8a93c937a03fd09a82d7c1f26c5f09be"
+    },
     {
       "date": "Le samedi 7 novembre 2026 de  22:00:00 à  01:00:00",
       "streets": "ROYAL RD FOND DU SAC",

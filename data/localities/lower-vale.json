@@ -2,11 +2,18 @@
   "slug": "lower-vale",
   "name": "LOWER VALE",
   "district": "rivieredurempart",
-  "generated": "2026-12-10T21:32:37.523Z",
-  "outageCount": 22,
+  "generated": "2026-12-11T06:00:28.547Z",
+  "outageCount": 23,
   "firstOutage": "2022-08-18",
-  "lastOutage": "2026-09-25",
+  "lastOutage": "2026-12-13",
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:30:00",
+      "streets": "DANS LES PERIMETRES DE BAMBOU ROAD , LOWER VALE",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T11:30:00.000Z",
+      "id": "44c7bf9e517bd4af4a52010bb947bd9e"
+    },
     {
       "date": "Le vendredi 25 septembre 2026 de  17:40:00 à  22:00:00",
       "streets": "ROUTE ROYALE DANS LES ENVIRONS MASJID IBN TABIYA ET LES ALENTOURS.",

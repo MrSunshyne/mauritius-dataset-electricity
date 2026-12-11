@@ -2,11 +2,18 @@
   "slug": "pointe-aux-sables",
   "name": "POINTE AUX SABLES",
   "district": "portlouis",
-  "generated": "2026-12-10T21:32:37.556Z",
-  "outageCount": 155,
+  "generated": "2026-12-11T06:00:28.596Z",
+  "outageCount": 156,
   "firstOutage": "2022-03-30",
-  "lastOutage": "2026-11-29",
+  "lastOutage": "2026-12-13",
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  14:00:00",
+      "streets": "Dans les environs de Morc Sagitaire",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T10:00:00.000Z",
+      "id": "abba5a3d8cd8abbf79ba085768468211"
+    },
     {
       "date": "Le dimanche 29 novembre 2026 de 08:30:00 à 14:00:00",
       "streets": "Dans les environs de Morc Sagitaire",

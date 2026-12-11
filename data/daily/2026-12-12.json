@@ -1,9 +1,19 @@
 {
   "date": "2026-12-12",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-10T21:32:37.388Z",
-  "outageCount": 5,
+  "generated": "2026-12-11T06:00:28.401Z",
+  "outageCount": 6,
   "outages": [
+    {
+      "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:30:00",
+      "locality": "ALBION",
+      "localitySlug": "albion",
+      "streets": "La Mecque Albion, La Mecque Rd, Pivot L’Amitié, La Mecque Village, Dog Breeders et Pivot Bois Pipe, Kovil Medine",
+      "district": "blackriver",
+      "from": "2026-12-12T04:30:00.000Z",
+      "to": "2026-12-12T11:30:00.000Z",
+      "id": "334a7c7d9a607619a71c708f186157ce"
+    },
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:00:00",
       "locality": "SAINT PIERRE",

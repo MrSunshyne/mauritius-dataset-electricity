@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Indian/Mauritius",
+  "generated": "2026-12-11T06:00:28.401Z",
+  "outageCount": 2,
+  "outages": [
+    {
+      "date": "Le lundi 14 décembre 2026 de  08:30:00 à  16:00:00",
+      "locality": "FLIC-EN-FLAC",
+      "localitySlug": "flic-en-flac",
+      "streets": "Dane le Morc de Chazal L’Ave des Pelicans, Ave des Albatross, Ave des Mouettes, Ave des Perroquets, Ave des Pivers, Ave des Toucans, Ave des Tourtereaux, Ave des Bengalis, Ave des Oies, Ave des Manguiers, Ave des Kestrels et une partie d’Ave Carrière",
+      "district": "blackriver",
+      "from": "2026-12-14T04:30:00.000Z",
+      "to": "2026-12-14T12:00:00.000Z",
+      "id": "59c64cd93f377ef6093734d9fccfb303"
+    },
+    {
+      "date": "Le lundi 14 décembre 2026 de  09:00:00 à  15:00:00",
+      "locality": "MONTAGNE BLANCHE",
+      "localitySlug": "montagne-blanche",
+      "streets": "Le CEB avise les abonnés de Petit Paquet Montagne Blanche, habitant dans les périmètres et rues suivante : En partie du village de Petit Paquet, Mosque Road et ruelles avoisinantes.",
+      "district": "moka",
+      "from": "2026-12-14T05:00:00.000Z",
+      "to": "2026-12-14T11:00:00.000Z",
+      "id": "94dcc6ef7135f4a36ac8f1daa3d67bd7"
+    }
+  ]
+}

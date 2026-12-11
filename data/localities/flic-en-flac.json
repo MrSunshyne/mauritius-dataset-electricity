@@ -2,11 +2,25 @@
   "slug": "flic-en-flac",
   "name": "FLIC-EN-FLAC",
   "district": "blackriver",
-  "generated": "2026-12-10T21:32:37.483Z",
-  "outageCount": 247,
+  "generated": "2026-12-11T06:00:28.508Z",
+  "outageCount": 249,
   "firstOutage": "2022-03-16",
-  "lastOutage": "2026-11-14",
+  "lastOutage": "2026-12-14",
   "outages": [
+    {
+      "date": "Le lundi 14 décembre 2026 de  08:30:00 à  16:00:00",
+      "streets": "Dane le Morc de Chazal L’Ave des Pelicans, Ave des Albatross, Ave des Mouettes, Ave des Perroquets, Ave des Pivers, Ave des Toucans, Ave des Tourtereaux, Ave des Bengalis, Ave des Oies, Ave des Manguiers, Ave des Kestrels et une partie d’Ave Carrière",
+      "from": "2026-12-14T04:30:00.000Z",
+      "to": "2026-12-14T12:00:00.000Z",
+      "id": "59c64cd93f377ef6093734d9fccfb303"
+    },
+    {
+      "date": "Le vendredi 11 décembre 2026 de  09:54:00 à  11:00:00",
+      "streets": "MORC CHAZAL",
+      "from": "2026-12-11T05:54:00.000Z",
+      "to": "2026-12-11T07:00:00.000Z",
+      "id": "cf1f6287e2a4fe1e88766d2378f7d3a6"
+    },
     {
       "date": "Le samedi 14 novembre 2026 de  08:30:00 à  15:30:00",
       "streets": "MORC SAFELAND, MORC PALMYRE, MORC LI YAO, AVE RADAR, AVE KESTREL, AVE DES PERRUCHES, AVE DES CRECERELLES, AVE PAILLE-EN-QUEUE, AVE FLAMANTS, AVE DES COLOMBES ET AVE CAMELIA",

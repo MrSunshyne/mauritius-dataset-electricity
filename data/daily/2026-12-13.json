@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-10T21:32:37.388Z",
-  "outageCount": 6,
+  "generated": "2026-12-11T06:00:28.401Z",
+  "outageCount": 8,
   "outages": [
     {
       "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
@@ -63,6 +63,26 @@
       "from": "2026-12-13T04:30:00.000Z",
       "to": "2026-12-13T11:30:00.000Z",
       "id": "2df5ee348151718bb637cd237ab3b79a"
+    },
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  14:00:00",
+      "locality": "POINTE AUX SABLES",
+      "localitySlug": "pointe-aux-sables",
+      "streets": "Dans les environs de Morc Sagitaire",
+      "district": "portlouis",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T10:00:00.000Z",
+      "id": "abba5a3d8cd8abbf79ba085768468211"
+    },
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:30:00",
+      "locality": "LOWER VALE",
+      "localitySlug": "lower-vale",
+      "streets": "DANS LES PERIMETRES DE BAMBOU ROAD , LOWER VALE",
+      "district": "rivieredurempart",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T11:30:00.000Z",
+      "id": "44c7bf9e517bd4af4a52010bb947bd9e"
     }
   ]
 }
