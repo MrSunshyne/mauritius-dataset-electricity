@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-11T07:00:24.869Z",
-  "outageCount": 3,
+  "generated": "2026-12-11T08:00:32.170Z",
+  "outageCount": 4,
   "outages": [
     {
       "date": "Le vendredi 11 décembre 2026 de  09:54:00 à  11:00:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-11T05:00:00.000Z",
       "to": "2026-12-11T08:00:00.000Z",
       "id": "c4ee6ab5ee7a83c81d5888d33fae88de"
+    },
+    {
+      "date": "Le vendredi 11 décembre 2026 de  08:00:00 à  16:00:00",
+      "locality": "BELLE VUE MAUREL",
+      "localitySlug": "belle-vue-maurel",
+      "streets": "ROYAL RD, SHIVALA RD ET LES ALENTOURS",
+      "district": "rivieredurempart",
+      "from": "2026-12-11T04:00:00.000Z",
+      "to": "2026-12-11T12:00:00.000Z",
+      "id": "f863b7c28c2749bc68140103f52cd184"
     }
   ]
 }

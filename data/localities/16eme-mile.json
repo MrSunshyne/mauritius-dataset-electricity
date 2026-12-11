@@ -2,11 +2,18 @@
   "slug": "16eme-mile",
   "name": "16EME MILE",
   "district": "plainewilhems",
-  "generated": "2026-12-11T07:00:24.895Z",
-  "outageCount": 76,
+  "generated": "2026-12-11T08:00:32.194Z",
+  "outageCount": 77,
   "firstOutage": "2022-05-31",
-  "lastOutage": "2026-12-10",
+  "lastOutage": "2026-12-13",
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
+      "streets": "BLUE LANE, FLAT BLUE LANE, AQUARELLE ET LES ENVIRONS",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T11:00:00.000Z",
+      "id": "6bdf9604811517cd9c2e408be2e6f025"
+    },
     {
       "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  10:45:00",
       "streets": "ROYAL ROAD PLAINE MAGNIEN",
