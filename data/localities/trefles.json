@@ -2,11 +2,18 @@
   "slug": "trefles",
   "name": "TREFLES",
   "district": "plainewilhems",
-  "generated": "2026-12-12T07:00:22.613Z",
-  "outageCount": 23,
+  "generated": "2026-12-12T08:00:20.718Z",
+  "outageCount": 24,
   "firstOutage": "2022-09-25",
-  "lastOutage": "2026-12-07",
+  "lastOutage": "2026-12-13",
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
+      "streets": "BLUE LANE, FLAT BLUE LANE, AQUARELLE ET LES ENVIRONS",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T11:00:00.000Z",
+      "id": "5cbd0b7853f11a197d614669abb8d1b7"
+    },
     {
       "date": "Le lundi 7 décembre 2026 de  05:00:00 à  10:00:00",
       "streets": "GUY ROZEMONT ST, PANCHOO ST & SURROUNDINGS",
