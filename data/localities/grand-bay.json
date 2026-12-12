@@ -2,11 +2,18 @@
   "slug": "grand-bay",
   "name": "GRAND BAY",
   "district": "rivieredurempart",
-  "generated": "2026-12-11T22:34:54.986Z",
-  "outageCount": 138,
+  "generated": "2026-12-12T06:00:31.607Z",
+  "outageCount": 139,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-12-07",
+  "lastOutage": "2026-12-12",
   "outages": [
+    {
+      "date": "Le samedi 12 décembre 2026 de  12:30:00 à  14:00:00",
+      "streets": "Petit Raffray,Calodyne,Bain Boeuf,St Francois,Pavillon,Chemin 20 Pied,",
+      "from": "2026-12-12T08:30:00.000Z",
+      "to": "2026-12-12T10:00:00.000Z",
+      "id": "0b57c13a35a0b0d834250be63fc1f88a"
+    },
     {
       "date": "Le lundi 7 décembre 2026 de  19:00:00 à  00:00:00",
       "streets": "CHEMIN SOTTISE ET DANS LES ENVIRONS DOMAINE LAGRANGE/LUCIOUS SPA.",

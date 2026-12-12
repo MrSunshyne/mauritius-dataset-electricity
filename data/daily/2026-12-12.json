@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-11T22:34:54.904Z",
-  "outageCount": 8,
+  "generated": "2026-12-12T06:00:31.487Z",
+  "outageCount": 10,
   "outages": [
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:30:00",
@@ -73,6 +73,26 @@
       "from": "2026-12-12T04:30:00.000Z",
       "to": "2026-12-12T10:00:00.000Z",
       "id": "4d10d7d71dc580c60b0ff67a6532cc15"
+    },
+    {
+      "date": "Le samedi 12 décembre 2026 de  09:45:00 à  10:45:00",
+      "locality": "BELLE VUE MAUREL",
+      "localitySlug": "belle-vue-maurel",
+      "streets": "Belle Vue Maurel",
+      "district": "rivieredurempart",
+      "from": "2026-12-12T05:45:00.000Z",
+      "to": "2026-12-12T06:45:00.000Z",
+      "id": "61950f8844873d8659bc7bb90a20463c"
+    },
+    {
+      "date": "Le samedi 12 décembre 2026 de  12:30:00 à  14:00:00",
+      "locality": "GRAND BAY",
+      "localitySlug": "grand-bay",
+      "streets": "Petit Raffray,Calodyne,Bain Boeuf,St Francois,Pavillon,Chemin 20 Pied,",
+      "district": "rivieredurempart",
+      "from": "2026-12-12T08:30:00.000Z",
+      "to": "2026-12-12T10:00:00.000Z",
+      "id": "0b57c13a35a0b0d834250be63fc1f88a"
     },
     {
       "date": "Le samedi 12 décembre 2026 de  09:00:00 à  15:00:00",
