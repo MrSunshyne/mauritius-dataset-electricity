@@ -2,11 +2,18 @@
   "slug": "triolet",
   "name": "TRIOLET",
   "district": "pamplemousses",
-  "generated": "2026-12-12T10:00:28.301Z",
-  "outageCount": 157,
+  "generated": "2026-12-12T11:00:30.884Z",
+  "outageCount": 158,
   "firstOutage": "2022-04-08",
-  "lastOutage": "2026-12-09",
+  "lastOutage": "2026-12-12",
   "outages": [
+    {
+      "date": "Le samedi 12 décembre 2026 de  12:00:00 à  17:00:00",
+      "streets": "FIRE STATION UP TILL MORC BHOGUN, IN THE SURROUNDINGS OF DEPOT TBS, OTV SEWRAGE WMA.",
+      "from": "2026-12-12T08:00:00.000Z",
+      "to": "2026-12-12T13:00:00.000Z",
+      "id": "4557ae37116f19db4e9638e4c1c1064e"
+    },
     {
       "date": "Le mercredi 9 décembre 2026 de  11:35:00 à  13:35:00",
       "streets": "DISPENSARY RD",

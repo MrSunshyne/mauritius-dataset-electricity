@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-12T10:00:28.087Z",
-  "outageCount": 10,
+  "generated": "2026-12-12T11:00:30.700Z",
+  "outageCount": 11,
   "outages": [
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:30:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-12T04:30:00.000Z",
       "to": "2026-12-12T11:00:00.000Z",
       "id": "0bb1b972cbc3c7236ab350c847a897da"
+    },
+    {
+      "date": "Le samedi 12 décembre 2026 de  12:00:00 à  17:00:00",
+      "locality": "TRIOLET",
+      "localitySlug": "triolet",
+      "streets": "FIRE STATION UP TILL MORC BHOGUN, IN THE SURROUNDINGS OF DEPOT TBS, OTV SEWRAGE WMA.",
+      "district": "pamplemousses",
+      "from": "2026-12-12T08:00:00.000Z",
+      "to": "2026-12-12T13:00:00.000Z",
+      "id": "4557ae37116f19db4e9638e4c1c1064e"
     },
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  14:00:00",
