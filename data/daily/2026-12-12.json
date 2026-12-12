@@ -1,8 +1,8 @@
 {
   "date": "2026-12-12",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-12T17:00:35.404Z",
-  "outageCount": 11,
+  "generated": "2026-12-12T18:00:33.421Z",
+  "outageCount": 12,
   "outages": [
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:30:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-12T04:30:00.000Z",
       "to": "2026-12-12T11:30:00.000Z",
       "id": "334a7c7d9a607619a71c708f186157ce"
+    },
+    {
+      "date": "Le samedi 12 décembre 2026 de  21:00:00 à  00:00:00",
+      "locality": "FLIC-EN-FLAC",
+      "localitySlug": "flic-en-flac",
+      "streets": "MORC PALMYRE",
+      "district": "blackriver",
+      "from": "2026-12-12T17:00:00.000Z",
+      "to": "2026-12-11T20:00:00.000Z",
+      "id": "704609d48499391c037d190d8e2aa56a"
     },
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:00:00",
