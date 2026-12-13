@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-13T16:00:36.986Z",
-  "outageCount": 22,
+  "generated": "2026-12-13T17:00:18.288Z",
+  "outageCount": 24,
   "outages": [
     {
       "date": "Le dimanche 13 décembre 2026 de  16:15:00 à  17:30:00",
@@ -73,6 +73,16 @@
       "from": "2026-12-13T04:00:00.000Z",
       "to": "2026-12-13T11:00:00.000Z",
       "id": "f152f8be70183a67bf2fd8ec8b0cd700"
+    },
+    {
+      "date": "Le dimanche 13 décembre 2026 de  19:30:00 à  00:00:00",
+      "locality": "PAMPLEMOUSSES",
+      "localitySlug": "pamplemousses",
+      "streets": "CITE EDC, EN PARTIE MORC MAISON BLANCHE ET EN PARTIE ROUTE ROYALE DANS LES ENVIRONS LA COURT PAMPLEMOUSSES.",
+      "district": "pamplemousses",
+      "from": "2026-12-13T15:30:00.000Z",
+      "to": "2026-12-12T20:00:00.000Z",
+      "id": "b4e8d52b632f14cc9adc91eec1c1e2bb"
     },
     {
       "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  17:30:00",
@@ -223,6 +233,16 @@
       "from": "2026-12-13T04:30:00.000Z",
       "to": "2026-12-13T11:30:00.000Z",
       "id": "44c7bf9e517bd4af4a52010bb947bd9e"
+    },
+    {
+      "date": "Le dimanche 13 décembre 2026 de  19:00:00 à  00:00:00",
+      "locality": "GOODLANDS",
+      "localitySlug": "goodlands",
+      "streets": "CHEMIN CENTRE SOCIAL, VERGER ROAD, KHEJOO ROAD, DANS LES ENVIRONS ECOLE GOUVERNEMENT/ASSEMBLEE DE DIEU.",
+      "district": "rivieredurempart",
+      "from": "2026-12-13T15:00:00.000Z",
+      "to": "2026-12-12T20:00:00.000Z",
+      "id": "32aa4be77f3baf87d16848bf09a28a3a"
     }
   ]
 }

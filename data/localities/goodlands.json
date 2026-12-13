@@ -2,11 +2,18 @@
   "slug": "goodlands",
   "name": "GOODLANDS",
   "district": "rivieredurempart",
-  "generated": "2026-12-13T16:00:37.051Z",
-  "outageCount": 161,
+  "generated": "2026-12-13T17:00:18.349Z",
+  "outageCount": 162,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-12-12",
+  "lastOutage": "2026-12-13",
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  19:00:00 à  00:00:00",
+      "streets": "CHEMIN CENTRE SOCIAL, VERGER ROAD, KHEJOO ROAD, DANS LES ENVIRONS ECOLE GOUVERNEMENT/ASSEMBLEE DE DIEU.",
+      "from": "2026-12-13T15:00:00.000Z",
+      "to": "2026-12-12T20:00:00.000Z",
+      "id": "32aa4be77f3baf87d16848bf09a28a3a"
+    },
     {
       "date": "Le samedi 12 décembre 2026 de  07:30:00 à  08:30:00",
       "streets": "REGION GOODLANDS, DANS LES PERIMETRES DE MORCELLEMNT ST ANTOINE, NEW MORCELLEMENT GOODLANDS, BEAU PLATEAU ROAD, ROYAL ROAD, MORCELLEMENT PETIT VILLAGE ET MLLE JEANNE",

@@ -2,11 +2,18 @@
   "slug": "pamplemousses",
   "name": "PAMPLEMOUSSES",
   "district": "pamplemousses",
-  "generated": "2026-12-13T16:00:37.083Z",
-  "outageCount": 70,
+  "generated": "2026-12-13T17:00:18.377Z",
+  "outageCount": 71,
   "firstOutage": "2022-05-08",
-  "lastOutage": "2026-12-05",
+  "lastOutage": "2026-12-13",
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  19:30:00 à  00:00:00",
+      "streets": "CITE EDC, EN PARTIE MORC MAISON BLANCHE ET EN PARTIE ROUTE ROYALE DANS LES ENVIRONS LA COURT PAMPLEMOUSSES.",
+      "from": "2026-12-13T15:30:00.000Z",
+      "to": "2026-12-12T20:00:00.000Z",
+      "id": "b4e8d52b632f14cc9adc91eec1c1e2bb"
+    },
     {
       "date": "Le samedi 5 décembre 2026 de  16:40:00 à  19:45:00",
       "streets": "MORC MAISON BLANCHE",
