@@ -2,11 +2,18 @@
   "slug": "gros-billot",
   "name": "GROS BILLOT",
   "district": "grandport",
-  "generated": "2026-12-12T21:11:03.665Z",
-  "outageCount": 7,
+  "generated": "2026-12-13T06:00:30.732Z",
+  "outageCount": 8,
   "firstOutage": "2022-04-21",
-  "lastOutage": "2026-11-26",
+  "lastOutage": "2026-12-13",
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:55:00 à  10:45:00",
+      "streets": "BOIS DOISEAUX ROAD ET LES ALENTOURS",
+      "from": "2026-12-13T04:55:00.000Z",
+      "to": "2026-12-13T06:45:00.000Z",
+      "id": "6e3e480307749195533846dbc4bdbd33"
+    },
     {
       "date": "Le jeudi 26 novembre 2026 de 08:30:00 à 11:00:00",
       "streets": "Oree & part Royal Road",

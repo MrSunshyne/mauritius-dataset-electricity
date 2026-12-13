@@ -2,11 +2,18 @@
   "slug": "cite-la-cure",
   "name": "CITE LA CURE",
   "district": "portlouis",
-  "generated": "2026-12-12T21:11:03.640Z",
-  "outageCount": 35,
+  "generated": "2026-12-13T06:00:30.713Z",
+  "outageCount": 36,
   "firstOutage": "2022-09-03",
-  "lastOutage": "2026-11-21",
+  "lastOutage": "2026-12-13",
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
+      "streets": "AGRA ST ET LES ALENTOURS",
+      "from": "2026-12-13T04:30:00.000Z",
+      "to": "2026-12-13T11:00:00.000Z",
+      "id": "4862f539454fc4a4f55736242ded0d09"
+    },
     {
       "date": "Le samedi 21 novembre 2026 de 08:30:00 à 15:00:00",
       "streets": "Dans les environs de la Rue Marjolin",

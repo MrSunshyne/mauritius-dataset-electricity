@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T21:11:03.772Z",
+  "generated": "2026-12-13T06:00:30.807Z",
   "description": "All outages grouped by locality",
   "localityCount": 459,
   "localities": [
@@ -1132,10 +1132,10 @@
       "slug": "cite-la-cure",
       "name": "CITE LA CURE",
       "district": "portlouis",
-      "outageCount": 35,
+      "outageCount": 36,
       "file": "cite-la-cure.json",
       "firstOutage": "2022-09-03",
-      "lastOutage": "2026-11-21"
+      "lastOutage": "2026-12-13"
     },
     {
       "slug": "cite-malherbes",
@@ -1213,10 +1213,10 @@
       "slug": "cluny",
       "name": "CLUNY",
       "district": "grandport",
-      "outageCount": 18,
+      "outageCount": 19,
       "file": "cluny.json",
       "firstOutage": "2022-05-07",
-      "lastOutage": "2026-12-10"
+      "lastOutage": "2026-12-13"
     },
     {
       "slug": "congomah",
@@ -1699,10 +1699,10 @@
       "slug": "gros-billot",
       "name": "GROS BILLOT",
       "district": "grandport",
-      "outageCount": 7,
+      "outageCount": 8,
       "file": "gros-billot.json",
       "firstOutage": "2022-04-21",
-      "lastOutage": "2026-11-26"
+      "lastOutage": "2026-12-13"
     },
     {
       "slug": "gros-bois",
@@ -2356,7 +2356,7 @@
       "slug": "midlands",
       "name": "MIDLANDS",
       "district": "plainewilhems",
-      "outageCount": 32,
+      "outageCount": 34,
       "file": "midlands.json",
       "firstOutage": "2022-06-10",
       "lastOutage": "2026-12-13"

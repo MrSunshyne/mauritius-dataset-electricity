@@ -2,8 +2,8 @@
   "slug": "midlands",
   "name": "MIDLANDS",
   "district": "plainewilhems",
-  "generated": "2026-12-12T21:11:03.689Z",
-  "outageCount": 32,
+  "generated": "2026-12-13T06:00:30.750Z",
+  "outageCount": 34,
   "firstOutage": "2022-06-10",
   "lastOutage": "2026-12-13",
   "outages": [
@@ -13,6 +13,20 @@
       "from": "2026-12-13T04:30:00.000Z",
       "to": "2026-12-13T12:00:00.000Z",
       "id": "318e382ecc4ccf70f2c6c9b1a816693d"
+    },
+    {
+      "date": "Le dimanche 13 décembre 2026 de  05:30:00 à  10:00:00",
+      "streets": "CHEMIN BANANE, MORC RAMDANY, LA CHAPELLE, TAMIL TEMPLE, DANS LES ALENTOURS DE BUREAU CAB, CHASEE TI DIMOUNE",
+      "from": "2026-12-13T01:30:00.000Z",
+      "to": "2026-12-13T06:00:00.000Z",
+      "id": "f996e1648ca5386bbc24c7fd2d80e92b"
+    },
+    {
+      "date": "Le dimanche 13 décembre 2026 de  05:00:00 à  07:00:00",
+      "streets": "MIDLANDS, WOOTON, FOREST SIDE, 16EME MILE, ROSE BELLE, NOUVELLE FRANCE, UNION PARK, BALISSON, BANANES, CLUNY",
+      "from": "2026-12-13T01:00:00.000Z",
+      "to": "2026-12-13T03:00:00.000Z",
+      "id": "83331ef4cea26fcd091c96b38ec490f8"
     },
     {
       "date": "Le dimanche 25 octobre 2026 de  09:00:00 à  17:00:00",

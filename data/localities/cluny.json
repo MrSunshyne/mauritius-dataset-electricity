@@ -2,11 +2,18 @@
   "slug": "cluny",
   "name": "CLUNY",
   "district": "grandport",
-  "generated": "2026-12-12T21:11:03.643Z",
-  "outageCount": 18,
+  "generated": "2026-12-13T06:00:30.715Z",
+  "outageCount": 19,
   "firstOutage": "2022-05-07",
-  "lastOutage": "2026-12-10",
+  "lastOutage": "2026-12-13",
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  09:35:00 à  14:00:00",
+      "streets": "Beemanique CWA,Hydroponics",
+      "from": "2026-12-13T05:35:00.000Z",
+      "to": "2026-12-13T10:00:00.000Z",
+      "id": "065898799070ca3c17c1a3124f65b397"
+    },
     {
       "date": "Le jeudi 10 décembre 2026 de  08:30:00 à  11:00:00",
       "streets": "CLUNNY",
