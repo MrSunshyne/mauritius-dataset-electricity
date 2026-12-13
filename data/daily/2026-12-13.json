@@ -1,9 +1,19 @@
 {
   "date": "2026-12-13",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-13T11:00:39.443Z",
-  "outageCount": 20,
+  "generated": "2026-12-13T12:00:24.264Z",
+  "outageCount": 21,
   "outages": [
+    {
+      "date": "Le dimanche 13 décembre 2026 de  16:15:00 à  17:30:00",
+      "locality": "BEAU SONGE",
+      "localitySlug": "beau-songe",
+      "streets": "morc dookhun and nearby region",
+      "district": "blackriver",
+      "from": "2026-12-13T12:15:00.000Z",
+      "to": "2026-12-13T13:30:00.000Z",
+      "id": "04eb3718c8dd401fced6bfd914febd97"
+    },
     {
       "date": "Le dimanche 13 décembre 2026 de  08:00:00 à  16:00:00",
       "locality": "PALMAR",
@@ -115,14 +125,14 @@
       "id": "6bdf9604811517cd9c2e408be2e6f025"
     },
     {
-      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
+      "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:45:00",
       "locality": "TREFLES",
       "localitySlug": "trefles",
       "streets": "BLUE LANE, FLAT BLUE LANE, AQUARELLE ET LES ENVIRONS",
       "district": "plainewilhems",
       "from": "2026-12-13T04:30:00.000Z",
-      "to": "2026-12-13T11:00:00.000Z",
-      "id": "5cbd0b7853f11a197d614669abb8d1b7"
+      "to": "2026-12-13T11:45:00.000Z",
+      "id": "700ef411450883217a14801578e5d740"
     },
     {
       "date": "Le dimanche 13 décembre 2026 de  05:30:00 à  10:00:00",
