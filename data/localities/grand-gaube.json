@@ -2,11 +2,18 @@
   "slug": "grand-gaube",
   "name": "GRAND GAUBE",
   "district": "rivieredurempart",
-  "generated": "2026-12-14T08:00:29.192Z",
-  "outageCount": 82,
+  "generated": "2026-12-14T09:00:23.958Z",
+  "outageCount": 83,
   "firstOutage": "2022-06-11",
-  "lastOutage": "2026-12-04",
+  "lastOutage": "2026-12-14",
   "outages": [
+    {
+      "date": "Le lundi 14 décembre 2026 de  11:30:00 à  14:30:00",
+      "streets": "COUACAUD LANE, COSTAL ROAD MELVILLE",
+      "from": "2026-12-14T07:30:00.000Z",
+      "to": "2026-12-14T10:30:00.000Z",
+      "id": "6451c19db98ef587edac8e410b2fe866"
+    },
     {
       "date": "Le vendredi 4 décembre 2026 de  09:00:00 à  16:00:00",
       "streets": "REGION GRAND GAUBE, RUE JOHN KENNEDY ET ROUTE ROYALE",

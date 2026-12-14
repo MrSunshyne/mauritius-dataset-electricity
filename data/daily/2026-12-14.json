@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-14T08:00:29.106Z",
-  "outageCount": 9,
+  "generated": "2026-12-14T09:00:23.858Z",
+  "outageCount": 12,
   "outages": [
     {
       "date": "Le lundi 14 décembre 2026 de  08:30:00 à  16:00:00",
@@ -35,6 +35,16 @@
       "id": "9d3b616679959051049479ebdd0208c9"
     },
     {
+      "date": "Le lundi 14 décembre 2026 de  12:45:00 à  15:30:00",
+      "locality": "RIVIERE DU POSTE",
+      "localitySlug": "riviere-du-poste",
+      "streets": "PART OF RIVIERE DU POSTE",
+      "district": "grandport",
+      "from": "2026-12-14T08:45:00.000Z",
+      "to": "2026-12-14T11:30:00.000Z",
+      "id": "ea5afcc221d2575f057d9e78e8b51613"
+    },
+    {
       "date": "Le lundi 14 décembre 2026 de  09:00:00 à  15:00:00",
       "locality": "MONTAGNE BLANCHE",
       "localitySlug": "montagne-blanche",
@@ -53,6 +63,16 @@
       "from": "2026-12-14T05:00:00.000Z",
       "to": "2026-12-14T11:00:00.000Z",
       "id": "8a67c0c7f52200624f306b197d01e86e"
+    },
+    {
+      "date": "Le lundi 14 décembre 2026 de  12:45:00 à  16:00:00",
+      "locality": "PAMPLEMOUSSES",
+      "localitySlug": "pamplemousses",
+      "streets": "CAMP DES EMBREVADES",
+      "district": "pamplemousses",
+      "from": "2026-12-14T08:45:00.000Z",
+      "to": "2026-12-14T12:00:00.000Z",
+      "id": "c8603e0b0480f87270340171009e42e2"
     },
     {
       "date": "Le lundi 14 décembre 2026 de  10:30:00 à  12:30:00",
@@ -93,6 +113,16 @@
       "from": "2026-12-14T05:00:00.000Z",
       "to": "2026-12-14T11:30:00.000Z",
       "id": "801b1eb71d748c46f9b968dea35973b5"
+    },
+    {
+      "date": "Le lundi 14 décembre 2026 de  11:30:00 à  14:30:00",
+      "locality": "GRAND GAUBE",
+      "localitySlug": "grand-gaube",
+      "streets": "COUACAUD LANE, COSTAL ROAD MELVILLE",
+      "district": "rivieredurempart",
+      "from": "2026-12-14T07:30:00.000Z",
+      "to": "2026-12-14T10:30:00.000Z",
+      "id": "6451c19db98ef587edac8e410b2fe866"
     }
   ]
 }

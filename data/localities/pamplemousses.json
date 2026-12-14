@@ -2,11 +2,18 @@
   "slug": "pamplemousses",
   "name": "PAMPLEMOUSSES",
   "district": "pamplemousses",
-  "generated": "2026-12-14T08:00:29.233Z",
-  "outageCount": 71,
+  "generated": "2026-12-14T09:00:23.988Z",
+  "outageCount": 72,
   "firstOutage": "2022-05-08",
-  "lastOutage": "2026-12-13",
+  "lastOutage": "2026-12-14",
   "outages": [
+    {
+      "date": "Le lundi 14 décembre 2026 de  12:45:00 à  16:00:00",
+      "streets": "CAMP DES EMBREVADES",
+      "from": "2026-12-14T08:45:00.000Z",
+      "to": "2026-12-14T12:00:00.000Z",
+      "id": "c8603e0b0480f87270340171009e42e2"
+    },
     {
       "date": "Le dimanche 13 décembre 2026 de  19:30:00 à  00:00:00",
       "streets": "CITE EDC, EN PARTIE MORC MAISON BLANCHE ET EN PARTIE ROUTE ROYALE DANS LES ENVIRONS LA COURT PAMPLEMOUSSES.",
