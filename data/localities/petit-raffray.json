@@ -2,11 +2,18 @@
   "slug": "petit-raffray",
   "name": "PETIT RAFFRAY",
   "district": "rivieredurempart",
-  "generated": "2026-12-13T20:31:52.051Z",
-  "outageCount": 89,
+  "generated": "2026-12-14T06:00:31.649Z",
+  "outageCount": 90,
   "firstOutage": "2022-03-25",
-  "lastOutage": "2026-12-12",
+  "lastOutage": "2026-12-14",
   "outages": [
+    {
+      "date": "Le lundi 14 décembre 2026 de  06:30:00 à  11:30:00",
+      "streets": "ROYAL ROAD, SAINT FRANCOIS TROIS BRAS",
+      "from": "2026-12-14T02:30:00.000Z",
+      "to": "2026-12-14T07:30:00.000Z",
+      "id": "1b3c7066150d54101783ffabf2e30dbe"
+    },
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  14:00:00",
       "streets": "REGION PETIT RAFFRAY, DANS LES PERIMETRES DE CAMP DOMAINE ROAD ET ROYALE ROAD, PETIT RAFFRAY",

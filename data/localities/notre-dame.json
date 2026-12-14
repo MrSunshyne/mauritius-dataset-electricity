@@ -2,11 +2,18 @@
   "slug": "notre-dame",
   "name": "NOTRE DAME",
   "district": "pamplemousses",
-  "generated": "2026-12-13T20:31:52.043Z",
-  "outageCount": 47,
+  "generated": "2026-12-14T06:00:31.639Z",
+  "outageCount": 48,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-12-05",
+  "lastOutage": "2026-12-14",
   "outages": [
+    {
+      "date": "Le lundi 14 décembre 2026 de  09:00:00 à  15:00:00",
+      "streets": "le village de Notre Dame",
+      "from": "2026-12-14T05:00:00.000Z",
+      "to": "2026-12-14T11:00:00.000Z",
+      "id": "8a67c0c7f52200624f306b197d01e86e"
+    },
     {
       "date": "Le samedi 5 décembre 2026 de  09:35:00 à  11:40:00",
       "streets": "DANS LES ALENTOURS DE MOSQUE ET CITE NOTRE DAME",

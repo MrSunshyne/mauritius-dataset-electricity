@@ -2,11 +2,18 @@
   "slug": "goodlands",
   "name": "GOODLANDS",
   "district": "rivieredurempart",
-  "generated": "2026-12-13T20:31:52.001Z",
-  "outageCount": 162,
+  "generated": "2026-12-14T06:00:31.583Z",
+  "outageCount": 163,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-12-13",
+  "lastOutage": "2026-12-14",
   "outages": [
+    {
+      "date": "Le lundi 14 décembre 2026 de  08:20:00 à  13:30:00",
+      "streets": "MAPOU LECLEZIO, MANA STREET, RESERVOIR ROAD, COMPLEX VEL & SURROUNDINGS",
+      "from": "2026-12-14T04:20:00.000Z",
+      "to": "2026-12-14T09:30:00.000Z",
+      "id": "be6f7ac4463f10da29537b033f7d5877"
+    },
     {
       "date": "Le dimanche 13 décembre 2026 de  19:00:00 à  00:00:00",
       "streets": "CHEMIN CENTRE SOCIAL, VERGER ROAD, KHEJOO ROAD, DANS LES ENVIRONS ECOLE GOUVERNEMENT/ASSEMBLEE DE DIEU.",

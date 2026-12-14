@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-13T20:31:51.879Z",
-  "outageCount": 2,
+  "generated": "2026-12-14T06:00:31.462Z",
+  "outageCount": 6,
   "outages": [
     {
       "date": "Le lundi 14 décembre 2026 de  08:30:00 à  16:00:00",
@@ -23,6 +23,46 @@
       "from": "2026-12-14T05:00:00.000Z",
       "to": "2026-12-14T11:00:00.000Z",
       "id": "94dcc6ef7135f4a36ac8f1daa3d67bd7"
+    },
+    {
+      "date": "Le lundi 14 décembre 2026 de  09:00:00 à  15:00:00",
+      "locality": "NOTRE DAME",
+      "localitySlug": "notre-dame",
+      "streets": "le village de Notre Dame",
+      "district": "pamplemousses",
+      "from": "2026-12-14T05:00:00.000Z",
+      "to": "2026-12-14T11:00:00.000Z",
+      "id": "8a67c0c7f52200624f306b197d01e86e"
+    },
+    {
+      "date": "Le lundi 14 décembre 2026 de  06:30:00 à  11:30:00",
+      "locality": "PETIT RAFFRAY",
+      "localitySlug": "petit-raffray",
+      "streets": "ROYAL ROAD, SAINT FRANCOIS TROIS BRAS",
+      "district": "rivieredurempart",
+      "from": "2026-12-14T02:30:00.000Z",
+      "to": "2026-12-14T07:30:00.000Z",
+      "id": "1b3c7066150d54101783ffabf2e30dbe"
+    },
+    {
+      "date": "Le lundi 14 décembre 2026 de  08:20:00 à  13:30:00",
+      "locality": "GOODLANDS",
+      "localitySlug": "goodlands",
+      "streets": "MAPOU LECLEZIO, MANA STREET, RESERVOIR ROAD, COMPLEX VEL & SURROUNDINGS",
+      "district": "rivieredurempart",
+      "from": "2026-12-14T04:20:00.000Z",
+      "to": "2026-12-14T09:30:00.000Z",
+      "id": "be6f7ac4463f10da29537b033f7d5877"
+    },
+    {
+      "date": "Le lundi 14 décembre 2026 de  09:00:00 à  15:30:00",
+      "locality": "LOWER VALE",
+      "localitySlug": "lower-vale",
+      "streets": "REGION LOWER VALE, DANS LES PERIMETRES DE BAMBOU ROAD",
+      "district": "rivieredurempart",
+      "from": "2026-12-14T05:00:00.000Z",
+      "to": "2026-12-14T11:30:00.000Z",
+      "id": "801b1eb71d748c46f9b968dea35973b5"
     }
   ]
 }

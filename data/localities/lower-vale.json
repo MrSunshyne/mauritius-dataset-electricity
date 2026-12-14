@@ -2,11 +2,18 @@
   "slug": "lower-vale",
   "name": "LOWER VALE",
   "district": "rivieredurempart",
-  "generated": "2026-12-13T20:31:52.025Z",
-  "outageCount": 23,
+  "generated": "2026-12-14T06:00:31.615Z",
+  "outageCount": 24,
   "firstOutage": "2022-08-18",
-  "lastOutage": "2026-12-13",
+  "lastOutage": "2026-12-14",
   "outages": [
+    {
+      "date": "Le lundi 14 décembre 2026 de  09:00:00 à  15:30:00",
+      "streets": "REGION LOWER VALE, DANS LES PERIMETRES DE BAMBOU ROAD",
+      "from": "2026-12-14T05:00:00.000Z",
+      "to": "2026-12-14T11:30:00.000Z",
+      "id": "801b1eb71d748c46f9b968dea35973b5"
+    },
     {
       "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:30:00",
       "streets": "DANS LES PERIMETRES DE BAMBOU ROAD , LOWER VALE",
