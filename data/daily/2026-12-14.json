@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-14T12:00:43.707Z",
-  "outageCount": 12,
+  "generated": "2026-12-14T13:00:27.517Z",
+  "outageCount": 13,
   "outages": [
     {
       "date": "Le lundi 14 décembre 2026 de  08:30:00 à  16:00:00",
@@ -23,6 +23,16 @@
       "from": "2026-12-14T06:25:00.000Z",
       "to": "2026-12-14T08:00:00.000Z",
       "id": "c5702466321e5c3a03d55984a5fecd4b"
+    },
+    {
+      "date": "Le lundi 14 décembre 2026 de  16:00:00 à  18:30:00",
+      "locality": "FLIC-EN-FLAC",
+      "localitySlug": "flic-en-flac",
+      "streets": "MORC DECHAZAL/SAFE LAND",
+      "district": "blackriver",
+      "from": "2026-12-14T12:00:00.000Z",
+      "to": "2026-12-14T14:30:00.000Z",
+      "id": "f92f12c60eb5f28f16121046d2684c92"
     },
     {
       "date": "Le lundi 14 décembre 2026 de  10:20:00 à  11:30:00",
