@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-14T13:00:27.518Z",
-  "outageCount": 1,
+  "generated": "2026-12-14T14:00:28.591Z",
+  "outageCount": 2,
   "outages": [
     {
       "date": "Le mardi 15 décembre 2026 de  09:00:00 à  12:00:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-15T05:00:00.000Z",
       "to": "2026-12-15T08:00:00.000Z",
       "id": "1d3244230f342053ca5a30be4aaee5ef"
+    },
+    {
+      "date": "Le mardi 15 décembre 2026 de  08:30:00 à  13:00:00",
+      "locality": "FOREST SIDE",
+      "localitySlug": "forest-side",
+      "streets": "Les abonnés de Forest Side, habitant dans les périmètres et rues suivante : En partie de Coriolis Road, NHDC Jacynthe, Morcellement Soobanee, Ramparsad Lane, Pelican Lane et ruelles avoisinantes.",
+      "district": "plainewilhems",
+      "from": "2026-12-15T04:30:00.000Z",
+      "to": "2026-12-15T09:00:00.000Z",
+      "id": "64e16985cd95bd6c2a518c6251c556e6"
     }
   ]
 }

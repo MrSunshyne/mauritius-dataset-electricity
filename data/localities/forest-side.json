@@ -2,11 +2,18 @@
   "slug": "forest-side",
   "name": "FOREST SIDE",
   "district": "plainewilhems",
-  "generated": "2026-12-14T13:00:27.597Z",
-  "outageCount": 118,
+  "generated": "2026-12-14T14:00:28.701Z",
+  "outageCount": 119,
   "firstOutage": "2022-07-03",
-  "lastOutage": "2026-12-13",
+  "lastOutage": "2026-12-15",
   "outages": [
+    {
+      "date": "Le mardi 15 décembre 2026 de  08:30:00 à  13:00:00",
+      "streets": "Les abonnés de Forest Side, habitant dans les périmètres et rues suivante : En partie de Coriolis Road, NHDC Jacynthe, Morcellement Soobanee, Ramparsad Lane, Pelican Lane et ruelles avoisinantes.",
+      "from": "2026-12-15T04:30:00.000Z",
+      "to": "2026-12-15T09:00:00.000Z",
+      "id": "64e16985cd95bd6c2a518c6251c556e6"
+    },
     {
       "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  14:30:00",
       "streets": "Les abonnes de Forest Side dans les perimetres de Residence La Colombe et Residence Les Jasmines.",
