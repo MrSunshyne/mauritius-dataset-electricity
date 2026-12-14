@@ -2,11 +2,18 @@
   "slug": "bon-acceuil",
   "name": "BON  ACCEUIL",
   "district": "flacq",
-  "generated": "2026-12-14T06:00:31.523Z",
-  "outageCount": 17,
+  "generated": "2026-12-14T07:00:29.396Z",
+  "outageCount": 18,
   "firstOutage": "2022-03-29",
-  "lastOutage": "2026-12-03",
+  "lastOutage": "2026-12-14",
   "outages": [
+    {
+      "date": "Le lundi 14 décembre 2026 de  10:20:00 à  11:30:00",
+      "streets": "ROYAL ROAD, BRANCH ROAD & SURROUNDINGS",
+      "from": "2026-12-14T06:20:00.000Z",
+      "to": "2026-12-14T07:30:00.000Z",
+      "id": "9d3b616679959051049479ebdd0208c9"
+    },
     {
       "date": "Le jeudi 3 decembre 2026 de 14:30  à  16:00:00",
       "streets": "GRANDE RETRAITE-BELVEDERE-BRISEE VERDIERE",

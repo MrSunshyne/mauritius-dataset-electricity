@@ -2,11 +2,18 @@
   "slug": "long-mountain",
   "name": "LONG MOUNTAIN",
   "district": "pamplemousses",
-  "generated": "2026-12-14T06:00:31.614Z",
-  "outageCount": 34,
+  "generated": "2026-12-14T07:00:29.466Z",
+  "outageCount": 35,
   "firstOutage": "2022-05-26",
-  "lastOutage": "2026-11-12",
+  "lastOutage": "2026-12-16",
   "outages": [
+    {
+      "date": "Le mercredi 16 décembre 2026 de  09:00:00 à  12:00:00",
+      "streets": "MONTAGNE LONGUE DANS LES ENVIRONS DE MORCELLEMENT COLOMBO AND ILOT BRANCH ROAD",
+      "from": "2026-12-16T05:00:00.000Z",
+      "to": "2026-12-16T08:00:00.000Z",
+      "id": "c8b42f186c09a8d5d8a9397d1c7e3e42"
+    },
     {
       "date": "Le jeudi 12 novembre 2026 de  14:45:00 à  17:45:00",
       "streets": "ROUTE DESCOINS ET LES ENVIRONS.",

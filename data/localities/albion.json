@@ -2,11 +2,18 @@
   "slug": "albion",
   "name": "ALBION",
   "district": "blackriver",
-  "generated": "2026-12-14T06:00:31.491Z",
-  "outageCount": 146,
+  "generated": "2026-12-14T07:00:29.371Z",
+  "outageCount": 147,
   "firstOutage": "2022-06-06",
-  "lastOutage": "2026-12-12",
+  "lastOutage": "2026-12-14",
   "outages": [
+    {
+      "date": "Le lundi 14 décembre 2026 de  10:25:00 à  12:00:00",
+      "streets": "MORC DE CHAZAL",
+      "from": "2026-12-14T06:25:00.000Z",
+      "to": "2026-12-14T08:00:00.000Z",
+      "id": "c5702466321e5c3a03d55984a5fecd4b"
+    },
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:30:00",
       "streets": "La Mecque Albion, La Mecque Rd, Pivot L’Amitié, La Mecque Village, Dog Breeders et Pivot Bois Pipe, Kovil Medine",

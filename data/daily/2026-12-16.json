@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-14T06:00:31.462Z",
-  "outageCount": 1,
+  "generated": "2026-12-14T07:00:29.346Z",
+  "outageCount": 2,
   "outages": [
     {
       "date": "Le mercredi 16 décembre 2026 de  08:30:00 à  15:30:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-16T04:30:00.000Z",
       "to": "2026-12-16T11:30:00.000Z",
       "id": "8687cf08a620de1cafe91e809e23c7ae"
+    },
+    {
+      "date": "Le mercredi 16 décembre 2026 de  09:00:00 à  12:00:00",
+      "locality": "LONG MOUNTAIN",
+      "localitySlug": "long-mountain",
+      "streets": "MONTAGNE LONGUE DANS LES ENVIRONS DE MORCELLEMENT COLOMBO AND ILOT BRANCH ROAD",
+      "district": "pamplemousses",
+      "from": "2026-12-16T05:00:00.000Z",
+      "to": "2026-12-16T08:00:00.000Z",
+      "id": "c8b42f186c09a8d5d8a9397d1c7e3e42"
     }
   ]
 }

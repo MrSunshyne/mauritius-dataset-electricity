@@ -2,11 +2,18 @@
   "slug": "quatre-bornes",
   "name": "QUATRE-BORNES",
   "district": "plainewilhems",
-  "generated": "2026-12-14T06:00:31.673Z",
-  "outageCount": 430,
+  "generated": "2026-12-14T07:00:29.512Z",
+  "outageCount": 431,
   "firstOutage": "2022-04-01",
-  "lastOutage": "2026-12-12",
+  "lastOutage": "2026-12-14",
   "outages": [
+    {
+      "date": "Le lundi 14 décembre 2026 de  10:30:00 à  12:30:00",
+      "streets": "SIR WILLIAM NEWTON",
+      "from": "2026-12-14T06:30:00.000Z",
+      "to": "2026-12-14T08:30:00.000Z",
+      "id": "bbe95fba1a07abf22b82479414ce2d52"
+    },
     {
       "date": "Le samedi 12 décembre 2026 de  01:30:00 à  05:30:00",
       "streets": "STYLET AVE & SURROUNDINGS",

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-14T06:00:31.462Z",
-  "outageCount": 6,
+  "generated": "2026-12-14T07:00:29.346Z",
+  "outageCount": 9,
   "outages": [
     {
       "date": "Le lundi 14 décembre 2026 de  08:30:00 à  16:00:00",
@@ -13,6 +13,26 @@
       "from": "2026-12-14T04:30:00.000Z",
       "to": "2026-12-14T12:00:00.000Z",
       "id": "59c64cd93f377ef6093734d9fccfb303"
+    },
+    {
+      "date": "Le lundi 14 décembre 2026 de  10:25:00 à  12:00:00",
+      "locality": "ALBION",
+      "localitySlug": "albion",
+      "streets": "MORC DE CHAZAL",
+      "district": "blackriver",
+      "from": "2026-12-14T06:25:00.000Z",
+      "to": "2026-12-14T08:00:00.000Z",
+      "id": "c5702466321e5c3a03d55984a5fecd4b"
+    },
+    {
+      "date": "Le lundi 14 décembre 2026 de  10:20:00 à  11:30:00",
+      "locality": "BON  ACCEUIL",
+      "localitySlug": "bon-acceuil",
+      "streets": "ROYAL ROAD, BRANCH ROAD & SURROUNDINGS",
+      "district": "flacq",
+      "from": "2026-12-14T06:20:00.000Z",
+      "to": "2026-12-14T07:30:00.000Z",
+      "id": "9d3b616679959051049479ebdd0208c9"
     },
     {
       "date": "Le lundi 14 décembre 2026 de  09:00:00 à  15:00:00",
@@ -33,6 +53,16 @@
       "from": "2026-12-14T05:00:00.000Z",
       "to": "2026-12-14T11:00:00.000Z",
       "id": "8a67c0c7f52200624f306b197d01e86e"
+    },
+    {
+      "date": "Le lundi 14 décembre 2026 de  10:30:00 à  12:30:00",
+      "locality": "QUATRE-BORNES",
+      "localitySlug": "quatre-bornes",
+      "streets": "SIR WILLIAM NEWTON",
+      "district": "plainewilhems",
+      "from": "2026-12-14T06:30:00.000Z",
+      "to": "2026-12-14T08:30:00.000Z",
+      "id": "bbe95fba1a07abf22b82479414ce2d52"
     },
     {
       "date": "Le lundi 14 décembre 2026 de  06:30:00 à  11:30:00",
