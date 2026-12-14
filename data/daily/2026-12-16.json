@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-14T09:00:23.868Z",
-  "outageCount": 2,
+  "generated": "2026-12-14T10:00:23.391Z",
+  "outageCount": 3,
   "outages": [
     {
       "date": "Le mercredi 16 décembre 2026 de  08:30:00 à  15:30:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-16T04:30:00.000Z",
       "to": "2026-12-16T11:30:00.000Z",
       "id": "8687cf08a620de1cafe91e809e23c7ae"
+    },
+    {
+      "date": "Le mercredi 16 décembre 2026 de  09:00:00 à  12:00:00",
+      "locality": "MARE D-ALBERT",
+      "localitySlug": "mare-d-albert",
+      "streets": "Mare D’Albert habitant dans le périmètre: Narendra Lane, Cemetry Lane, Shining Lane, Goindramen Lane, Morcellement Ganga, Basant Rai Street, Kalimaye Lane, EDC La Rosa, Baboolall Hall et une partie de La Route Royale Mare D’Albert",
+      "district": "grandport",
+      "from": "2026-12-16T05:00:00.000Z",
+      "to": "2026-12-16T08:00:00.000Z",
+      "id": "b75e94ee74a921f9c268ead4d201d43e"
     },
     {
       "date": "Le mercredi 16 décembre 2026 de  09:00:00 à  12:00:00",
