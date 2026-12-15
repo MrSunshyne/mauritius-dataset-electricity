@@ -1,9 +1,19 @@
 {
   "date": "2026-12-15",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-14T23:45:14.060Z",
-  "outageCount": 2,
+  "generated": "2026-12-15T06:00:45.954Z",
+  "outageCount": 3,
   "outages": [
+    {
+      "date": "Le mardi 15 décembre 2026 de  07:50:00 à  12:00:00",
+      "locality": "FLIC-EN-FLAC",
+      "localitySlug": "flic-en-flac",
+      "streets": "ROYAL ROAD NEAR POLICE STATION",
+      "district": "blackriver",
+      "from": "2026-12-15T03:50:00.000Z",
+      "to": "2026-12-15T08:00:00.000Z",
+      "id": "7151dfcb4e7125c124841d1636cc9b8a"
+    },
     {
       "date": "Le mardi 15 décembre 2026 de  09:00:00 à  12:00:00",
       "locality": "CAMP FOUQUEREAUX",
