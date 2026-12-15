@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-15T07:00:27.390Z",
-  "outageCount": 4,
+  "generated": "2026-12-15T08:00:27.919Z",
+  "outageCount": 5,
   "outages": [
     {
       "date": "Le mardi 15 décembre 2026 de  07:50:00 à  12:00:00",
@@ -43,6 +43,16 @@
       "from": "2026-12-15T06:00:00.000Z",
       "to": "2026-12-15T08:00:00.000Z",
       "id": "a763b9ba39f71d610e5ba6d21aefb6b4"
+    },
+    {
+      "date": "Le mardi 15 décembre 2026 de  11:30:00 à  15:30:00",
+      "locality": "PEREYBERE",
+      "localitySlug": "pereybere",
+      "streets": "MORC SWAN PEREYBERE AVENUE CRESCERELLE/MOUETTE BEAU MANGUIER",
+      "district": "rivieredurempart",
+      "from": "2026-12-15T07:30:00.000Z",
+      "to": "2026-12-15T11:30:00.000Z",
+      "id": "3e466f5fea9eef4296f1ecbe6b67a049"
     }
   ]
 }

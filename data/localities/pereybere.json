@@ -2,11 +2,18 @@
   "slug": "pereybere",
   "name": "PEREYBERE",
   "district": "rivieredurempart",
-  "generated": "2026-12-15T07:00:27.481Z",
-  "outageCount": 130,
+  "generated": "2026-12-15T08:00:28.099Z",
+  "outageCount": 131,
   "firstOutage": "2022-03-25",
-  "lastOutage": "2026-12-07",
+  "lastOutage": "2026-12-15",
   "outages": [
+    {
+      "date": "Le mardi 15 décembre 2026 de  11:30:00 à  15:30:00",
+      "streets": "MORC SWAN PEREYBERE AVENUE CRESCERELLE/MOUETTE BEAU MANGUIER",
+      "from": "2026-12-15T07:30:00.000Z",
+      "to": "2026-12-15T11:30:00.000Z",
+      "id": "3e466f5fea9eef4296f1ecbe6b67a049"
+    },
     {
       "date": "Le lundi 7 décembre 2026 de  14:30:00 à  16:30:00",
       "streets": "ALLEE COCOTIERS ET LES ALENTOURS",
