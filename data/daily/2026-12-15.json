@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-15T06:00:45.954Z",
-  "outageCount": 3,
+  "generated": "2026-12-15T07:00:27.390Z",
+  "outageCount": 4,
   "outages": [
     {
       "date": "Le mardi 15 décembre 2026 de  07:50:00 à  12:00:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-15T04:30:00.000Z",
       "to": "2026-12-15T09:00:00.000Z",
       "id": "64e16985cd95bd6c2a518c6251c556e6"
+    },
+    {
+      "date": "Le mardi 15 décembre 2026 de  10:00:00 à  12:00:00",
+      "locality": "MIDLANDS",
+      "localitySlug": "midlands",
+      "streets": "WHOLE REGION",
+      "district": "plainewilhems",
+      "from": "2026-12-15T06:00:00.000Z",
+      "to": "2026-12-15T08:00:00.000Z",
+      "id": "a763b9ba39f71d610e5ba6d21aefb6b4"
     }
   ]
 }
