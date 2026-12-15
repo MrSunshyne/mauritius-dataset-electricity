@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-15T09:00:39.133Z",
-  "outageCount": 2,
+  "generated": "2026-12-15T10:00:27.581Z",
+  "outageCount": 3,
   "outages": [
     {
       "date": "Le jeudi 17 décembre 2026 de  08:30:00 à  14:00:00",
@@ -23,6 +23,16 @@
       "from": "2026-12-17T04:30:00.000Z",
       "to": "2026-12-17T11:00:00.000Z",
       "id": "578715ff8762f6455482df78b1807388"
+    },
+    {
+      "date": "Le jeudi 17 décembre 2026 de  13:00:00 à  16:00:00",
+      "locality": "PAILLES",
+      "localitySlug": "pailles",
+      "streets": "Les abonnes de Pont St Louis et Camp Chapelon habitant dans les environs des Rues Philippe Rousset, Robert Stein, Desire Sicard, Volcy de Senneville, Madrassa et Impasse Madrassa",
+      "district": "portlouis",
+      "from": "2026-12-17T09:00:00.000Z",
+      "to": "2026-12-17T12:00:00.000Z",
+      "id": "312810288998e653a528af9bbd5476ed"
     }
   ]
 }

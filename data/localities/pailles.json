@@ -2,11 +2,18 @@
   "slug": "pailles",
   "name": "PAILLES",
   "district": "portlouis",
-  "generated": "2026-12-15T09:00:39.226Z",
-  "outageCount": 88,
+  "generated": "2026-12-15T10:00:27.755Z",
+  "outageCount": 89,
   "firstOutage": "2022-03-13",
-  "lastOutage": "2026-12-09",
+  "lastOutage": "2026-12-17",
   "outages": [
+    {
+      "date": "Le jeudi 17 décembre 2026 de  13:00:00 à  16:00:00",
+      "streets": "Les abonnes de Pont St Louis et Camp Chapelon habitant dans les environs des Rues Philippe Rousset, Robert Stein, Desire Sicard, Volcy de Senneville, Madrassa et Impasse Madrassa",
+      "from": "2026-12-17T09:00:00.000Z",
+      "to": "2026-12-17T12:00:00.000Z",
+      "id": "312810288998e653a528af9bbd5476ed"
+    },
     {
       "date": "Le mercredi 9 décembre 2026 de  09:00:00 à  13:00:00",
       "streets": "Les abonnes de  Pailles Road habitant dans les environs des Rues Canal Dayot, Dr Henri Perrot, Alphonse Rolando, James Russell, Pitchen et Battery,Part GRNW",
