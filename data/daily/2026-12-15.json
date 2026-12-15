@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-15T17:00:26.037Z",
-  "outageCount": 5,
+  "generated": "2026-12-15T18:00:25.519Z",
+  "outageCount": 6,
   "outages": [
     {
       "date": "Le mardi 15 décembre 2026 de  07:50:00 à  12:00:00",
@@ -53,6 +53,16 @@
       "from": "2026-12-15T07:30:00.000Z",
       "to": "2026-12-15T11:30:00.000Z",
       "id": "3e466f5fea9eef4296f1ecbe6b67a049"
+    },
+    {
+      "date": "Le mardi 15 décembre 2026 de  21:00:00 à  01:00:00",
+      "locality": "GRAND BAY",
+      "localitySlug": "grand-bay",
+      "streets": "CAMP L-AMOUR DANS LES ENVIRONS CLUB BANANA/CHEMIN LA BONNE MARMITE.",
+      "district": "rivieredurempart",
+      "from": "2026-12-15T17:00:00.000Z",
+      "to": "2026-12-14T21:00:00.000Z",
+      "id": "3d9bcf84c2d0ba3fa7eae9ed4f876334"
     }
   ]
 }

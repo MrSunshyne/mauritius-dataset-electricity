@@ -2,11 +2,18 @@
   "slug": "grand-bay",
   "name": "GRAND BAY",
   "district": "rivieredurempart",
-  "generated": "2026-12-15T17:00:26.092Z",
-  "outageCount": 139,
+  "generated": "2026-12-15T18:00:25.633Z",
+  "outageCount": 140,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-12-12",
+  "lastOutage": "2026-12-15",
   "outages": [
+    {
+      "date": "Le mardi 15 décembre 2026 de  21:00:00 à  01:00:00",
+      "streets": "CAMP L-AMOUR DANS LES ENVIRONS CLUB BANANA/CHEMIN LA BONNE MARMITE.",
+      "from": "2026-12-15T17:00:00.000Z",
+      "to": "2026-12-14T21:00:00.000Z",
+      "id": "3d9bcf84c2d0ba3fa7eae9ed4f876334"
+    },
     {
       "date": "Le samedi 12 décembre 2026 de  12:30:00 à  14:00:00",
       "streets": "Petit Raffray,Calodyne,Bain Boeuf,St Francois,Pavillon,Chemin 20 Pied,",
