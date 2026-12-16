@@ -2,11 +2,18 @@
   "slug": "16eme-mile",
   "name": "16EME MILE",
   "district": "plainewilhems",
-  "generated": "2026-12-16T01:41:27.334Z",
-  "outageCount": 77,
+  "generated": "2026-12-16T06:00:32.473Z",
+  "outageCount": 78,
   "firstOutage": "2022-05-31",
-  "lastOutage": "2026-12-13",
+  "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  15:00:00",
+      "streets": "CWA SCHOENFELD, POULTRY SCHOENFELD RIVIERE DU REMPART ET LES ALENTOURS",
+      "from": "2026-12-18T05:00:00.000Z",
+      "to": "2026-12-18T11:00:00.000Z",
+      "id": "5f2e2068248dbc8a78faa699754e3aa1"
+    },
     {
       "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
       "streets": "BLUE LANE, FLAT BLUE LANE, AQUARELLE ET LES ENVIRONS",
