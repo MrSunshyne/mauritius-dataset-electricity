@@ -2,11 +2,18 @@
   "slug": "quartier-militaire",
   "name": "QUARTIER MILITAIRE",
   "district": "moka",
-  "generated": "2026-12-16T06:00:32.558Z",
-  "outageCount": 50,
+  "generated": "2026-12-16T07:00:26.015Z",
+  "outageCount": 51,
   "firstOutage": "2022-03-21",
-  "lastOutage": "2026-11-12",
+  "lastOutage": "2026-12-16",
   "outages": [
+    {
+      "date": "Le mercredi 16 décembre 2026 de  09:00:00 à  13:00:00",
+      "streets": "SSR RD QUARTIER-BECHARD ROAD -ROYAL RD MILITAIRE[NR MARKET]",
+      "from": "2026-12-16T05:00:00.000Z",
+      "to": "2026-12-16T09:00:00.000Z",
+      "id": "28d3e4ad74d135c92a6794ac4783b3ab"
+    },
     {
       "date": "Le jeudi 12 novembre 2026 de  15:25:00 à  22:30:00",
       "streets": "ROYAL ROAD, NEW ROAD ET DANS LES ENVIRONS FILLING INDIAN OIL.",

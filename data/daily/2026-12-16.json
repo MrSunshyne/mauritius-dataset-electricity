@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-16T06:00:32.456Z",
-  "outageCount": 4,
+  "generated": "2026-12-16T07:00:25.811Z",
+  "outageCount": 5,
   "outages": [
     {
       "date": "Le mercredi 16 décembre 2026 de  08:30:00 à  15:30:00",
@@ -23,6 +23,16 @@
       "from": "2026-12-16T05:00:00.000Z",
       "to": "2026-12-16T08:00:00.000Z",
       "id": "b75e94ee74a921f9c268ead4d201d43e"
+    },
+    {
+      "date": "Le mercredi 16 décembre 2026 de  09:00:00 à  13:00:00",
+      "locality": "QUARTIER MILITAIRE",
+      "localitySlug": "quartier-militaire",
+      "streets": "SSR RD QUARTIER-BECHARD ROAD -ROYAL RD MILITAIRE[NR MARKET]",
+      "district": "moka",
+      "from": "2026-12-16T05:00:00.000Z",
+      "to": "2026-12-16T09:00:00.000Z",
+      "id": "28d3e4ad74d135c92a6794ac4783b3ab"
     },
     {
       "date": "Le mercredi 16 décembre 2026 de  09:00:00 à  12:00:00",

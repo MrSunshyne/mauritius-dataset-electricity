@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-16T06:00:32.456Z",
-  "outageCount": 3,
+  "generated": "2026-12-16T07:00:25.811Z",
+  "outageCount": 5,
   "outages": [
     {
       "date": "Le jeudi 17 décembre 2026 de  08:30:00 à  14:00:00",
@@ -25,6 +25,16 @@
       "id": "578715ff8762f6455482df78b1807388"
     },
     {
+      "date": "Le jeudi 17 décembre 2026 de  09:30:00 à  10:30:00",
+      "locality": "QUATRE-BORNES",
+      "localitySlug": "quatre-bornes",
+      "streets": "LA LOUISE, SCHOOL LANE, LA SOURCE, PALMA ROAD, WESTERN BOUNDARY, BASSIN, GOPALSINGH ET LES ENVIRONS",
+      "district": "plainewilhems",
+      "from": "2026-12-17T05:30:00.000Z",
+      "to": "2026-12-17T06:30:00.000Z",
+      "id": "f833ada500789c3b3b3a096059446ae2"
+    },
+    {
       "date": "Le jeudi 17 décembre 2026 de  13:00:00 à  16:00:00",
       "locality": "PAILLES",
       "localitySlug": "pailles",
@@ -33,6 +43,16 @@
       "from": "2026-12-17T09:00:00.000Z",
       "to": "2026-12-17T12:00:00.000Z",
       "id": "312810288998e653a528af9bbd5476ed"
+    },
+    {
+      "date": "Le jeudi 17 décembre 2026 de  12:00:00 à  13:00:00",
+      "locality": "SOUPIRS (RODRIGUES)",
+      "localitySlug": "soupirs",
+      "streets": "Mt Charlot, Soupir,Malabar, Mont Plaisir,St Gabriel, Latanier, Pompee, Aux Claire < Battue Madame, camp Paul, Songes.",
+      "district": "rodrigues",
+      "from": "2026-12-17T08:00:00.000Z",
+      "to": "2026-12-17T09:00:00.000Z",
+      "id": "8e80ca133bdd0112a4bddc335c40a2dc"
     }
   ]
 }

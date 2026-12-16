@@ -2,11 +2,18 @@
   "slug": "quatre-bornes",
   "name": "QUATRE-BORNES",
   "district": "plainewilhems",
-  "generated": "2026-12-16T06:00:32.559Z",
-  "outageCount": 431,
+  "generated": "2026-12-16T07:00:26.017Z",
+  "outageCount": 432,
   "firstOutage": "2022-04-01",
-  "lastOutage": "2026-12-14",
+  "lastOutage": "2026-12-17",
   "outages": [
+    {
+      "date": "Le jeudi 17 décembre 2026 de  09:30:00 à  10:30:00",
+      "streets": "LA LOUISE, SCHOOL LANE, LA SOURCE, PALMA ROAD, WESTERN BOUNDARY, BASSIN, GOPALSINGH ET LES ENVIRONS",
+      "from": "2026-12-17T05:30:00.000Z",
+      "to": "2026-12-17T06:30:00.000Z",
+      "id": "f833ada500789c3b3b3a096059446ae2"
+    },
     {
       "date": "Le lundi 14 décembre 2026 de  10:30:00 à  12:30:00",
       "streets": "SIR WILLIAM NEWTON",
