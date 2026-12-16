@@ -2,11 +2,18 @@
   "slug": "plaine-des-roches",
   "name": "PLAINE DES ROCHES",
   "district": "rivieredurempart",
-  "generated": "2026-12-16T16:00:28.564Z",
-  "outageCount": 43,
+  "generated": "2026-12-16T16:25:55.514Z",
+  "outageCount": 44,
   "firstOutage": "2022-04-24",
-  "lastOutage": "2026-07-14",
+  "lastOutage": "2026-12-16",
   "outages": [
+    {
+      "date": "Le mercredi 16 décembre 2026 de  20:00:00 à  21:00:00",
+      "streets": "RAMFUL ROAD, JAGESSAR RD",
+      "from": "2026-12-16T16:00:00.000Z",
+      "to": "2026-12-16T17:00:00.000Z",
+      "id": "016ad059f82832bdef87f6b2af3fef1f"
+    },
     {
       "date": "Le mardi 14 juillet 2026 de  09:00:00 à  14:00:00",
       "streets": "ROYAL ROAD, SENEK ROAD, JAGESSUR ROAD AND RAILWAY ROAD PLAINE DES ROCHES",

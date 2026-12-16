@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-16T16:00:28.377Z",
-  "outageCount": 7,
+  "generated": "2026-12-16T16:25:55.328Z",
+  "outageCount": 8,
   "outages": [
     {
       "date": "Le jeudi 17 décembre 2026 de  08:30:00 à  14:00:00",
@@ -53,6 +53,16 @@
       "from": "2026-12-17T05:00:00.000Z",
       "to": "2026-12-17T11:00:00.000Z",
       "id": "51cfe768b5c27e0ac9fe6e612f8ab953"
+    },
+    {
+      "date": "Le jeudi 17 décembre 2026 de  12:00:00 à  13:00:00",
+      "locality": "CUREPIPE",
+      "localitySlug": "curepipe",
+      "streets": "Les abonnes de Curepipe residant aux environs de Lees Street, du Morcellement  Senneville, du Morcellement  Desmarais, de Boulle Street, de Commerson Street, de La Croix St, de Victor Hugo Lane, du Morcellement  Dalais,de limpasse Henry, de Baissac Avenue ainsi que ruelles avoisinantes.",
+      "district": "plainewilhems",
+      "from": "2026-12-17T08:00:00.000Z",
+      "to": "2026-12-17T09:00:00.000Z",
+      "id": "1bf2115483c780a1df9d063f2d03b509"
     },
     {
       "date": "Le jeudi 17 décembre 2026 de  13:00:00 à  16:00:00",

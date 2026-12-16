@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-16T16:00:28.376Z",
-  "outageCount": 10,
+  "generated": "2026-12-16T16:25:55.328Z",
+  "outageCount": 12,
   "outages": [
     {
       "date": "Le mercredi 16 décembre 2026 de  08:30:00 à  15:30:00",
@@ -85,6 +85,16 @@
       "id": "65ef6fc8ffee1faef1eebe625de31096"
     },
     {
+      "date": "Le mercredi 16 décembre 2026 de  20:15:00 à  23:30:00",
+      "locality": "ROSE-HILL",
+      "localitySlug": "rose-hill",
+      "streets": "DR BOUR AVE, STEVENSON AVE, ATCHIA LANE & SURROUNDINGS",
+      "district": "plainewilhems",
+      "from": "2026-12-16T16:15:00.000Z",
+      "to": "2026-12-16T19:30:00.000Z",
+      "id": "b854762bb4c62ddc62dbe10fb64c047c"
+    },
+    {
       "date": "Le mercredi 16 décembre 2026 de  01:45:00 à  09:00:00",
       "locality": "POINTE AUX SABLES",
       "localitySlug": "pointe-aux-sables",
@@ -103,6 +113,16 @@
       "from": "2026-12-16T12:00:00.000Z",
       "to": "2026-12-16T13:30:00.000Z",
       "id": "256b8b6cadc5fd6807b1e092507ce10c"
+    },
+    {
+      "date": "Le mercredi 16 décembre 2026 de  20:00:00 à  21:00:00",
+      "locality": "PLAINE DES ROCHES",
+      "localitySlug": "plaine-des-roches",
+      "streets": "RAMFUL ROAD, JAGESSAR RD",
+      "district": "rivieredurempart",
+      "from": "2026-12-16T16:00:00.000Z",
+      "to": "2026-12-16T17:00:00.000Z",
+      "id": "016ad059f82832bdef87f6b2af3fef1f"
     }
   ]
 }

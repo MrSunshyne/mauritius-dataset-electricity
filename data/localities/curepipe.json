@@ -2,11 +2,18 @@
   "slug": "curepipe",
   "name": "CUREPIPE",
   "district": "plainewilhems",
-  "generated": "2026-12-16T16:00:28.468Z",
-  "outageCount": 250,
+  "generated": "2026-12-16T16:25:55.424Z",
+  "outageCount": 251,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-12-05",
+  "lastOutage": "2026-12-17",
   "outages": [
+    {
+      "date": "Le jeudi 17 décembre 2026 de  12:00:00 à  13:00:00",
+      "streets": "Les abonnes de Curepipe residant aux environs de Lees Street, du Morcellement  Senneville, du Morcellement  Desmarais, de Boulle Street, de Commerson Street, de La Croix St, de Victor Hugo Lane, du Morcellement  Dalais,de limpasse Henry, de Baissac Avenue ainsi que ruelles avoisinantes.",
+      "from": "2026-12-17T08:00:00.000Z",
+      "to": "2026-12-17T09:00:00.000Z",
+      "id": "1bf2115483c780a1df9d063f2d03b509"
+    },
     {
       "date": "Le samedi 5 décembre 2026 de  11:30:00 à  12:45:00",
       "streets": "LECLEZIO STREET ET LES ALENTOURS",
