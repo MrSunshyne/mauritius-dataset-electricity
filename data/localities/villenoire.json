@@ -2,11 +2,18 @@
   "slug": "villenoire",
   "name": "VILLENOIRE",
   "district": "grandport",
-  "generated": "2026-12-16T15:00:25.102Z",
-  "outageCount": 62,
+  "generated": "2026-12-16T16:00:28.632Z",
+  "outageCount": 63,
   "firstOutage": "2022-06-10",
-  "lastOutage": "2026-11-06",
+  "lastOutage": "2026-12-16",
   "outages": [
+    {
+      "date": "Le mercredi 16 décembre 2026 de  19:45:00 à  21:00:00",
+      "streets": "PART OF PETIT BEL AIR & VILLENOIRE",
+      "from": "2026-12-16T15:45:00.000Z",
+      "to": "2026-12-16T17:00:00.000Z",
+      "id": "f758d86773d336550d948aee7dc31116"
+    },
     {
       "date": "Le vendredi 6 novembre 2026 de  10:15:00 à  12:15:00",
       "streets": "Rue Bazar et des Limites les environs",

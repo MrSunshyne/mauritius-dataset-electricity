@@ -2,11 +2,18 @@
   "slug": "la-marie",
   "name": "LA MARIE",
   "district": "plainewilhems",
-  "generated": "2026-12-16T15:00:24.975Z",
-  "outageCount": 70,
+  "generated": "2026-12-16T16:00:28.503Z",
+  "outageCount": 71,
   "firstOutage": "2022-07-07",
-  "lastOutage": "2026-11-13",
+  "lastOutage": "2026-12-17",
   "outages": [
+    {
+      "date": "Le jeudi 17 décembre 2026 de  09:00:00 à  15:00:00",
+      "streets": "Les abonnes de La Marie habitant dans les environs des   Morcellement Pousson et  VRS Pousson.",
+      "from": "2026-12-17T05:00:00.000Z",
+      "to": "2026-12-17T11:00:00.000Z",
+      "id": "51cfe768b5c27e0ac9fe6e612f8ab953"
+    },
     {
       "date": "Le vendredi 13 novembre 2026 de  10:00:00 à  14:00:00",
       "streets": "Cypruss Lane",

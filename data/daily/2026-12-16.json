@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-16T15:00:24.840Z",
-  "outageCount": 8,
+  "generated": "2026-12-16T16:00:28.376Z",
+  "outageCount": 10,
   "outages": [
     {
       "date": "Le mercredi 16 décembre 2026 de  08:30:00 à  15:30:00",
@@ -35,6 +35,16 @@
       "id": "b75e94ee74a921f9c268ead4d201d43e"
     },
     {
+      "date": "Le mercredi 16 décembre 2026 de  19:45:00 à  21:00:00",
+      "locality": "VILLENOIRE",
+      "localitySlug": "villenoire",
+      "streets": "PART OF PETIT BEL AIR & VILLENOIRE",
+      "district": "grandport",
+      "from": "2026-12-16T15:45:00.000Z",
+      "to": "2026-12-16T17:00:00.000Z",
+      "id": "f758d86773d336550d948aee7dc31116"
+    },
+    {
       "date": "Le mercredi 16 décembre 2026 de  09:00:00 à  13:00:00",
       "locality": "QUARTIER MILITAIRE",
       "localitySlug": "quartier-militaire",
@@ -63,6 +73,16 @@
       "from": "2026-12-16T14:30:00.000Z",
       "to": "2026-12-16T16:00:00.000Z",
       "id": "264d85a5118105a840b4875dc0611f47"
+    },
+    {
+      "date": "Le mercredi 16 décembre 2026 de  19:00:00 à  23:00:00",
+      "locality": "QUATRE-BORNES",
+      "localitySlug": "quatre-bornes",
+      "streets": "AVE LA FERME, AVE SEENEEVASSEN, LA SOURCE & SURROUNDINGS",
+      "district": "plainewilhems",
+      "from": "2026-12-16T15:00:00.000Z",
+      "to": "2026-12-16T19:00:00.000Z",
+      "id": "65ef6fc8ffee1faef1eebe625de31096"
     },
     {
       "date": "Le mercredi 16 décembre 2026 de  01:45:00 à  09:00:00",
