@@ -2,11 +2,18 @@
   "slug": "pointe-aux-sables",
   "name": "POINTE AUX SABLES",
   "district": "portlouis",
-  "generated": "2026-12-15T18:00:25.709Z",
-  "outageCount": 156,
+  "generated": "2026-12-16T01:41:27.513Z",
+  "outageCount": 157,
   "firstOutage": "2022-03-30",
-  "lastOutage": "2026-12-13",
+  "lastOutage": "2026-12-16",
   "outages": [
+    {
+      "date": "Le mercredi 16 décembre 2026 de  01:45:00 à  09:00:00",
+      "streets": "SERIPLUS, STANDARD LABEL, FIREMOUNT TEXTILES AND SURROUNDINGS IN JEAN BLAISE ST.",
+      "from": "2026-12-15T21:45:00.000Z",
+      "to": "2026-12-16T05:00:00.000Z",
+      "id": "699952bf2ec79232f6c507909f5c7c6d"
+    },
     {
       "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  14:00:00",
       "streets": "Dans les environs de Morc Sagitaire",
