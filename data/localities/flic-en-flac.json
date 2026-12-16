@@ -2,11 +2,18 @@
   "slug": "flic-en-flac",
   "name": "FLIC-EN-FLAC",
   "district": "blackriver",
-  "generated": "2026-12-16T13:00:31.417Z",
-  "outageCount": 253,
+  "generated": "2026-12-16T14:00:25.275Z",
+  "outageCount": 254,
   "firstOutage": "2022-03-16",
   "lastOutage": "2026-12-16",
   "outages": [
+    {
+      "date": "Le mercredi 16 décembre 2026 de  17:35:00 à  18:10:00",
+      "streets": "ESPADON AVE, SOUFLEUR AVE, MOULIN CASSEE, CHURCH & PART OF ROYAL ROAD",
+      "from": "2026-12-16T13:35:00.000Z",
+      "to": "2026-12-16T14:10:00.000Z",
+      "id": "a47ea62f875fc401c2619a586dd83e9a"
+    },
     {
       "date": "Le mercredi 16 décembre 2026 de  08:30:00 à  15:30:00",
       "streets": "Morc Anna Flic en Flac, L’Ave Moulin Cassé, Ave des Truites, Ave des Marlins, Ave des Merrous, Ave des Marsoins, Ave des Capitaines, Ave Sunset, Ave Soufleur, Morc Bismic, Ave des Aigle, Ave des Serins, Ave des Cocotiers, Ave des Faucons, Ave Petite Marie e Ave des Verger",

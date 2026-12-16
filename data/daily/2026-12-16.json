@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-16T13:00:31.364Z",
-  "outageCount": 6,
+  "generated": "2026-12-16T14:00:25.187Z",
+  "outageCount": 7,
   "outages": [
     {
       "date": "Le mercredi 16 décembre 2026 de  08:30:00 à  15:30:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-16T04:30:00.000Z",
       "to": "2026-12-16T11:30:00.000Z",
       "id": "8687cf08a620de1cafe91e809e23c7ae"
+    },
+    {
+      "date": "Le mercredi 16 décembre 2026 de  17:35:00 à  18:10:00",
+      "locality": "FLIC-EN-FLAC",
+      "localitySlug": "flic-en-flac",
+      "streets": "ESPADON AVE, SOUFLEUR AVE, MOULIN CASSEE, CHURCH & PART OF ROYAL ROAD",
+      "district": "blackriver",
+      "from": "2026-12-16T13:35:00.000Z",
+      "to": "2026-12-16T14:10:00.000Z",
+      "id": "a47ea62f875fc401c2619a586dd83e9a"
     },
     {
       "date": "Le mercredi 16 décembre 2026 de  09:00:00 à  12:00:00",
