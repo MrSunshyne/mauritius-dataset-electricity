@@ -2,11 +2,18 @@
   "slug": "creve-coeur",
   "name": "CREVE COEUR",
   "district": "pamplemousses",
-  "generated": "2026-12-16T14:00:25.266Z",
-  "outageCount": 33,
+  "generated": "2026-12-16T15:00:24.937Z",
+  "outageCount": 34,
   "firstOutage": "2022-04-02",
-  "lastOutage": "2026-09-25",
+  "lastOutage": "2026-12-16",
   "outages": [
+    {
+      "date": "Le mercredi 16 décembre 2026 de  18:30:00 à  20:00:00",
+      "streets": "RIVALLAND ROAD & SURROUNDINGS",
+      "from": "2026-12-16T14:30:00.000Z",
+      "to": "2026-12-16T16:00:00.000Z",
+      "id": "264d85a5118105a840b4875dc0611f47"
+    },
     {
       "date": "Le vendredi 25 septembre 2026 de  16:00:00 à  20:00:00",
       "streets": "RIVALLAND ROAD, PIETER BOTH LANE ET DANS LES ENVIRONS RESERVOIR.",

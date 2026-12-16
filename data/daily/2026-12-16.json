@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-16T14:00:25.187Z",
-  "outageCount": 7,
+  "generated": "2026-12-16T15:00:24.840Z",
+  "outageCount": 8,
   "outages": [
     {
       "date": "Le mercredi 16 décembre 2026 de  08:30:00 à  15:30:00",
@@ -53,6 +53,16 @@
       "from": "2026-12-16T05:00:00.000Z",
       "to": "2026-12-16T08:00:00.000Z",
       "id": "c8b42f186c09a8d5d8a9397d1c7e3e42"
+    },
+    {
+      "date": "Le mercredi 16 décembre 2026 de  18:30:00 à  20:00:00",
+      "locality": "CREVE COEUR",
+      "localitySlug": "creve-coeur",
+      "streets": "RIVALLAND ROAD & SURROUNDINGS",
+      "district": "pamplemousses",
+      "from": "2026-12-16T14:30:00.000Z",
+      "to": "2026-12-16T16:00:00.000Z",
+      "id": "264d85a5118105a840b4875dc0611f47"
     },
     {
       "date": "Le mercredi 16 décembre 2026 de  01:45:00 à  09:00:00",
