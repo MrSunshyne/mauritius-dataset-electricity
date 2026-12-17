@@ -2,11 +2,18 @@
   "slug": "bel-air",
   "name": "BEL AIR",
   "district": "flacq",
-  "generated": "2026-12-17T15:00:26.385Z",
-  "outageCount": 72,
+  "generated": "2026-12-17T16:00:20.598Z",
+  "outageCount": 73,
   "firstOutage": "2022-06-04",
-  "lastOutage": "2026-10-16",
+  "lastOutage": "2026-12-17",
   "outages": [
+    {
+      "date": "Le jeudi 17 décembre 2026 de  18:30:00 à  21:00:00",
+      "streets": "CHEMIN LA FORGE BEL AIR RIV SECHE",
+      "from": "2026-12-17T14:30:00.000Z",
+      "to": "2026-12-17T17:00:00.000Z",
+      "id": "f0b38f9cbc699d41ff29b7380142961d"
+    },
     {
       "date": "Le vendredi 16 octobre 2026 de  09:15:00 à  09:55:00",
       "streets": "BEL AIR,DEEP RIVER,OLIVIA,PONT LARDIER,KEWAL NAGAR,CLAVET,CLEMENCIA,BELLE ROSE",

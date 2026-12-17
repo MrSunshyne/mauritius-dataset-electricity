@@ -1,9 +1,19 @@
 {
   "date": "2026-12-17",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-17T15:00:26.342Z",
-  "outageCount": 10,
+  "generated": "2026-12-17T16:00:20.553Z",
+  "outageCount": 11,
   "outages": [
+    {
+      "date": "Le jeudi 17 décembre 2026 de  18:30:00 à  21:00:00",
+      "locality": "BEL AIR",
+      "localitySlug": "bel-air",
+      "streets": "CHEMIN LA FORGE BEL AIR RIV SECHE",
+      "district": "flacq",
+      "from": "2026-12-17T14:30:00.000Z",
+      "to": "2026-12-17T17:00:00.000Z",
+      "id": "f0b38f9cbc699d41ff29b7380142961d"
+    },
     {
       "date": "Le jeudi 17 décembre 2026 de  08:30:00 à  14:00:00",
       "locality": "SAINT HUBERT",
