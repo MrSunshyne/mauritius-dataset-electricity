@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-16T23:16:43.145Z",
-  "outageCount": 8,
+  "generated": "2026-12-17T06:00:26.680Z",
+  "outageCount": 9,
   "outages": [
     {
       "date": "Le jeudi 17 décembre 2026 de  08:30:00 à  14:00:00",
@@ -73,6 +73,16 @@
       "from": "2026-12-17T09:00:00.000Z",
       "to": "2026-12-17T12:00:00.000Z",
       "id": "312810288998e653a528af9bbd5476ed"
+    },
+    {
+      "date": "Le jeudi 17 décembre 2026 de  08:45:00 à  11:00:00",
+      "locality": "TYACK",
+      "localitySlug": "tyack",
+      "streets": "PART OF TYACK",
+      "district": "savanne",
+      "from": "2026-12-17T04:45:00.000Z",
+      "to": "2026-12-17T07:00:00.000Z",
+      "id": "4d312a3d95bec0d6d5d029b141382a07"
     },
     {
       "date": "Le jeudi 17 décembre 2026 de  12:00:00 à  13:00:00",
