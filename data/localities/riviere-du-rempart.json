@@ -2,11 +2,18 @@
   "slug": "riviere-du-rempart",
   "name": "RIVIERE DU REMPART",
   "district": "rivieredurempart",
-  "generated": "2026-12-18T17:00:30.587Z",
-  "outageCount": 80,
+  "generated": "2026-12-18T18:00:28.335Z",
+  "outageCount": 81,
   "firstOutage": "2022-03-20",
   "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  21:45:00 à  02:30:00",
+      "streets": "SCHOENFIELD ROAD",
+      "from": "2026-12-18T17:45:00.000Z",
+      "to": "2026-12-17T22:30:00.000Z",
+      "id": "eeb754250c575f8a94b0a3584542126f"
+    },
     {
       "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  15:00:00",
       "streets": "CWA SCHOENFELD, POULTRY SCHOENFELD RIVIERE DU REMPART ET LES ALENTOURS",

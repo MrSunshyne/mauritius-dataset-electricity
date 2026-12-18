@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-18T17:00:30.441Z",
-  "outageCount": 13,
+  "generated": "2026-12-18T18:00:28.221Z",
+  "outageCount": 14,
   "outages": [
     {
       "date": "Le vendredi 18 décembre 2026 de  15:00:00 à  15:45:00",
@@ -115,6 +115,16 @@
       "id": "52e0c640b2a5dfc21427b5c76f412c52"
     },
     {
+      "date": "Le vendredi 18 décembre 2026 de  21:45:00 à  02:30:00",
+      "locality": "RIVIERE DU REMPART",
+      "localitySlug": "riviere-du-rempart",
+      "streets": "SCHOENFIELD ROAD",
+      "district": "rivieredurempart",
+      "from": "2026-12-18T17:45:00.000Z",
+      "to": "2026-12-17T22:30:00.000Z",
+      "id": "eeb754250c575f8a94b0a3584542126f"
+    },
+    {
       "date": "Le vendredi 18 décembre 2026 de  14:00:00 à  19:00:00",
       "locality": "RIAMBEL",
       "localitySlug": "riambel",
@@ -125,14 +135,14 @@
       "id": "9ba1357316e66d230958230ae9036d00"
     },
     {
-      "date": "Le vendredi 18 décembre 2026 de  18:00:00 à  20:30:00",
+      "date": "Le vendredi 18 décembre 2026 de  18:00:00 à  23:30:00",
       "locality": "RIAMBEL",
       "localitySlug": "riambel",
-      "streets": "RIAMBEL",
+      "streets": "RIAMBEL CHAMP LYS SUR MER",
       "district": "savanne",
       "from": "2026-12-18T14:00:00.000Z",
-      "to": "2026-12-18T16:30:00.000Z",
-      "id": "bc5801d8369d72ea5fdf86a8a7e48ca7"
+      "to": "2026-12-18T19:30:00.000Z",
+      "id": "4b5cab8d3b82eb3636e106e507c8b6f0"
     }
   ]
 }
