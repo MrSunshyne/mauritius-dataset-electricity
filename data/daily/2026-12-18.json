@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-18T08:00:29.344Z",
-  "outageCount": 5,
+  "generated": "2026-12-18T09:00:50.549Z",
+  "outageCount": 6,
   "outages": [
     {
       "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  11:00:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-18T05:00:00.000Z",
       "to": "2026-12-18T11:00:00.000Z",
       "id": "5f2e2068248dbc8a78faa699754e3aa1"
+    },
+    {
+      "date": "Le vendredi 18 décembre 2026 de  12:30:00 à  15:00:00",
+      "locality": "PALMA",
+      "localitySlug": "palma",
+      "streets": "CHEMIN MACHINE MORC FOONDUN PALMA QUATRE BORNES",
+      "district": "plainewilhems",
+      "from": "2026-12-18T08:30:00.000Z",
+      "to": "2026-12-18T11:00:00.000Z",
+      "id": "6f449aadc028938454b435d9aa8ce13c"
     },
     {
       "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  15:00:00",

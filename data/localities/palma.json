@@ -2,11 +2,18 @@
   "slug": "palma",
   "name": "PALMA",
   "district": "plainewilhems",
-  "generated": "2026-12-18T08:00:29.525Z",
-  "outageCount": 70,
+  "generated": "2026-12-18T09:00:50.644Z",
+  "outageCount": 71,
   "firstOutage": "2022-04-12",
-  "lastOutage": "2026-11-02",
+  "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  12:30:00 à  15:00:00",
+      "streets": "CHEMIN MACHINE MORC FOONDUN PALMA QUATRE BORNES",
+      "from": "2026-12-18T08:30:00.000Z",
+      "to": "2026-12-18T11:00:00.000Z",
+      "id": "6f449aadc028938454b435d9aa8ce13c"
+    },
     {
       "date": "Le lundi 2 novembre 2026 de  06:30:00 à  11:00:00",
       "streets": "AVENUE LASOURCE PALMA QUATRE BORNES",
