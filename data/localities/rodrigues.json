@@ -2,11 +2,18 @@
   "slug": "rodrigues",
   "name": "RODRIGUES",
   "district": "rodrigues",
-  "generated": "2026-12-18T11:43:05.666Z",
-  "outageCount": 305,
+  "generated": "2026-12-18T12:00:30.999Z",
+  "outageCount": 306,
   "firstOutage": "2022-03-15",
-  "lastOutage": "2026-12-12",
+  "lastOutage": "2026-12-19",
   "outages": [
+    {
+      "date": "Le samedi 19 décembre 2026 de  08:30:00 à  15:00:00",
+      "streets": "Soupir, Malabar, Mont Plaisir, Saint Gabriel, Latanier, Sainte Famille, Pompée et Camp Paul",
+      "from": "2026-12-19T04:30:00.000Z",
+      "to": "2026-12-19T11:00:00.000Z",
+      "id": "3d442be672eaa03bf45ed04caddfaea3"
+    },
     {
       "date": "Le samedi 12 décembre 2026 de  09:00:00 à  15:00:00",
       "streets": "SAINT FRANCOIS, ANSE ALI",
