@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-20",
+  "timezone": "Indian/Mauritius",
+  "generated": "2026-12-18T08:00:29.344Z",
+  "outageCount": 2,
+  "outages": [
+    {
+      "date": "Le dimanche 20 décembre 2026 de  08:00:00 à  15:00:00",
+      "locality": "ARSENAL",
+      "localitySlug": "arsenal",
+      "streets": "Royal road Arsenal dans les environs de football playground et John Kennedy street",
+      "district": "pamplemousses",
+      "from": "2026-12-20T04:00:00.000Z",
+      "to": "2026-12-20T11:00:00.000Z",
+      "id": "796e75f2b472e480925f5d28eba7bd4e"
+    },
+    {
+      "date": "Le dimanche 20 décembre 2026 de  09:00:00 à  14:00:00",
+      "locality": "VALLEE DES PRETRES",
+      "localitySlug": "vallee-des-pretres",
+      "streets": "Dans les environs de la zone industriel MEDIA, la croisee Vallee des Pretres et une partie de la Rue Paul Taureau et la Route des Pamplemousses",
+      "district": "portlouis",
+      "from": "2026-12-20T05:00:00.000Z",
+      "to": "2026-12-20T10:00:00.000Z",
+      "id": "6052aa63e1c5bb67788ffa02899ff321"
+    }
+  ]
+}

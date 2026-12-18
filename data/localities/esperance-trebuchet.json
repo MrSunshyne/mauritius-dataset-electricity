@@ -2,11 +2,18 @@
   "slug": "esperance-trebuchet",
   "name": "ESPERANCE TREBUCHET",
   "district": "rivieredurempart",
-  "generated": "2026-12-18T07:00:28.605Z",
-  "outageCount": 30,
+  "generated": "2026-12-18T08:00:29.455Z",
+  "outageCount": 31,
   "firstOutage": "2022-03-14",
-  "lastOutage": "2026-11-15",
+  "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  11:15:00 à  12:00:00",
+      "streets": "Towards Filling Station",
+      "from": "2026-12-18T07:15:00.000Z",
+      "to": "2026-12-18T08:00:00.000Z",
+      "id": "52e0c640b2a5dfc21427b5c76f412c52"
+    },
     {
       "date": "Le dimanche 15 novembre 2026 de  08:30:00 à  10:00:00",
       "streets": "ENTIERE REGION DE LESPERANCE TREBUCHET",

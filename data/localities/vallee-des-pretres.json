@@ -2,11 +2,18 @@
   "slug": "vallee-des-pretres",
   "name": "VALLEE DES PRETRES",
   "district": "portlouis",
-  "generated": "2026-12-18T07:00:28.675Z",
-  "outageCount": 96,
+  "generated": "2026-12-18T08:00:29.621Z",
+  "outageCount": 97,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-12-13",
+  "lastOutage": "2026-12-20",
   "outages": [
+    {
+      "date": "Le dimanche 20 décembre 2026 de  09:00:00 à  14:00:00",
+      "streets": "Dans les environs de la zone industriel MEDIA, la croisee Vallee des Pretres et une partie de la Rue Paul Taureau et la Route des Pamplemousses",
+      "from": "2026-12-20T05:00:00.000Z",
+      "to": "2026-12-20T10:00:00.000Z",
+      "id": "6052aa63e1c5bb67788ffa02899ff321"
+    },
     {
       "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
       "streets": "Dans les environs de NHDC MEDIA, La croisee Vallee des Pretres et une partie de la Rue Paul Taureau",

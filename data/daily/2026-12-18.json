@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-18T07:00:28.551Z",
-  "outageCount": 4,
+  "generated": "2026-12-18T08:00:29.344Z",
+  "outageCount": 5,
   "outages": [
     {
       "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  11:00:00",
@@ -43,6 +43,16 @@
       "from": "2026-12-18T05:00:00.000Z",
       "to": "2026-12-18T11:00:00.000Z",
       "id": "1ca5a21dffdd14e12c16295f4af20a65"
+    },
+    {
+      "date": "Le vendredi 18 décembre 2026 de  11:15:00 à  12:00:00",
+      "locality": "ESPERANCE TREBUCHET",
+      "localitySlug": "esperance-trebuchet",
+      "streets": "Towards Filling Station",
+      "district": "rivieredurempart",
+      "from": "2026-12-18T07:15:00.000Z",
+      "to": "2026-12-18T08:00:00.000Z",
+      "id": "52e0c640b2a5dfc21427b5c76f412c52"
     }
   ]
 }

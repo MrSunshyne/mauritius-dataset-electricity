@@ -2,11 +2,18 @@
   "slug": "camp-des-embrevades",
   "name": "CAMP DES EMBREVADES",
   "district": "pamplemousses",
-  "generated": "2026-12-18T07:00:28.586Z",
-  "outageCount": 18,
+  "generated": "2026-12-18T08:00:29.414Z",
+  "outageCount": 19,
   "firstOutage": "2022-11-05",
-  "lastOutage": "2026-10-26",
+  "lastOutage": "2026-12-19",
   "outages": [
+    {
+      "date": "Le samedi 19 décembre 2026 de  08:30:00 à  15:30:00",
+      "streets": "Camp des Embrevades",
+      "from": "2026-12-19T04:30:00.000Z",
+      "to": "2026-12-19T11:30:00.000Z",
+      "id": "4ccbc00519ecd233fd8ad1e425a52868"
+    },
     {
       "date": "Le lundi 26 octobre 2026 de  20:30:00 à  00:00:00",
       "streets": "SUPER UNIQUE LANE ET DANS LES ENVIRONS TABAGIE POPULAIRE/MOSQUE.",

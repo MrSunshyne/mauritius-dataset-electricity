@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Indian/Mauritius",
+  "generated": "2026-12-18T08:00:29.344Z",
+  "outageCount": 2,
+  "outages": [
+    {
+      "date": "Le samedi 19 décembre 2026 de  08:30:00 à  15:30:00",
+      "locality": "CAMP DES EMBREVADES",
+      "localitySlug": "camp-des-embrevades",
+      "streets": "Camp des Embrevades",
+      "district": "pamplemousses",
+      "from": "2026-12-19T04:30:00.000Z",
+      "to": "2026-12-19T11:30:00.000Z",
+      "id": "4ccbc00519ecd233fd8ad1e425a52868"
+    },
+    {
+      "date": "Le samedi 19 décembre 2026 de  08:00:00 à  12:00:00",
+      "locality": "PLAINE DES PAPAYES",
+      "localitySlug": "plaine-des-papayes",
+      "streets": "Plaines des Papayes dans les environs de l’école du gouvernement, Manilall rd, Kalimaye rd, Sadhurai rd and Chundunsing lane at Morcellement St Andre",
+      "district": "pamplemousses",
+      "from": "2026-12-19T04:00:00.000Z",
+      "to": "2026-12-19T08:00:00.000Z",
+      "id": "ba1f4551ebcfad17ec9cec5a3c636e86"
+    }
+  ]
+}

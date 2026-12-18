@@ -2,11 +2,18 @@
   "slug": "plaine-des-papayes",
   "name": "PLAINE DES PAPAYES",
   "district": "pamplemousses",
-  "generated": "2026-12-18T07:00:28.643Z",
-  "outageCount": 48,
+  "generated": "2026-12-18T08:00:29.540Z",
+  "outageCount": 49,
   "firstOutage": "2022-05-22",
-  "lastOutage": "2026-12-06",
+  "lastOutage": "2026-12-19",
   "outages": [
+    {
+      "date": "Le samedi 19 décembre 2026 de  08:00:00 à  12:00:00",
+      "streets": "Plaines des Papayes dans les environs de l’école du gouvernement, Manilall rd, Kalimaye rd, Sadhurai rd and Chundunsing lane at Morcellement St Andre",
+      "from": "2026-12-19T04:00:00.000Z",
+      "to": "2026-12-19T08:00:00.000Z",
+      "id": "ba1f4551ebcfad17ec9cec5a3c636e86"
+    },
     {
       "date": "Le dimanche 6 décembre 2026 de  08:30:00 à  16:00:00",
       "streets": "MORC VRS PL DES PAPAYES, BOIS MANGUES ET UNE PARTIE DE MORC ST ANDRE",
