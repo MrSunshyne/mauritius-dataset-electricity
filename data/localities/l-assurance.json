@@ -2,11 +2,18 @@
   "slug": "l-assurance",
   "name": "L-ASSURANCE",
   "district": "moka",
-  "generated": "2026-12-17T21:35:11.507Z",
-  "outageCount": 15,
+  "generated": "2026-12-18T06:00:32.608Z",
+  "outageCount": 16,
   "firstOutage": "2022-05-11",
-  "lastOutage": "2026-03-04",
+  "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  11:00:00",
+      "streets": "L-ASSURANCE DAGOTIERE",
+      "from": "2026-12-18T05:00:00.000Z",
+      "to": "2026-12-18T07:00:00.000Z",
+      "id": "0c25b1c65493e0082bfc4588fd5bdace"
+    },
     {
       "date": "Le mercredi 4 mars 2026 de  09:00:00 à  15:00:00",
       "streets": "dans le environs de village DAssurance et NHDC LAssurance",

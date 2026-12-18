@@ -2,11 +2,18 @@
   "slug": "riviere-du-rempart",
   "name": "RIVIERE DU REMPART",
   "district": "rivieredurempart",
-  "generated": "2026-12-17T21:35:11.571Z",
-  "outageCount": 79,
+  "generated": "2026-12-18T06:00:32.701Z",
+  "outageCount": 80,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-12-08",
+  "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  15:00:00",
+      "streets": "CWA SCHOENFELD, POULTRY SCHOENFELD RIVIERE DU REMPART ET LES ALENTOURS",
+      "from": "2026-12-18T05:00:00.000Z",
+      "to": "2026-12-18T11:00:00.000Z",
+      "id": "1ca5a21dffdd14e12c16295f4af20a65"
+    },
     {
       "date": "Le mardi 8 décembre 2026 de  16:35:00 à  19:35:00",
       "streets": "SCHOENFIELD ROAD UP TILL LA CROISEE BHOGUN.",

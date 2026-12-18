@@ -2,11 +2,18 @@
   "slug": "montagne-blanche",
   "name": "MONTAGNE BLANCHE",
   "district": "moka",
-  "generated": "2026-12-17T21:35:11.533Z",
-  "outageCount": 50,
+  "generated": "2026-12-18T06:00:32.644Z",
+  "outageCount": 51,
   "firstOutage": "2022-03-23",
-  "lastOutage": "2026-12-14",
+  "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  09:15:00 à  15:00:00",
+      "streets": "Mont Ida & Volaille Tradition Poultry,Sans Souci Dam,",
+      "from": "2026-12-18T05:15:00.000Z",
+      "to": "2026-12-18T11:00:00.000Z",
+      "id": "bd6ddcc32ecbf74995afade5ce202465"
+    },
     {
       "date": "Le lundi 14 décembre 2026 de  09:00:00 à  15:00:00",
       "streets": "Le CEB avise les abonnés de Petit Paquet Montagne Blanche, habitant dans les périmètres et rues suivante : En partie du village de Petit Paquet, Mosque Road et ruelles avoisinantes.",

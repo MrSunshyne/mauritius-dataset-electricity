@@ -1,9 +1,29 @@
 {
   "date": "2026-12-18",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-17T21:35:11.410Z",
-  "outageCount": 1,
+  "generated": "2026-12-18T06:00:32.478Z",
+  "outageCount": 4,
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  11:00:00",
+      "locality": "L-ASSURANCE",
+      "localitySlug": "l-assurance",
+      "streets": "L-ASSURANCE DAGOTIERE",
+      "district": "moka",
+      "from": "2026-12-18T05:00:00.000Z",
+      "to": "2026-12-18T07:00:00.000Z",
+      "id": "0c25b1c65493e0082bfc4588fd5bdace"
+    },
+    {
+      "date": "Le vendredi 18 décembre 2026 de  09:15:00 à  15:00:00",
+      "locality": "MONTAGNE BLANCHE",
+      "localitySlug": "montagne-blanche",
+      "streets": "Mont Ida & Volaille Tradition Poultry,Sans Souci Dam,",
+      "district": "moka",
+      "from": "2026-12-18T05:15:00.000Z",
+      "to": "2026-12-18T11:00:00.000Z",
+      "id": "bd6ddcc32ecbf74995afade5ce202465"
+    },
     {
       "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  15:00:00",
       "locality": "16EME MILE",
@@ -13,6 +33,16 @@
       "from": "2026-12-18T05:00:00.000Z",
       "to": "2026-12-18T11:00:00.000Z",
       "id": "5f2e2068248dbc8a78faa699754e3aa1"
+    },
+    {
+      "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  15:00:00",
+      "locality": "RIVIERE DU REMPART",
+      "localitySlug": "riviere-du-rempart",
+      "streets": "CWA SCHOENFELD, POULTRY SCHOENFELD RIVIERE DU REMPART ET LES ALENTOURS",
+      "district": "rivieredurempart",
+      "from": "2026-12-18T05:00:00.000Z",
+      "to": "2026-12-18T11:00:00.000Z",
+      "id": "1ca5a21dffdd14e12c16295f4af20a65"
     }
   ]
 }
