@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-18T14:00:23.076Z",
-  "outageCount": 11,
+  "generated": "2026-12-18T15:00:33.452Z",
+  "outageCount": 12,
   "outages": [
     {
       "date": "Le vendredi 18 décembre 2026 de  15:00:00 à  15:45:00",
@@ -53,6 +53,16 @@
       "from": "2026-12-18T11:35:00.000Z",
       "to": "2026-12-18T13:00:00.000Z",
       "id": "ffebdbceaee9bf538426bcb336132e50"
+    },
+    {
+      "date": "Le vendredi 18 décembre 2026 de  18:30:00 à  19:30:00",
+      "locality": "MONTAGNE ORY",
+      "localitySlug": "montagne-ory",
+      "streets": "RAVIN NO 1, RAVIN NO 2, RAVIN NO 3, RAVIN NO 4 ET DANS LES ENVIRONS BOUTIQUE DODO.",
+      "district": "moka",
+      "from": "2026-12-18T14:30:00.000Z",
+      "to": "2026-12-18T15:30:00.000Z",
+      "id": "136a8ee357bd834e52c85eb0bf234c9f"
     },
     {
       "date": "Le vendredi 18 décembre 2026 de  11:30:00 à  15:00:00",

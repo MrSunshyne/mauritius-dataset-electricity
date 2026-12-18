@@ -2,11 +2,18 @@
   "slug": "montagne-ory",
   "name": "MONTAGNE ORY",
   "district": "moka",
-  "generated": "2026-12-18T14:00:23.158Z",
-  "outageCount": 14,
+  "generated": "2026-12-18T15:00:33.571Z",
+  "outageCount": 15,
   "firstOutage": "2023-01-14",
-  "lastOutage": "2026-09-03",
+  "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  18:30:00 à  19:30:00",
+      "streets": "RAVIN NO 1, RAVIN NO 2, RAVIN NO 3, RAVIN NO 4 ET DANS LES ENVIRONS BOUTIQUE DODO.",
+      "from": "2026-12-18T14:30:00.000Z",
+      "to": "2026-12-18T15:30:00.000Z",
+      "id": "136a8ee357bd834e52c85eb0bf234c9f"
+    },
     {
       "date": "Le jeudi 3 septembre 2026 de  09:00:00 à  16:00:00",
       "streets": "WHOLE REGION MT ORY",
