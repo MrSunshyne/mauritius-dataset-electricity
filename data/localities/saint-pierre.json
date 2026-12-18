@@ -2,11 +2,18 @@
   "slug": "saint-pierre",
   "name": "SAINT PIERRE",
   "district": "moka",
-  "generated": "2026-12-18T11:00:28.178Z",
-  "outageCount": 87,
+  "generated": "2026-12-18T11:43:05.676Z",
+  "outageCount": 88,
   "firstOutage": "2022-03-13",
-  "lastOutage": "2026-12-13",
+  "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  15:35:00 à  17:00:00",
+      "streets": "COURTS MAMMOUTH, HYPER PHARM, BIO SANTE ET AUTRES ABONNES COMMERCIAUX DANS LES ENVIRONS DU BAZAAR DE ST PIERRE.",
+      "from": "2026-12-18T11:35:00.000Z",
+      "to": "2026-12-18T13:00:00.000Z",
+      "id": "ffebdbceaee9bf538426bcb336132e50"
+    },
     {
       "date": "Le dimanche 13 décembre 2026 de  08:30:00 à  15:00:00",
       "streets": "PETIT VERGER BRANCH ROAD, CHEMIN DESVEAUX, NICHOLAS ROAD, MADHOO LANE, CAPRICE ROAD, CHANTENAY, GENTILLY BRANCH RD ET LES ENVIRONS",

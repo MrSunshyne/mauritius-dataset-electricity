@@ -1,9 +1,19 @@
 {
   "date": "2026-12-18",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-18T11:00:27.959Z",
-  "outageCount": 8,
+  "generated": "2026-12-18T11:43:05.435Z",
+  "outageCount": 10,
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  15:00:00 à  15:45:00",
+      "locality": "CANOT",
+      "localitySlug": "canot",
+      "streets": "EN PARTIE CANOT VILLAGE",
+      "district": "blackriver",
+      "from": "2026-12-18T11:00:00.000Z",
+      "to": "2026-12-18T11:45:00.000Z",
+      "id": "f1f9b1ae86c5960825ef869a055f7ab1"
+    },
     {
       "date": "Le vendredi 18 décembre 2026 de  13:00:00 à  15:00:00",
       "locality": "POINTE D-ESNY",
@@ -33,6 +43,16 @@
       "from": "2026-12-18T05:15:00.000Z",
       "to": "2026-12-18T11:00:00.000Z",
       "id": "bd6ddcc32ecbf74995afade5ce202465"
+    },
+    {
+      "date": "Le vendredi 18 décembre 2026 de  15:35:00 à  17:00:00",
+      "locality": "SAINT PIERRE",
+      "localitySlug": "saint-pierre",
+      "streets": "COURTS MAMMOUTH, HYPER PHARM, BIO SANTE ET AUTRES ABONNES COMMERCIAUX DANS LES ENVIRONS DU BAZAAR DE ST PIERRE.",
+      "district": "moka",
+      "from": "2026-12-18T11:35:00.000Z",
+      "to": "2026-12-18T13:00:00.000Z",
+      "id": "ffebdbceaee9bf538426bcb336132e50"
     },
     {
       "date": "Le vendredi 18 décembre 2026 de  11:30:00 à  15:00:00",

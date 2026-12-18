@@ -2,11 +2,18 @@
   "slug": "canot",
   "name": "CANOT",
   "district": "blackriver",
-  "generated": "2026-12-18T11:00:28.031Z",
-  "outageCount": 10,
+  "generated": "2026-12-18T11:43:05.518Z",
+  "outageCount": 11,
   "firstOutage": "2022-11-08",
-  "lastOutage": "2026-11-04",
+  "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  15:00:00 à  15:45:00",
+      "streets": "EN PARTIE CANOT VILLAGE",
+      "from": "2026-12-18T11:00:00.000Z",
+      "to": "2026-12-18T11:45:00.000Z",
+      "id": "f1f9b1ae86c5960825ef869a055f7ab1"
+    },
     {
       "date": "Le mercredi 4 novembre 2026 de  14:20:00 à  16:30:00",
       "streets": "MORC CANOT, ROYAL ROAD, MONT SIMONEL & SURROUNDINGS",

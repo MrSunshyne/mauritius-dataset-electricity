@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T11:00:28.223Z",
+  "generated": "2026-12-18T11:43:05.713Z",
   "description": "All outages grouped by locality",
   "localityCount": 459,
   "localities": [
@@ -898,10 +898,10 @@
       "slug": "canot",
       "name": "CANOT",
       "district": "blackriver",
-      "outageCount": 10,
+      "outageCount": 11,
       "file": "canot.json",
       "firstOutage": "2022-11-08",
-      "lastOutage": "2026-11-04"
+      "lastOutage": "2026-12-18"
     },
     {
       "slug": "canton-nancy",
@@ -3625,10 +3625,10 @@
       "slug": "saint-pierre",
       "name": "SAINT PIERRE",
       "district": "moka",
-      "outageCount": 87,
+      "outageCount": 88,
       "file": "saint-pierre.json",
       "firstOutage": "2022-03-13",
-      "lastOutage": "2026-12-13"
+      "lastOutage": "2026-12-18"
     },
     {
       "slug": "sainte-croix",
