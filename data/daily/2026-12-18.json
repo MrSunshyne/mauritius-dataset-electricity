@@ -1,9 +1,19 @@
 {
   "date": "2026-12-18",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-18T09:00:50.549Z",
-  "outageCount": 6,
+  "generated": "2026-12-18T10:00:25.272Z",
+  "outageCount": 8,
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  13:00:00 à  15:00:00",
+      "locality": "POINTE D-ESNY",
+      "localitySlug": "pointe-d-esny",
+      "streets": "COASTAL ROAD POINTE DESNY",
+      "district": "grandport",
+      "from": "2026-12-18T09:00:00.000Z",
+      "to": "2026-12-18T11:00:00.000Z",
+      "id": "401de902e41e08451da441da75af960a"
+    },
     {
       "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  11:00:00",
       "locality": "L-ASSURANCE",
@@ -25,6 +35,16 @@
       "id": "bd6ddcc32ecbf74995afade5ce202465"
     },
     {
+      "date": "Le vendredi 18 décembre 2026 de  11:30:00 à  15:00:00",
+      "locality": "VILLEBAGUE",
+      "localitySlug": "villebague",
+      "streets": "RESERVOIR ROAD LA NICOLIERE-VILLEBAGUE",
+      "district": "pamplemousses",
+      "from": "2026-12-18T07:30:00.000Z",
+      "to": "2026-12-18T11:00:00.000Z",
+      "id": "bb28e5391fe4b0fd7aed35cd88df75b0"
+    },
+    {
       "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  15:00:00",
       "locality": "16EME MILE",
       "localitySlug": "16eme-mile",
@@ -35,14 +55,14 @@
       "id": "5f2e2068248dbc8a78faa699754e3aa1"
     },
     {
-      "date": "Le vendredi 18 décembre 2026 de  12:30:00 à  15:00:00",
+      "date": "Le vendredi 18 décembre 2026 de  12:30:00 à  18:00:00",
       "locality": "PALMA",
       "localitySlug": "palma",
-      "streets": "CHEMIN MACHINE MORC FOONDUN PALMA QUATRE BORNES",
+      "streets": "CHEMIN MACHINE MORC FOONDUN, DANS LES ENVIRONS BOUTIQUE DOOKHUN PALMA QUATRE BORNES",
       "district": "plainewilhems",
       "from": "2026-12-18T08:30:00.000Z",
-      "to": "2026-12-18T11:00:00.000Z",
-      "id": "6f449aadc028938454b435d9aa8ce13c"
+      "to": "2026-12-18T14:00:00.000Z",
+      "id": "e737a560218a5dbfdc43cc2e428abe04"
     },
     {
       "date": "Le vendredi 18 décembre 2026 de  09:00:00 à  15:00:00",

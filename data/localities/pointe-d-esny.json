@@ -2,11 +2,18 @@
   "slug": "pointe-d-esny",
   "name": "POINTE D-ESNY",
   "district": "grandport",
-  "generated": "2026-12-18T09:00:50.655Z",
-  "outageCount": 7,
+  "generated": "2026-12-18T10:00:25.375Z",
+  "outageCount": 8,
   "firstOutage": "2022-05-12",
-  "lastOutage": "2026-04-16",
+  "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  13:00:00 à  15:00:00",
+      "streets": "COASTAL ROAD POINTE DESNY",
+      "from": "2026-12-18T09:00:00.000Z",
+      "to": "2026-12-18T11:00:00.000Z",
+      "id": "401de902e41e08451da441da75af960a"
+    },
     {
       "date": "Le jeudi 16 avril 2026 de  09:00:00 à  12:00:00",
       "streets": "COASTAL ROAD & SURROUNDINGS",
