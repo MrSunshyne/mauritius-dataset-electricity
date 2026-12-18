@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-18T13:00:31.148Z",
-  "outageCount": 10,
+  "generated": "2026-12-18T14:00:23.076Z",
+  "outageCount": 11,
   "outages": [
     {
       "date": "Le vendredi 18 décembre 2026 de  15:00:00 à  15:45:00",
@@ -103,6 +103,16 @@
       "from": "2026-12-18T07:15:00.000Z",
       "to": "2026-12-18T08:00:00.000Z",
       "id": "52e0c640b2a5dfc21427b5c76f412c52"
+    },
+    {
+      "date": "Le vendredi 18 décembre 2026 de  14:00:00 à  19:00:00",
+      "locality": "RIAMBEL",
+      "localitySlug": "riambel",
+      "streets": "CHEMIN MONTOCCHIO, ROUTE COTIERE, GERSIGNY ROAD ET LES ENVIRONS.",
+      "district": "savanne",
+      "from": "2026-12-18T10:00:00.000Z",
+      "to": "2026-12-18T15:00:00.000Z",
+      "id": "9ba1357316e66d230958230ae9036d00"
     }
   ]
 }

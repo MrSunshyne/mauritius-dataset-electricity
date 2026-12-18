@@ -2,11 +2,18 @@
   "slug": "riambel",
   "name": "RIAMBEL",
   "district": "savanne",
-  "generated": "2026-12-18T13:00:31.305Z",
-  "outageCount": 38,
+  "generated": "2026-12-18T14:00:23.188Z",
+  "outageCount": 39,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-12-10",
+  "lastOutage": "2026-12-18",
   "outages": [
+    {
+      "date": "Le vendredi 18 décembre 2026 de  14:00:00 à  19:00:00",
+      "streets": "CHEMIN MONTOCCHIO, ROUTE COTIERE, GERSIGNY ROAD ET LES ENVIRONS.",
+      "from": "2026-12-18T10:00:00.000Z",
+      "to": "2026-12-18T15:00:00.000Z",
+      "id": "9ba1357316e66d230958230ae9036d00"
+    },
     {
       "date": "Le jeudi 10 décembre 2026 de  14:30:00 à  17:00:00",
       "streets": "COASTAL RD & SURROUNDINGS",
