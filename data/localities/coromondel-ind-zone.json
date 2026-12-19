@@ -2,11 +2,18 @@
   "slug": "coromondel-ind-zone",
   "name": "COROMONDEL - IND ZONE",
   "district": "plainewilhems",
-  "generated": "2026-12-18T21:23:35.390Z",
-  "outageCount": 7,
+  "generated": "2026-12-19T06:00:28.257Z",
+  "outageCount": 8,
   "firstOutage": "2024-01-14",
-  "lastOutage": "2026-07-05",
+  "lastOutage": "2026-12-19",
   "outages": [
+    {
+      "date": "Le samedi 19 décembre 2026 de  03:00:00 à  09:30:00",
+      "streets": "ZONE INDUSTRIAL",
+      "from": "2026-12-18T23:00:00.000Z",
+      "to": "2026-12-19T05:30:00.000Z",
+      "id": "9cbb609db7735e341f2f5ec98ddb4479"
+    },
     {
       "date": "Le dimanche 5 juillet 2026 de  08:45:00 à  12:00:00",
       "streets": "A.G Motors,Colas,Sms,Sofap",
