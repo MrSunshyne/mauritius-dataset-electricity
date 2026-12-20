@@ -2,11 +2,18 @@
   "slug": "petit-raffray",
   "name": "PETIT RAFFRAY",
   "district": "rivieredurempart",
-  "generated": "2026-12-20T18:00:29.559Z",
-  "outageCount": 90,
+  "generated": "2026-12-20T20:21:46.382Z",
+  "outageCount": 91,
   "firstOutage": "2022-03-25",
-  "lastOutage": "2026-12-14",
+  "lastOutage": "2026-12-20",
   "outages": [
+    {
+      "date": "Le dimanche 20 décembre 2026 de  22:00:00 à  01:00:00",
+      "streets": "MAHANA PRATAP ROAD ET LES ALENTOURS",
+      "from": "2026-12-20T18:00:00.000Z",
+      "to": "2026-12-19T21:00:00.000Z",
+      "id": "6971ace86dc03a13afd3f4a527ca233f"
+    },
     {
       "date": "Le lundi 14 décembre 2026 de  06:30:00 à  12:30:00",
       "streets": "ROYAL ROAD, SAINT FRANCOIS TROIS BRAS",

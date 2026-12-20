@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-20T18:00:29.474Z",
-  "outageCount": 5,
+  "generated": "2026-12-20T20:21:46.208Z",
+  "outageCount": 7,
   "outages": [
     {
       "date": "Le dimanche 20 décembre 2026 de  05:00:00 à  16:00:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-20T01:00:00.000Z",
       "to": "2026-12-20T12:00:00.000Z",
       "id": "166b146db1a0f42c1aa9d3b792663e1b"
+    },
+    {
+      "date": "Le dimanche 20 décembre 2026 de  22:15:00 à  02:00:00",
+      "locality": "BELVEDERE ( LALLMATIE )",
+      "localitySlug": "belvedere",
+      "streets": "BELVEDERE RD LALLMATIE",
+      "district": "flacq",
+      "from": "2026-12-20T18:15:00.000Z",
+      "to": "2026-12-19T22:00:00.000Z",
+      "id": "512be3a7f79dd5a1afc4d722e1486b17"
     },
     {
       "date": "Le dimanche 20 décembre 2026 de  08:00:00 à  15:00:00",
@@ -53,6 +63,16 @@
       "from": "2026-12-20T05:00:00.000Z",
       "to": "2026-12-20T11:00:00.000Z",
       "id": "428661e43d8744c0eeb2e420f981875f"
+    },
+    {
+      "date": "Le dimanche 20 décembre 2026 de  22:00:00 à  01:00:00",
+      "locality": "PETIT RAFFRAY",
+      "localitySlug": "petit-raffray",
+      "streets": "MAHANA PRATAP ROAD ET LES ALENTOURS",
+      "district": "rivieredurempart",
+      "from": "2026-12-20T18:00:00.000Z",
+      "to": "2026-12-19T21:00:00.000Z",
+      "id": "6971ace86dc03a13afd3f4a527ca233f"
     }
   ]
 }
