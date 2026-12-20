@@ -1,9 +1,19 @@
 {
   "date": "2026-12-20",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-19T19:59:09.107Z",
-  "outageCount": 2,
+  "generated": "2026-12-20T06:00:48.721Z",
+  "outageCount": 5,
   "outages": [
+    {
+      "date": "Le dimanche 20 décembre 2026 de  05:00:00 à  10:00:00",
+      "locality": "ALBION",
+      "localitySlug": "albion",
+      "streets": "MORC BEERJEERAZ/BELLEVUE ALBION",
+      "district": "blackriver",
+      "from": "2026-12-20T01:00:00.000Z",
+      "to": "2026-12-20T06:00:00.000Z",
+      "id": "74f6d000e3df5a48d638ac4828761bc7"
+    },
     {
       "date": "Le dimanche 20 décembre 2026 de  08:00:00 à  15:00:00",
       "locality": "ARSENAL",
@@ -15,6 +25,16 @@
       "id": "796e75f2b472e480925f5d28eba7bd4e"
     },
     {
+      "date": "Le dimanche 20 décembre 2026 de  08:45:00 à  10:00:00",
+      "locality": "ROSE-HILL",
+      "localitySlug": "rose-hill",
+      "streets": "EUGENE SERRET/ANTHELME/SIEDE/BUCKINGHAM ROSEHILL",
+      "district": "plainewilhems",
+      "from": "2026-12-20T04:45:00.000Z",
+      "to": "2026-12-20T06:00:00.000Z",
+      "id": "fa74161ff9b70bbc714be0a76c46e363"
+    },
+    {
       "date": "Le dimanche 20 décembre 2026 de  09:00:00 à  14:00:00",
       "locality": "VALLEE DES PRETRES",
       "localitySlug": "vallee-des-pretres",
@@ -23,6 +43,16 @@
       "from": "2026-12-20T05:00:00.000Z",
       "to": "2026-12-20T10:00:00.000Z",
       "id": "6052aa63e1c5bb67788ffa02899ff321"
+    },
+    {
+      "date": "Le dimanche 20 décembre 2026 de  09:00:00 à  15:00:00",
+      "locality": "PORT-LOUIS",
+      "localitySlug": "port-louis",
+      "streets": "RUE JOHN KENNEDY",
+      "district": "portlouis",
+      "from": "2026-12-20T05:00:00.000Z",
+      "to": "2026-12-20T11:00:00.000Z",
+      "id": "428661e43d8744c0eeb2e420f981875f"
     }
   ]
 }
