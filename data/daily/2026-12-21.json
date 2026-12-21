@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-21T15:00:25.180Z",
-  "outageCount": 3,
+  "generated": "2026-12-21T16:00:31.747Z",
+  "outageCount": 4,
   "outages": [
     {
       "date": "Le lundi 21 décembre 2026 de  10:20:00 à  14:30:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-21T02:00:00.000Z",
       "to": "2026-12-21T09:00:00.000Z",
       "id": "c0a7d4fe9505d7e1d9f0920eea5c45d1"
+    },
+    {
+      "date": "Le lundi 21 décembre 2026 de  19:30:00 à  21:30:00",
+      "locality": "PORT-LOUIS",
+      "localitySlug": "port-louis",
+      "streets": "D-EPINAY ST,MAGON ST AND NEARBY REGION",
+      "district": "portlouis",
+      "from": "2026-12-21T15:30:00.000Z",
+      "to": "2026-12-21T17:30:00.000Z",
+      "id": "a6889f8e088f1b945412552bde4b3a93"
     }
   ]
 }
