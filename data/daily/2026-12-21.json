@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-21T17:00:48.400Z",
-  "outageCount": 4,
+  "generated": "2026-12-21T18:00:30.035Z",
+  "outageCount": 7,
   "outages": [
     {
       "date": "Le lundi 21 décembre 2026 de  10:20:00 à  14:30:00",
@@ -35,6 +35,16 @@
       "id": "c0a7d4fe9505d7e1d9f0920eea5c45d1"
     },
     {
+      "date": "Le lundi 21 décembre 2026 de  19:50:00 à  01:00:00",
+      "locality": "TOMBEAU BAY",
+      "localitySlug": "tombeau-bay",
+      "streets": "ELIZABETH VILLE, MORC SENESTRA, VILLAGE COCOTIER ET DANS LES ENVIRONS YOUNG BROS.",
+      "district": "pamplemousses",
+      "from": "2026-12-21T15:50:00.000Z",
+      "to": "2026-12-20T21:00:00.000Z",
+      "id": "46c59db0b46edd560937388178ebcccc"
+    },
+    {
       "date": "Le lundi 21 décembre 2026 de  19:30:00 à  21:30:00",
       "locality": "PORT-LOUIS",
       "localitySlug": "port-louis",
@@ -43,6 +53,26 @@
       "from": "2026-12-21T15:30:00.000Z",
       "to": "2026-12-21T17:30:00.000Z",
       "id": "a6889f8e088f1b945412552bde4b3a93"
+    },
+    {
+      "date": "Le lundi 21 décembre 2026 de  21:50:00 à  02:00:00",
+      "locality": "PORT-LOUIS",
+      "localitySlug": "port-louis",
+      "streets": "HARBOUR VIEW No 2, HARRIS ST : FLATS CAMELIA ET DAHLIAH.",
+      "district": "portlouis",
+      "from": "2026-12-21T17:50:00.000Z",
+      "to": "2026-12-20T22:00:00.000Z",
+      "id": "db7fd1188d8ea5f7e57c5c1cef5bc763"
+    },
+    {
+      "date": "Le lundi 21 décembre 2026 de  20:00:00 à  00:00:00",
+      "locality": "MORC SAINT JEAN",
+      "localitySlug": "morc-saint-jean",
+      "streets": "SCHOOL LANE DANS LES ENVIRONS ECOLE GOUVERNEMENT, SEENEEVASSEN ROAD DANS LES ENVIRONS MOSQUE.",
+      "district": "portlouis",
+      "from": "2026-12-21T16:00:00.000Z",
+      "to": "2026-12-20T20:00:00.000Z",
+      "id": "aa1c25ddada6316de2526ffee63ace2a"
     }
   ]
 }

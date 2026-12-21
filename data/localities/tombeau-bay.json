@@ -2,11 +2,18 @@
   "slug": "tombeau-bay",
   "name": "TOMBEAU BAY",
   "district": "pamplemousses",
-  "generated": "2026-12-21T17:00:48.534Z",
-  "outageCount": 149,
+  "generated": "2026-12-21T18:00:30.251Z",
+  "outageCount": 150,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-12-12",
+  "lastOutage": "2026-12-21",
   "outages": [
+    {
+      "date": "Le lundi 21 décembre 2026 de  19:50:00 à  01:00:00",
+      "streets": "ELIZABETH VILLE, MORC SENESTRA, VILLAGE COCOTIER ET DANS LES ENVIRONS YOUNG BROS.",
+      "from": "2026-12-21T15:50:00.000Z",
+      "to": "2026-12-20T21:00:00.000Z",
+      "id": "46c59db0b46edd560937388178ebcccc"
+    },
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  15:00:00",
       "streets": "Dans les environs des Rues Tresor, Aigle, Clinique du Nord, Grand Mere Grand Pere, Bay Village et une partie de la route cotiere",

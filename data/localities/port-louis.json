@@ -2,11 +2,18 @@
   "slug": "port-louis",
   "name": "PORT-LOUIS",
   "district": "portlouis",
-  "generated": "2026-12-21T17:00:48.507Z",
-  "outageCount": 144,
+  "generated": "2026-12-21T18:00:30.211Z",
+  "outageCount": 145,
   "firstOutage": "2022-03-21",
   "lastOutage": "2026-12-21",
   "outages": [
+    {
+      "date": "Le lundi 21 décembre 2026 de  21:50:00 à  02:00:00",
+      "streets": "HARBOUR VIEW No 2, HARRIS ST : FLATS CAMELIA ET DAHLIAH.",
+      "from": "2026-12-21T17:50:00.000Z",
+      "to": "2026-12-20T22:00:00.000Z",
+      "id": "db7fd1188d8ea5f7e57c5c1cef5bc763"
+    },
     {
       "date": "Le lundi 21 décembre 2026 de  19:30:00 à  21:30:00",
       "streets": "D-EPINAY ST,MAGON ST AND NEARBY REGION",
