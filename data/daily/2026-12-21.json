@@ -1,9 +1,19 @@
 {
   "date": "2026-12-21",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-21T06:00:33.834Z",
-  "outageCount": 1,
+  "generated": "2026-12-21T07:00:34.573Z",
+  "outageCount": 2,
   "outages": [
+    {
+      "date": "Le lundi 21 décembre 2026 de  10:20:00 à  14:30:00",
+      "locality": "ALBION",
+      "localitySlug": "albion",
+      "streets": "MORC BERJEERAZ ALBION",
+      "district": "blackriver",
+      "from": "2026-12-21T06:20:00.000Z",
+      "to": "2026-12-21T10:30:00.000Z",
+      "id": "fc0341188cf1646117a946c6610b8a2e"
+    },
     {
       "date": "Le lundi 21 décembre 2026 de  06:00:00 à  13:00:00",
       "locality": "PLAINE DES PAPAYES",
