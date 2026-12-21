@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-21T07:00:34.573Z",
-  "outageCount": 2,
+  "generated": "2026-12-21T08:00:27.464Z",
+  "outageCount": 3,
   "outages": [
     {
       "date": "Le lundi 21 décembre 2026 de  10:20:00 à  14:30:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-21T06:20:00.000Z",
       "to": "2026-12-21T10:30:00.000Z",
       "id": "fc0341188cf1646117a946c6610b8a2e"
+    },
+    {
+      "date": "Le lundi 21 décembre 2026 de  11:00:00 à  14:00:00",
+      "locality": "ALBION",
+      "localitySlug": "albion",
+      "streets": "CAMP CREOLES",
+      "district": "blackriver",
+      "from": "2026-12-21T07:00:00.000Z",
+      "to": "2026-12-21T10:00:00.000Z",
+      "id": "cbde6a0a4a124c4a7ee2cb9d4d954cd2"
     },
     {
       "date": "Le lundi 21 décembre 2026 de  06:00:00 à  13:00:00",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T07:00:34.828Z",
+  "generated": "2026-12-21T08:00:27.683Z",
   "description": "All outages grouped by locality",
   "localityCount": 459,
   "localities": [
@@ -25,7 +25,7 @@
       "slug": "albion",
       "name": "ALBION",
       "district": "blackriver",
-      "outageCount": 149,
+      "outageCount": 150,
       "file": "albion.json",
       "firstOutage": "2022-06-06",
       "lastOutage": "2026-12-21"
@@ -1609,10 +1609,10 @@
       "slug": "grand-gaube",
       "name": "GRAND GAUBE",
       "district": "rivieredurempart",
-      "outageCount": 83,
+      "outageCount": 84,
       "file": "grand-gaube.json",
       "firstOutage": "2022-06-11",
-      "lastOutage": "2026-12-14"
+      "lastOutage": "2026-12-22"
     },
     {
       "slug": "grand-la-fouche-corail",
@@ -2329,10 +2329,10 @@
       "slug": "melviile",
       "name": "MELVIILE",
       "district": "rivieredurempart",
-      "outageCount": 21,
+      "outageCount": 22,
       "file": "melviile.json",
       "firstOutage": "2022-08-26",
-      "lastOutage": "2026-10-26"
+      "lastOutage": "2026-12-22"
     },
     {
       "slug": "mer-rouge",

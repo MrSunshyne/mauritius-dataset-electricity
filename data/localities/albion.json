@@ -2,11 +2,18 @@
   "slug": "albion",
   "name": "ALBION",
   "district": "blackriver",
-  "generated": "2026-12-21T07:00:34.601Z",
-  "outageCount": 149,
+  "generated": "2026-12-21T08:00:27.487Z",
+  "outageCount": 150,
   "firstOutage": "2022-06-06",
   "lastOutage": "2026-12-21",
   "outages": [
+    {
+      "date": "Le lundi 21 décembre 2026 de  11:00:00 à  14:00:00",
+      "streets": "CAMP CREOLES",
+      "from": "2026-12-21T07:00:00.000Z",
+      "to": "2026-12-21T10:00:00.000Z",
+      "id": "cbde6a0a4a124c4a7ee2cb9d4d954cd2"
+    },
     {
       "date": "Le lundi 21 décembre 2026 de  10:20:00 à  14:30:00",
       "streets": "MORC BERJEERAZ ALBION",

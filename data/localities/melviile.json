@@ -2,11 +2,18 @@
   "slug": "melviile",
   "name": "MELVIILE",
   "district": "rivieredurempart",
-  "generated": "2026-12-21T07:00:34.723Z",
-  "outageCount": 21,
+  "generated": "2026-12-21T08:00:27.605Z",
+  "outageCount": 22,
   "firstOutage": "2022-08-26",
-  "lastOutage": "2026-10-26",
+  "lastOutage": "2026-12-22",
   "outages": [
+    {
+      "date": "Le mardi 22 décembre 2026 de  09:00:00 à  16:00:00",
+      "streets": "REGION MELVILLE DANS LES PERIMETRES DE RESIDENCE BAACHOIS 1, 2 3 & 4, MELVILLE BRANCH ROAD, COASTAL ROAD ET VILLGAE DE MELVILLE",
+      "from": "2026-12-22T05:00:00.000Z",
+      "to": "2026-12-22T12:00:00.000Z",
+      "id": "9107568dba907ba67664aaae874e4478"
+    },
     {
       "date": "Le lundi 26 octobre 2026 de  08:30:00 à  14:00:00",
       "streets": "GAETAN DUVAL ROAD, MELVILLE",
