@@ -2,11 +2,18 @@
   "slug": "mare-tabac",
   "name": "MARE TABAC",
   "district": "grandport",
-  "generated": "2026-12-22T07:00:32.352Z",
-  "outageCount": 28,
+  "generated": "2026-12-22T08:00:28.852Z",
+  "outageCount": 29,
   "firstOutage": "2022-04-28",
-  "lastOutage": "2026-11-09",
+  "lastOutage": "2026-12-22",
   "outages": [
+    {
+      "date": "Le mardi 22 décembre 2026 de  11:45:00 à  13:00:00",
+      "streets": "CAMP SIADEE RIVIERE DU POSTE-MARE TABAC-JOLI BOIS",
+      "from": "2026-12-22T07:45:00.000Z",
+      "to": "2026-12-22T09:00:00.000Z",
+      "id": "5d321754cf20a176bd480496ea550e7d"
+    },
     {
       "date": "Le lundi 9 novembre 2026 de  08:30:00 à  23:30:00",
       "streets": "MARE TABAC",
