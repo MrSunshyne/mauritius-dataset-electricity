@@ -2,11 +2,18 @@
   "slug": "terre-rouge",
   "name": "TERRE ROUGE",
   "district": "pamplemousses",
-  "generated": "2026-12-22T15:00:25.083Z",
-  "outageCount": 117,
+  "generated": "2026-12-22T16:00:31.467Z",
+  "outageCount": 118,
   "firstOutage": "2022-03-14",
-  "lastOutage": "2026-11-10",
+  "lastOutage": "2026-12-22",
   "outages": [
+    {
+      "date": "Le mardi 22 décembre 2026 de  19:50:00 à  21:15:00",
+      "streets": "MORC TARA,PARKINSON ST AND NEARBY REGION",
+      "from": "2026-12-22T15:50:00.000Z",
+      "to": "2026-12-22T17:15:00.000Z",
+      "id": "15e9805b1046cc4dd2dc660c8dd32188"
+    },
     {
       "date": "Le mardi 10 novembre 2026 de  09:15:00 à  13:30:00",
       "streets": "MORCELLEMENT TARA : DANS LES ENVIRONS CARDINAL LANE.",

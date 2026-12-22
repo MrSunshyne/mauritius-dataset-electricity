@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-22T15:00:24.967Z",
-  "outageCount": 10,
+  "generated": "2026-12-22T16:00:31.162Z",
+  "outageCount": 11,
   "outages": [
     {
       "date": "Le mardi 22 décembre 2026 de  15:00:00 à  21:30:00",
@@ -23,6 +23,16 @@
       "from": "2026-12-22T07:45:00.000Z",
       "to": "2026-12-22T09:00:00.000Z",
       "id": "5d321754cf20a176bd480496ea550e7d"
+    },
+    {
+      "date": "Le mardi 22 décembre 2026 de  19:50:00 à  21:15:00",
+      "locality": "TERRE ROUGE",
+      "localitySlug": "terre-rouge",
+      "streets": "MORC TARA,PARKINSON ST AND NEARBY REGION",
+      "district": "pamplemousses",
+      "from": "2026-12-22T15:50:00.000Z",
+      "to": "2026-12-22T17:15:00.000Z",
+      "id": "15e9805b1046cc4dd2dc660c8dd32188"
     },
     {
       "date": "Le mardi 22 décembre 2026 de  12:00:00 à  13:00:00",
