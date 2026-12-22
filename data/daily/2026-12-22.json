@@ -1,9 +1,19 @@
 {
   "date": "2026-12-22",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-22T13:05:50.677Z",
-  "outageCount": 8,
+  "generated": "2026-12-22T14:00:27.286Z",
+  "outageCount": 9,
   "outages": [
+    {
+      "date": "Le mardi 22 décembre 2026 de  15:00:00 à  21:30:00",
+      "locality": "BEL AIR",
+      "localitySlug": "bel-air",
+      "streets": "PART OF BEL AIR RIVIERE SECHE",
+      "district": "flacq",
+      "from": "2026-12-22T11:00:00.000Z",
+      "to": "2026-12-22T17:30:00.000Z",
+      "id": "248287272d207de5c2339f87101eb9aa"
+    },
     {
       "date": "Le mardi 22 décembre 2026 de  11:45:00 à  13:00:00",
       "locality": "MARE TABAC",
