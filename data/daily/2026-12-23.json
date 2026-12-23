@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-23T11:00:33.802Z",
-  "outageCount": 7,
+  "generated": "2026-12-23T12:00:29.568Z",
+  "outageCount": 8,
   "outages": [
     {
       "date": "Le mercredi 23 décembre 2026 de  09:00:00 à  13:00:00",
@@ -43,6 +43,16 @@
       "from": "2026-12-23T06:00:00.000Z",
       "to": "2026-12-23T12:00:00.000Z",
       "id": "4a1bbc71767b367ef3a120da35f3f59a"
+    },
+    {
+      "date": "Le mercredi 23 décembre 2026 de  14:00:00 à  19:00:00",
+      "locality": "MONT IDA",
+      "localitySlug": "mont-ida",
+      "streets": "MON IDA",
+      "district": "flacq",
+      "from": "2026-12-23T10:00:00.000Z",
+      "to": "2026-12-23T15:00:00.000Z",
+      "id": "0a25642786b00aec9d0885ae16e6f6ed"
     },
     {
       "date": "Le mercredi 23 décembre 2026 de  12:30:00 à  15:00:00",
