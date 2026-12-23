@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-23T12:00:29.568Z",
-  "outageCount": 8,
+  "generated": "2026-12-23T12:50:03.552Z",
+  "outageCount": 9,
   "outages": [
     {
       "date": "Le mercredi 23 décembre 2026 de  09:00:00 à  13:00:00",
@@ -83,6 +83,16 @@
       "from": "2026-12-23T09:00:00.000Z",
       "to": "2026-12-23T11:00:00.000Z",
       "id": "3cb04518d84fd51f815086d9b08aea57"
+    },
+    {
+      "date": "Le mercredi 23 décembre 2026 de  16:00:00 à  21:00:00",
+      "locality": "PETIT RAFFRAY",
+      "localitySlug": "petit-raffray",
+      "streets": "ROYAL ROAD, INDIRA GANDHI ROAD & SURROUNDINGS",
+      "district": "rivieredurempart",
+      "from": "2026-12-23T12:00:00.000Z",
+      "to": "2026-12-23T17:00:00.000Z",
+      "id": "5a5a145d6e907bca80fe0e90acc9bfdf"
     }
   ]
 }
