@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Indian/Mauritius",
+  "generated": "2026-12-23T06:00:39.418Z",
+  "outageCount": 3,
+  "outages": [
+    {
+      "date": "Le mercredi 23 décembre 2026 de  09:00:00 à  13:00:00",
+      "locality": "MARE D-AUSTRALIA",
+      "localitySlug": "mare-d-australia",
+      "streets": "AMAURY BR RD ET LES ALENTOURS",
+      "district": "flacq",
+      "from": "2026-12-23T05:00:00.000Z",
+      "to": "2026-12-23T09:00:00.000Z",
+      "id": "8463c2abfe26febdb5438b4907796b16"
+    },
+    {
+      "date": "Le mercredi 23 décembre 2026 de  08:35:00 à  10:45:00",
+      "locality": "MONT IDA",
+      "localitySlug": "mont-ida",
+      "streets": "LUnité, Camp Sonah, Camp De Masque Pavé, Petite Cabanne, Mare Goyaves, St Julien DHotman, Camp Thorel, Medine Camp De Masque, Mont Ida",
+      "district": "flacq",
+      "from": "2026-12-23T04:35:00.000Z",
+      "to": "2026-12-23T06:45:00.000Z",
+      "id": "d5a55ffe99142a064115765877577c88"
+    },
+    {
+      "date": "Le mercredi 23 décembre 2026 de  10:00:00 à  11:00:00",
+      "locality": "MELROSE",
+      "localitySlug": "melrose",
+      "streets": "Village de Melrose",
+      "district": "moka",
+      "from": "2026-12-23T06:00:00.000Z",
+      "to": "2026-12-23T07:00:00.000Z",
+      "id": "6cf9aa343c013a59e5e6dc6b8b44a84e"
+    }
+  ]
+}

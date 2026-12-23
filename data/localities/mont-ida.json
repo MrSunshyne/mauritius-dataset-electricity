@@ -2,11 +2,18 @@
   "slug": "mont-ida",
   "name": "MONT IDA",
   "district": "flacq",
-  "generated": "2026-12-22T20:04:13.357Z",
-  "outageCount": 15,
+  "generated": "2026-12-23T06:00:39.534Z",
+  "outageCount": 16,
   "firstOutage": "2022-10-17",
-  "lastOutage": "2026-08-02",
+  "lastOutage": "2026-12-23",
   "outages": [
+    {
+      "date": "Le mercredi 23 décembre 2026 de  08:35:00 à  10:45:00",
+      "streets": "LUnité, Camp Sonah, Camp De Masque Pavé, Petite Cabanne, Mare Goyaves, St Julien DHotman, Camp Thorel, Medine Camp De Masque, Mont Ida",
+      "from": "2026-12-23T04:35:00.000Z",
+      "to": "2026-12-23T06:45:00.000Z",
+      "id": "d5a55ffe99142a064115765877577c88"
+    },
     {
       "date": "Le dimanche 2 août 2026 de  15:10:00 à  21:00:00",
       "streets": "Route Royale,Tasty Hut",
