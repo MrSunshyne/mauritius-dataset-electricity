@@ -2,11 +2,18 @@
   "slug": "berthaud",
   "name": "BERTHAUD",
   "district": "plainewilhems",
-  "generated": "2026-12-23T09:00:56.074Z",
-  "outageCount": 3,
+  "generated": "2026-12-23T10:00:39.422Z",
+  "outageCount": 4,
   "firstOutage": "2024-07-16",
-  "lastOutage": "2026-06-07",
+  "lastOutage": "2026-12-23",
   "outages": [
+    {
+      "date": "Le mercredi 23 décembre 2026 de  13:00:00 à  15:00:00",
+      "streets": "DR MANILALL ST ENA LES RUELLES ALENTOURS",
+      "from": "2026-12-23T09:00:00.000Z",
+      "to": "2026-12-23T11:00:00.000Z",
+      "id": "3cb04518d84fd51f815086d9b08aea57"
+    },
     {
       "date": "Le dimanche 7 juin 2026 de  16:10:00 à  20:00:00",
       "streets": "BERTHAUD Q.BORNES : MORC GOOMANY DANS LES ENVIRONS WAREHOUSE kHOODORUTH.",
