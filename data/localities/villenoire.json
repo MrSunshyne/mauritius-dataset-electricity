@@ -2,11 +2,18 @@
   "slug": "villenoire",
   "name": "VILLENOIRE",
   "district": "grandport",
-  "generated": "2026-12-23T08:00:37.322Z",
-  "outageCount": 63,
+  "generated": "2026-12-23T09:00:56.185Z",
+  "outageCount": 64,
   "firstOutage": "2022-06-10",
-  "lastOutage": "2026-12-16",
+  "lastOutage": "2026-12-23",
   "outages": [
+    {
+      "date": "Le mercredi 23 décembre 2026 de  12:30:00 à  15:00:00",
+      "streets": "RUE BAZAR VILLE NOIRE",
+      "from": "2026-12-23T08:30:00.000Z",
+      "to": "2026-12-23T11:00:00.000Z",
+      "id": "6efa139aa97f033c9a03e050d1f717f0"
+    },
     {
       "date": "Le mercredi 16 décembre 2026 de  19:45:00 à  21:00:00",
       "streets": "PART OF PETIT BEL AIR & VILLENOIRE",

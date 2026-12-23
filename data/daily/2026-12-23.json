@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-23T08:00:37.136Z",
-  "outageCount": 5,
+  "generated": "2026-12-23T09:00:56.042Z",
+  "outageCount": 6,
   "outages": [
     {
       "date": "Le mercredi 23 décembre 2026 de  09:00:00 à  13:00:00",
@@ -43,6 +43,16 @@
       "from": "2026-12-23T06:00:00.000Z",
       "to": "2026-12-23T12:00:00.000Z",
       "id": "4a1bbc71767b367ef3a120da35f3f59a"
+    },
+    {
+      "date": "Le mercredi 23 décembre 2026 de  12:30:00 à  15:00:00",
+      "locality": "VILLENOIRE",
+      "localitySlug": "villenoire",
+      "streets": "RUE BAZAR VILLE NOIRE",
+      "district": "grandport",
+      "from": "2026-12-23T08:30:00.000Z",
+      "to": "2026-12-23T11:00:00.000Z",
+      "id": "6efa139aa97f033c9a03e050d1f717f0"
     },
     {
       "date": "Le mercredi 23 décembre 2026 de  10:00:00 à  11:00:00",
