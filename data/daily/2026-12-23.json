@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-23T06:00:39.418Z",
-  "outageCount": 3,
+  "generated": "2026-12-23T07:00:28.561Z",
+  "outageCount": 5,
   "outages": [
     {
       "date": "Le mercredi 23 décembre 2026 de  09:00:00 à  13:00:00",
@@ -23,6 +23,26 @@
       "from": "2026-12-23T04:35:00.000Z",
       "to": "2026-12-23T06:45:00.000Z",
       "id": "d5a55ffe99142a064115765877577c88"
+    },
+    {
+      "date": "Le mercredi 23 décembre 2026 de  10:50:00 à  13:00:00",
+      "locality": "CAMP DE MASQUE PAVE",
+      "localitySlug": "camp-de-masque-pave",
+      "streets": "CREMATION ROAD PETIT CABANESCHOOL ROAD ET LES ALENTOURS",
+      "district": "flacq",
+      "from": "2026-12-23T06:50:00.000Z",
+      "to": "2026-12-23T09:00:00.000Z",
+      "id": "674927e13274315bd9b37f1cb5a96be3"
+    },
+    {
+      "date": "Le mercredi 23 décembre 2026 de  10:00:00 à  16:00:00",
+      "locality": "UNITE",
+      "localitySlug": "unite",
+      "streets": "UNITE",
+      "district": "flacq",
+      "from": "2026-12-23T06:00:00.000Z",
+      "to": "2026-12-23T12:00:00.000Z",
+      "id": "4a1bbc71767b367ef3a120da35f3f59a"
     },
     {
       "date": "Le mercredi 23 décembre 2026 de  10:00:00 à  11:00:00",

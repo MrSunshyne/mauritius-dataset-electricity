@@ -2,11 +2,18 @@
   "slug": "camp-de-masque-pave",
   "name": "CAMP DE MASQUE PAVE",
   "district": "flacq",
-  "generated": "2026-12-23T06:00:39.467Z",
-  "outageCount": 17,
+  "generated": "2026-12-23T07:00:28.618Z",
+  "outageCount": 18,
   "firstOutage": "2022-09-07",
-  "lastOutage": "2026-10-19",
+  "lastOutage": "2026-12-23",
   "outages": [
+    {
+      "date": "Le mercredi 23 décembre 2026 de  10:50:00 à  13:00:00",
+      "streets": "CREMATION ROAD PETIT CABANESCHOOL ROAD ET LES ALENTOURS",
+      "from": "2026-12-23T06:50:00.000Z",
+      "to": "2026-12-23T09:00:00.000Z",
+      "id": "674927e13274315bd9b37f1cb5a96be3"
+    },
     {
       "date": "Le lundi 19 octobre 2026 de  14:50:00 à  15:45:00",
       "streets": "DANS LES ENVIRONS MONTAGNE FAYENCE.",
