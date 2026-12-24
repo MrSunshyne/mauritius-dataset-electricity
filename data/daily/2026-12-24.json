@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-24T16:00:33.468Z",
-  "outageCount": 8,
+  "generated": "2026-12-24T17:00:25.213Z",
+  "outageCount": 9,
   "outages": [
     {
       "date": "Le jeudi 24 décembre 2026 de  09:00:00 à  13:00:00",
@@ -83,6 +83,16 @@
       "from": "2026-12-24T10:00:00.000Z",
       "to": "2026-12-24T17:00:00.000Z",
       "id": "a237d9cb2a9ad765fe10018da0974087"
+    },
+    {
+      "date": "Le jeudi 24 décembre 2026 de  19:00:00 à  21:00:00",
+      "locality": "PETIT RAFFRAY",
+      "localitySlug": "petit-raffray",
+      "streets": "MAHATMA GANDHI RD, NARAD RD ET LES ALENTOURS",
+      "district": "rivieredurempart",
+      "from": "2026-12-24T15:00:00.000Z",
+      "to": "2026-12-24T17:00:00.000Z",
+      "id": "4dfe713121d03e984a4624a83815e8fc"
     }
   ]
 }
