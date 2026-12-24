@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Indian/Mauritius",
+  "generated": "2026-12-24T06:00:29.558Z",
+  "outageCount": 3,
+  "outages": [
+    {
+      "date": "Le jeudi 24 décembre 2026 de  09:30:00 à  12:00:00",
+      "locality": "FUEL VILLAGE",
+      "localitySlug": "fuel-village",
+      "streets": "HAPPY VILLAGE FUEL",
+      "district": "flacq",
+      "from": "2026-12-24T05:30:00.000Z",
+      "to": "2026-12-24T08:00:00.000Z",
+      "id": "6edb584b2c96ddb3094afff8cf6b9bd4"
+    },
+    {
+      "date": "Le jeudi 24 décembre 2026 de  09:30:00 à  12:00:00",
+      "locality": "NOTRE DAME",
+      "localitySlug": "notre-dame",
+      "streets": "VALTON RD -ROYAL RD NOTRE DAME",
+      "district": "pamplemousses",
+      "from": "2026-12-24T05:30:00.000Z",
+      "to": "2026-12-24T08:00:00.000Z",
+      "id": "11ae1d9b4f49db9b94a1ba1805ccbb30"
+    },
+    {
+      "date": "Le jeudi 24 décembre 2026 de  00:00:00 à  14:00:00",
+      "locality": "GRAND GAUBE",
+      "localitySlug": "grand-gaube",
+      "streets": "BATI GRAND-ROYAL RD-COACAUD RD GAUBE",
+      "district": "rivieredurempart",
+      "from": "2026-12-23T20:00:00.000Z",
+      "to": "2026-12-24T10:00:00.000Z",
+      "id": "5a04b98d0d059fa825f971a246eeeb96"
+    }
+  ]
+}

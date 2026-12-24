@@ -2,11 +2,18 @@
   "slug": "fuel-village",
   "name": "FUEL VILLAGE",
   "district": "flacq",
-  "generated": "2026-12-23T19:23:12.849Z",
-  "outageCount": 9,
+  "generated": "2026-12-24T06:00:29.637Z",
+  "outageCount": 10,
   "firstOutage": "2023-01-21",
-  "lastOutage": "2026-08-19",
+  "lastOutage": "2026-12-24",
   "outages": [
+    {
+      "date": "Le jeudi 24 décembre 2026 de  09:30:00 à  12:00:00",
+      "streets": "HAPPY VILLAGE FUEL",
+      "from": "2026-12-24T05:30:00.000Z",
+      "to": "2026-12-24T08:00:00.000Z",
+      "id": "6edb584b2c96ddb3094afff8cf6b9bd4"
+    },
     {
       "date": "Le mercredi 19 août 2026 de  09:50:00 à  14:00:00",
       "streets": "HAPPY VILLAGE ET DANS LES ALENTOURS DE TERRAIN FOOTBALL",

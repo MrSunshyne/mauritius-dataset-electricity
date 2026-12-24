@@ -2,11 +2,18 @@
   "slug": "grand-gaube",
   "name": "GRAND GAUBE",
   "district": "rivieredurempart",
-  "generated": "2026-12-23T19:23:12.854Z",
-  "outageCount": 84,
+  "generated": "2026-12-24T06:00:29.640Z",
+  "outageCount": 85,
   "firstOutage": "2022-06-11",
-  "lastOutage": "2026-12-22",
+  "lastOutage": "2026-12-24",
   "outages": [
+    {
+      "date": "Le jeudi 24 décembre 2026 de  00:00:00 à  14:00:00",
+      "streets": "BATI GRAND-ROYAL RD-COACAUD RD GAUBE",
+      "from": "2026-12-23T20:00:00.000Z",
+      "to": "2026-12-24T10:00:00.000Z",
+      "id": "5a04b98d0d059fa825f971a246eeeb96"
+    },
     {
       "date": "Le mardi 22 décembre 2026 de  09:00:00 à  16:00:00",
       "streets": "REGION GRAND GAUBE DANS LES PERIMETRES DE QUARTIER LAURIER, RUE COSTALE, ARYA MANDIR ROADD, ROYAL ROAD, COUACAUD ROAD, KASHMIR ROAD",

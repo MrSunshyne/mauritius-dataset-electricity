@@ -2,11 +2,18 @@
   "slug": "notre-dame",
   "name": "NOTRE DAME",
   "district": "pamplemousses",
-  "generated": "2026-12-23T19:23:12.909Z",
-  "outageCount": 48,
+  "generated": "2026-12-24T06:00:29.672Z",
+  "outageCount": 49,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-12-14",
+  "lastOutage": "2026-12-24",
   "outages": [
+    {
+      "date": "Le jeudi 24 décembre 2026 de  09:30:00 à  12:00:00",
+      "streets": "VALTON RD -ROYAL RD NOTRE DAME",
+      "from": "2026-12-24T05:30:00.000Z",
+      "to": "2026-12-24T08:00:00.000Z",
+      "id": "11ae1d9b4f49db9b94a1ba1805ccbb30"
+    },
     {
       "date": "Le lundi 14 décembre 2026 de  09:00:00 à  15:00:00",
       "streets": "le village de Notre Dame",

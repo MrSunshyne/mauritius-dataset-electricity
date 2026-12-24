@@ -3,7 +3,7 @@
   "description": "Automatically updated dataset of power outages in Mauritius",
   "source": "https://ceb.mu/customer-corner/power-outage-information",
   "repository": "https://github.com/MrSunshyne/mauritius-dataset-electricity",
-  "generated": "2026-12-23T19:23:13.905Z",
+  "generated": "2026-12-24T06:00:30.299Z",
   "timezone": "Indian/Mauritius",
   "schema": {
     "version": "2.0"
@@ -27,10 +27,10 @@
     }
   },
   "stats": {
-    "totalOutages": 12163,
+    "totalOutages": 12166,
     "dateRange": {
       "from": "2022-03-11",
-      "to": "2026-12-23"
+      "to": "2026-12-24"
     },
     "districtCount": 11,
     "localityCount": 459
