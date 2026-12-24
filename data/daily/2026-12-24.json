@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-24T11:00:27.520Z",
-  "outageCount": 7,
+  "generated": "2026-12-24T12:00:45.146Z",
+  "outageCount": 8,
   "outages": [
     {
       "date": "Le jeudi 24 décembre 2026 de  09:00:00 à  13:00:00",
@@ -43,6 +43,16 @@
       "from": "2026-12-24T03:00:00.000Z",
       "to": "2026-12-24T09:00:00.000Z",
       "id": "0d20fd1128c8b691b81d9fe7b667e12f"
+    },
+    {
+      "date": "Le jeudi 24 décembre 2026 de  13:30:00 à  17:30:00",
+      "locality": "PORT-LOUIS",
+      "localitySlug": "port-louis",
+      "streets": "EN PARTIE RUE DESFORGES DANS LES ENVIRONS CAFETINO ET EN PARTIE RUE EDGAR LAURENT DANS LES ENVIRONS TI LA FOIRE PAMPLEMOUSSES.",
+      "district": "portlouis",
+      "from": "2026-12-24T09:30:00.000Z",
+      "to": "2026-12-24T13:30:00.000Z",
+      "id": "2b471b86aa7fdcb8ae3487aae59d3068"
     },
     {
       "date": "Le jeudi 24 décembre 2026 de  00:00:00 à  14:00:00",
