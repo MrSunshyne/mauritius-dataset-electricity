@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-24T07:00:50.692Z",
-  "outageCount": 4,
+  "generated": "2026-12-24T08:00:31.913Z",
+  "outageCount": 5,
   "outages": [
     {
       "date": "Le jeudi 24 décembre 2026 de  09:00:00 à  13:00:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-24T05:30:00.000Z",
       "to": "2026-12-24T08:00:00.000Z",
       "id": "11ae1d9b4f49db9b94a1ba1805ccbb30"
+    },
+    {
+      "date": "Le jeudi 24 décembre 2026 de  07:00:00 à  13:00:00",
+      "locality": "TRIOLET",
+      "localitySlug": "triolet",
+      "streets": "BALDEO CHUMUN ROAD 7EME MILE TRILOET",
+      "district": "pamplemousses",
+      "from": "2026-12-24T03:00:00.000Z",
+      "to": "2026-12-24T09:00:00.000Z",
+      "id": "0d20fd1128c8b691b81d9fe7b667e12f"
     },
     {
       "date": "Le jeudi 24 décembre 2026 de  00:00:00 à  14:00:00",

@@ -2,11 +2,18 @@
   "slug": "petit-raffray",
   "name": "PETIT RAFFRAY",
   "district": "rivieredurempart",
-  "generated": "2026-12-24T07:00:50.793Z",
-  "outageCount": 93,
+  "generated": "2026-12-24T08:00:32.018Z",
+  "outageCount": 94,
   "firstOutage": "2022-03-25",
-  "lastOutage": "2026-12-23",
+  "lastOutage": "2026-12-27",
   "outages": [
+    {
+      "date": "Le dimanche 27 décembre 2026 de  08:30:00 à  14:30:00",
+      "streets": "LE VILLAGE DE PETIT RAFFRAY EN ENTIER",
+      "from": "2026-12-27T04:30:00.000Z",
+      "to": "2026-12-27T10:30:00.000Z",
+      "id": "e291006be596dc17643da71028f29da4"
+    },
     {
       "date": "Le mercredi 23 décembre 2026 de  16:00:00 à  21:00:00",
       "streets": "ROYAL ROAD, INDIRA GANDHI ROAD & SURROUNDINGS",

@@ -2,11 +2,18 @@
   "slug": "triolet",
   "name": "TRIOLET",
   "district": "pamplemousses",
-  "generated": "2026-12-24T07:00:50.832Z",
-  "outageCount": 159,
+  "generated": "2026-12-24T08:00:32.434Z",
+  "outageCount": 160,
   "firstOutage": "2022-04-08",
-  "lastOutage": "2026-12-23",
+  "lastOutage": "2026-12-24",
   "outages": [
+    {
+      "date": "Le jeudi 24 décembre 2026 de  07:00:00 à  13:00:00",
+      "streets": "BALDEO CHUMUN ROAD 7EME MILE TRILOET",
+      "from": "2026-12-24T03:00:00.000Z",
+      "to": "2026-12-24T09:00:00.000Z",
+      "id": "0d20fd1128c8b691b81d9fe7b667e12f"
+    },
     {
       "date": "Le mercredi 23 décembre 2026 de  21:30:00 à  01:30:00",
       "streets": "7TH MILE PRINCE OF WALES ST & SURROUNDINGS",
