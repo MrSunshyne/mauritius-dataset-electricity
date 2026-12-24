@@ -1,9 +1,19 @@
 {
   "date": "2026-12-24",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-24T06:00:29.558Z",
-  "outageCount": 3,
+  "generated": "2026-12-24T07:00:50.692Z",
+  "outageCount": 4,
   "outages": [
+    {
+      "date": "Le jeudi 24 décembre 2026 de  09:00:00 à  13:00:00",
+      "locality": "TAMARIN",
+      "localitySlug": "tamarin",
+      "streets": "DOMAINE DE BELOUGUET TAMARIN",
+      "district": "blackriver",
+      "from": "2026-12-24T05:00:00.000Z",
+      "to": "2026-12-24T09:00:00.000Z",
+      "id": "b32bf1d4afc44d1064851fb7c780a7df"
+    },
     {
       "date": "Le jeudi 24 décembre 2026 de  09:30:00 à  12:00:00",
       "locality": "FUEL VILLAGE",

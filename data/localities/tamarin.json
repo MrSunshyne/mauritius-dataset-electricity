@@ -2,11 +2,18 @@
   "slug": "tamarin",
   "name": "TAMARIN",
   "district": "blackriver",
-  "generated": "2026-12-24T06:00:29.718Z",
-  "outageCount": 91,
+  "generated": "2026-12-24T07:00:50.827Z",
+  "outageCount": 92,
   "firstOutage": "2022-03-13",
-  "lastOutage": "2026-11-13",
+  "lastOutage": "2026-12-24",
   "outages": [
+    {
+      "date": "Le jeudi 24 décembre 2026 de  09:00:00 à  13:00:00",
+      "streets": "DOMAINE DE BELOUGUET TAMARIN",
+      "from": "2026-12-24T05:00:00.000Z",
+      "to": "2026-12-24T09:00:00.000Z",
+      "id": "b32bf1d4afc44d1064851fb7c780a7df"
+    },
     {
       "date": "Le vendredi 13 novembre 2026 de  16:00:00 à  21:00:00",
       "streets": "MORC BLACK ROCK : AVENUE DES MARLINS ET LES ENVIRONS.",
