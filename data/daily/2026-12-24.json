@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-24T10:00:32.617Z",
-  "outageCount": 5,
+  "generated": "2026-12-24T11:00:27.520Z",
+  "outageCount": 7,
   "outages": [
     {
       "date": "Le jeudi 24 décembre 2026 de  09:00:00 à  13:00:00",
@@ -53,6 +53,26 @@
       "from": "2026-12-23T20:00:00.000Z",
       "to": "2026-12-24T10:00:00.000Z",
       "id": "5a04b98d0d059fa825f971a246eeeb96"
+    },
+    {
+      "date": "Le jeudi 24 décembre 2026 de  14:40:00 à  18:00:00",
+      "locality": "GOODLANDS",
+      "localitySlug": "goodlands",
+      "streets": "CHEMIN CENTRE SOCIAL.",
+      "district": "rivieredurempart",
+      "from": "2026-12-24T10:40:00.000Z",
+      "to": "2026-12-24T14:00:00.000Z",
+      "id": "268a2901699a6dd80e74e4c8a6b729d8"
+    },
+    {
+      "date": "Le jeudi 24 décembre 2026 de  14:00:00 à  18:00:00",
+      "locality": "GRAND GAUBE",
+      "localitySlug": "grand-gaube",
+      "streets": "EN PARTIE ROUTE ROYALE, CHEMIN TELECOM ET DANS LES ENVIRONS LA GROTTE",
+      "district": "rivieredurempart",
+      "from": "2026-12-24T10:00:00.000Z",
+      "to": "2026-12-24T14:00:00.000Z",
+      "id": "1a6442b6211f64c8c9c0be5f03037ea4"
     }
   ]
 }

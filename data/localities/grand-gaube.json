@@ -2,11 +2,18 @@
   "slug": "grand-gaube",
   "name": "GRAND GAUBE",
   "district": "rivieredurempart",
-  "generated": "2026-12-24T10:00:32.750Z",
-  "outageCount": 85,
+  "generated": "2026-12-24T11:00:27.637Z",
+  "outageCount": 86,
   "firstOutage": "2022-06-11",
   "lastOutage": "2026-12-24",
   "outages": [
+    {
+      "date": "Le jeudi 24 décembre 2026 de  14:00:00 à  18:00:00",
+      "streets": "EN PARTIE ROUTE ROYALE, CHEMIN TELECOM ET DANS LES ENVIRONS LA GROTTE",
+      "from": "2026-12-24T10:00:00.000Z",
+      "to": "2026-12-24T14:00:00.000Z",
+      "id": "1a6442b6211f64c8c9c0be5f03037ea4"
+    },
     {
       "date": "Le jeudi 24 décembre 2026 de  00:00:00 à  14:00:00",
       "streets": "BATI GRAND-ROYAL RD-COACAUD RD GAUBE",

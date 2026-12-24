@@ -2,11 +2,18 @@
   "slug": "goodlands",
   "name": "GOODLANDS",
   "district": "rivieredurempart",
-  "generated": "2026-12-24T10:00:32.747Z",
-  "outageCount": 163,
+  "generated": "2026-12-24T11:00:27.635Z",
+  "outageCount": 164,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-12-14",
+  "lastOutage": "2026-12-24",
   "outages": [
+    {
+      "date": "Le jeudi 24 décembre 2026 de  14:40:00 à  18:00:00",
+      "streets": "CHEMIN CENTRE SOCIAL.",
+      "from": "2026-12-24T10:40:00.000Z",
+      "to": "2026-12-24T14:00:00.000Z",
+      "id": "268a2901699a6dd80e74e4c8a6b729d8"
+    },
     {
       "date": "Le lundi 14 décembre 2026 de  08:20:00 à  13:30:00",
       "streets": "MAPOU LECLEZIO, MANA STREET, RESERVOIR ROAD, COMPLEX VEL & SURROUNDINGS",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T10:00:32.892Z",
+  "generated": "2026-12-24T11:00:27.791Z",
   "description": "All outages grouped by locality",
   "localityCount": 459,
   "localities": [
@@ -1564,10 +1564,10 @@
       "slug": "goodlands",
       "name": "GOODLANDS",
       "district": "rivieredurempart",
-      "outageCount": 163,
+      "outageCount": 164,
       "file": "goodlands.json",
       "firstOutage": "2022-03-27",
-      "lastOutage": "2026-12-14"
+      "lastOutage": "2026-12-24"
     },
     {
       "slug": "grand-bassin",
@@ -1609,7 +1609,7 @@
       "slug": "grand-gaube",
       "name": "GRAND GAUBE",
       "district": "rivieredurempart",
-      "outageCount": 85,
+      "outageCount": 86,
       "file": "grand-gaube.json",
       "firstOutage": "2022-06-11",
       "lastOutage": "2026-12-24"
