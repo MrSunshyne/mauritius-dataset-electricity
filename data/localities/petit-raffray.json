@@ -2,8 +2,8 @@
   "slug": "petit-raffray",
   "name": "PETIT RAFFRAY",
   "district": "rivieredurempart",
-  "generated": "2026-12-25T18:00:28.668Z",
-  "outageCount": 96,
+  "generated": "2026-12-25T19:06:29.119Z",
+  "outageCount": 97,
   "firstOutage": "2022-03-25",
   "lastOutage": "2026-12-27",
   "outages": [
@@ -13,6 +13,13 @@
       "from": "2026-12-27T04:30:00.000Z",
       "to": "2026-12-27T10:30:00.000Z",
       "id": "e291006be596dc17643da71028f29da4"
+    },
+    {
+      "date": "Le vendredi 25 décembre 2026 de  22:00:00 à  01:00:00",
+      "streets": "QUEEN ELIZABETH ROAD PETIT RAFFRAY",
+      "from": "2026-12-25T18:00:00.000Z",
+      "to": "2026-12-24T21:00:00.000Z",
+      "id": "f694715af6dcae403d675d2ac253dcf4"
     },
     {
       "date": "Le vendredi 25 décembre 2026 de  05:00:00 à  18:30:00",

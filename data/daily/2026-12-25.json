@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-25T18:00:28.497Z",
-  "outageCount": 5,
+  "generated": "2026-12-25T19:06:28.943Z",
+  "outageCount": 6,
   "outages": [
     {
       "date": "Le vendredi 25 décembre 2026 de  00:15:00 à  13:30:00",
@@ -53,6 +53,16 @@
       "from": "2026-12-25T01:00:00.000Z",
       "to": "2026-12-25T14:30:00.000Z",
       "id": "46dbfeffcc3a2a921cc5e618e605c665"
+    },
+    {
+      "date": "Le vendredi 25 décembre 2026 de  22:00:00 à  01:00:00",
+      "locality": "PETIT RAFFRAY",
+      "localitySlug": "petit-raffray",
+      "streets": "QUEEN ELIZABETH ROAD PETIT RAFFRAY",
+      "district": "rivieredurempart",
+      "from": "2026-12-25T18:00:00.000Z",
+      "to": "2026-12-24T21:00:00.000Z",
+      "id": "f694715af6dcae403d675d2ac253dcf4"
     }
   ]
 }
