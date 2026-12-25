@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-25T13:00:37.790Z",
-  "outageCount": 4,
+  "generated": "2026-12-25T14:00:28.094Z",
+  "outageCount": 5,
   "outages": [
     {
       "date": "Le vendredi 25 décembre 2026 de  00:15:00 à  13:30:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-25T04:00:00.000Z",
       "to": "2026-12-25T12:00:00.000Z",
       "id": "ab47c8d291bdc00a481713703b1a51ca"
+    },
+    {
+      "date": "Le vendredi 25 décembre 2026 de  17:43:00 à  18:30:00",
+      "locality": "PAMPLEMOUSSES",
+      "localitySlug": "pamplemousses",
+      "streets": "PAMPLEMOUSSES ET CALBASSE",
+      "district": "pamplemousses",
+      "from": "2026-12-25T13:43:00.000Z",
+      "to": "2026-12-25T14:30:00.000Z",
+      "id": "a0d3310e0812db4a96c336742c389dff"
     },
     {
       "date": "Le vendredi 25 décembre 2026 de  05:00:00 à  18:30:00",
