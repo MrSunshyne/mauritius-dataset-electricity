@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Indian/Mauritius",
+  "generated": "2026-12-25T06:00:33.006Z",
+  "outageCount": 3,
+  "outages": [
+    {
+      "date": "Le vendredi 25 décembre 2026 de  00:15:00 à  13:30:00",
+      "locality": "KHOYRATTY",
+      "localitySlug": "khoyratty",
+      "streets": "GOBIN MAHADEO KOYRATTY",
+      "district": "pamplemousses",
+      "from": "2026-12-24T20:15:00.000Z",
+      "to": "2026-12-25T09:30:00.000Z",
+      "id": "1e7972475782ce25f52b18c540243658"
+    },
+    {
+      "date": "Le vendredi 25 décembre 2026 de  02:30:00 à  12:00:00",
+      "locality": "MORC SAINT ANDRE",
+      "localitySlug": "morc-saint-andre",
+      "streets": "SSR ROAD, ROYAL ROAD & SURROUNDINGS",
+      "district": "pamplemousses",
+      "from": "2026-12-24T22:30:00.000Z",
+      "to": "2026-12-25T08:00:00.000Z",
+      "id": "78b1af352f71092a4529a0bd9e07a570"
+    },
+    {
+      "date": "Le vendredi 25 décembre 2026 de  05:00:00 à  14:00:00",
+      "locality": "PETIT RAFFRAY",
+      "localitySlug": "petit-raffray",
+      "streets": "SONA NOYAN ROAD PETIT RAFFRAY",
+      "district": "rivieredurempart",
+      "from": "2026-12-25T01:00:00.000Z",
+      "to": "2026-12-25T10:00:00.000Z",
+      "id": "3f41a2d81302b9f2515d4f3c5169dfe2"
+    }
+  ]
+}

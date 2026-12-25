@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T19:17:54.378Z",
+  "generated": "2026-12-25T06:00:33.154Z",
   "description": "All outages grouped by locality",
   "localityCount": 459,
   "localities": [
@@ -1816,10 +1816,10 @@
       "slug": "khoyratty",
       "name": "KHOYRATTY",
       "district": "pamplemousses",
-      "outageCount": 31,
+      "outageCount": 32,
       "file": "khoyratty.json",
       "firstOutage": "2022-06-06",
-      "lastOutage": "2026-10-07"
+      "lastOutage": "2026-12-25"
     },
     {
       "slug": "l-assurance",
@@ -2572,10 +2572,10 @@
       "slug": "morc-saint-andre",
       "name": "MORC SAINT ANDRE",
       "district": "pamplemousses",
-      "outageCount": 58,
+      "outageCount": 59,
       "file": "morc-saint-andre.json",
       "firstOutage": "2022-04-12",
-      "lastOutage": "2026-12-09"
+      "lastOutage": "2026-12-25"
     },
     {
       "slug": "mount",
@@ -2788,7 +2788,7 @@
       "slug": "petit-raffray",
       "name": "PETIT RAFFRAY",
       "district": "rivieredurempart",
-      "outageCount": 95,
+      "outageCount": 96,
       "file": "petit-raffray.json",
       "firstOutage": "2022-03-25",
       "lastOutage": "2026-12-27"

@@ -2,8 +2,8 @@
   "slug": "petit-raffray",
   "name": "PETIT RAFFRAY",
   "district": "rivieredurempart",
-  "generated": "2026-12-24T19:17:54.293Z",
-  "outageCount": 95,
+  "generated": "2026-12-25T06:00:33.108Z",
+  "outageCount": 96,
   "firstOutage": "2022-03-25",
   "lastOutage": "2026-12-27",
   "outages": [
@@ -13,6 +13,13 @@
       "from": "2026-12-27T04:30:00.000Z",
       "to": "2026-12-27T10:30:00.000Z",
       "id": "e291006be596dc17643da71028f29da4"
+    },
+    {
+      "date": "Le vendredi 25 décembre 2026 de  05:00:00 à  14:00:00",
+      "streets": "SONA NOYAN ROAD PETIT RAFFRAY",
+      "from": "2026-12-25T01:00:00.000Z",
+      "to": "2026-12-25T10:00:00.000Z",
+      "id": "3f41a2d81302b9f2515d4f3c5169dfe2"
     },
     {
       "date": "Le jeudi 24 décembre 2026 de  19:00:00 à  21:00:00",

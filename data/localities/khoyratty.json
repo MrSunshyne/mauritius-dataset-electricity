@@ -2,11 +2,18 @@
   "slug": "khoyratty",
   "name": "KHOYRATTY",
   "district": "pamplemousses",
-  "generated": "2026-12-24T19:17:54.237Z",
-  "outageCount": 31,
+  "generated": "2026-12-25T06:00:33.080Z",
+  "outageCount": 32,
   "firstOutage": "2022-06-06",
-  "lastOutage": "2026-10-07",
+  "lastOutage": "2026-12-25",
   "outages": [
+    {
+      "date": "Le vendredi 25 décembre 2026 de  00:15:00 à  13:30:00",
+      "streets": "GOBIN MAHADEO KOYRATTY",
+      "from": "2026-12-24T20:15:00.000Z",
+      "to": "2026-12-25T09:30:00.000Z",
+      "id": "1e7972475782ce25f52b18c540243658"
+    },
     {
       "date": "Le mercredi 7 octobre 2026 de  15:30:00 à  17:30:00",
       "streets": "DANS LES ENVRIONS NORTH TRADING.",
