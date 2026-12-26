@@ -2,8 +2,8 @@
   "slug": "terre-rouge",
   "name": "TERRE ROUGE",
   "district": "pamplemousses",
-  "generated": "2026-12-26T09:00:31.489Z",
-  "outageCount": 119,
+  "generated": "2026-12-26T10:00:36.772Z",
+  "outageCount": 120,
   "firstOutage": "2022-03-14",
   "lastOutage": "2026-12-27",
   "outages": [
@@ -13,6 +13,13 @@
       "from": "2026-12-27T04:00:00.000Z",
       "to": "2026-12-27T11:00:00.000Z",
       "id": "444d2049e08d222a59a96696ebe901ce"
+    },
+    {
+      "date": "Le samedi 26 décembre 2026 de  11:40:00 à  19:00:00",
+      "streets": "Morc Tara,Cite Dool,Baptiste Lane,Florida Lane,Morc Foondun,Bois Marchand & Croisee Montagne Longue",
+      "from": "2026-12-26T07:40:00.000Z",
+      "to": "2026-12-26T15:00:00.000Z",
+      "id": "957e9c51371af4c21098fe64d4eca4a8"
     },
     {
       "date": "Le mardi 22 décembre 2026 de  19:50:00 à  21:15:00",

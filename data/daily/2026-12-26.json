@@ -1,9 +1,19 @@
 {
   "date": "2026-12-26",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-26T09:00:31.299Z",
-  "outageCount": 1,
+  "generated": "2026-12-26T10:00:36.558Z",
+  "outageCount": 2,
   "outages": [
+    {
+      "date": "Le samedi 26 décembre 2026 de  11:40:00 à  19:00:00",
+      "locality": "TERRE ROUGE",
+      "localitySlug": "terre-rouge",
+      "streets": "Morc Tara,Cite Dool,Baptiste Lane,Florida Lane,Morc Foondun,Bois Marchand & Croisee Montagne Longue",
+      "district": "pamplemousses",
+      "from": "2026-12-26T07:40:00.000Z",
+      "to": "2026-12-26T15:00:00.000Z",
+      "id": "957e9c51371af4c21098fe64d4eca4a8"
+    },
     {
       "date": "Le samedi 26 décembre 2026 de  08:15:00 à  09:30:00",
       "locality": "SAINTE CROIX",
