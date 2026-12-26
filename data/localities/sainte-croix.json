@@ -2,11 +2,18 @@
   "slug": "sainte-croix",
   "name": "SAINTE CROIX",
   "district": "portlouis",
-  "generated": "2026-12-25T19:06:29.171Z",
-  "outageCount": 105,
+  "generated": "2026-12-26T06:00:35.321Z",
+  "outageCount": 106,
   "firstOutage": "2022-04-26",
-  "lastOutage": "2026-12-05",
+  "lastOutage": "2026-12-26",
   "outages": [
+    {
+      "date": "Le samedi 26 décembre 2026 de  08:15:00 à  09:30:00",
+      "streets": "RES PAUL TAUREAU, DEBOUCHER ST, ROUTE NICOLAY, PART OF SAINTE CROIX",
+      "from": "2026-12-26T04:15:00.000Z",
+      "to": "2026-12-26T05:30:00.000Z",
+      "id": "04a08f30585536680739d5e5ef053998"
+    },
     {
       "date": "Le samedi 5 décembre 2026 de  09:00:00 à  13:00:00",
       "streets": "Dans les environs des Rues :  Allee Père Laval, Isodore Bouquet, Sainte Marie, Arpenteur et Sainte Croix Road",
