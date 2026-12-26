@@ -2,11 +2,18 @@
   "slug": "riviere-noire",
   "name": "RIVIERE NOIRE",
   "district": "blackriver",
-  "generated": "2026-12-26T12:02:28.013Z",
-  "outageCount": 60,
+  "generated": "2026-12-26T13:00:27.645Z",
+  "outageCount": 61,
   "firstOutage": "2022-06-03",
-  "lastOutage": "2026-12-09",
+  "lastOutage": "2026-12-26",
   "outages": [
+    {
+      "date": "Le samedi 26 décembre 2026 de  13:30:00 à  18:00:00",
+      "streets": "MORC RAMDANEE, LES GORGES, IRS MATALA, LA FILATURE.",
+      "from": "2026-12-26T09:30:00.000Z",
+      "to": "2026-12-26T14:00:00.000Z",
+      "id": "ba128c84c774c13948dbd36dfe5a5eae"
+    },
     {
       "date": "Le mercredi 9 décembre 2026 de  08:30:00 à  16:00:00",
       "streets": "Morc Ramdanee",

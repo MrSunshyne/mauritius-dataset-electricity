@@ -1,9 +1,19 @@
 {
   "date": "2026-12-26",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-26T12:02:27.905Z",
-  "outageCount": 2,
+  "generated": "2026-12-26T13:00:27.506Z",
+  "outageCount": 3,
   "outages": [
+    {
+      "date": "Le samedi 26 décembre 2026 de  13:30:00 à  18:00:00",
+      "locality": "RIVIERE NOIRE",
+      "localitySlug": "riviere-noire",
+      "streets": "MORC RAMDANEE, LES GORGES, IRS MATALA, LA FILATURE.",
+      "district": "blackriver",
+      "from": "2026-12-26T09:30:00.000Z",
+      "to": "2026-12-26T14:00:00.000Z",
+      "id": "ba128c84c774c13948dbd36dfe5a5eae"
+    },
     {
       "date": "Le samedi 26 décembre 2026 de  11:40:00 à  19:00:00",
       "locality": "TERRE ROUGE",
