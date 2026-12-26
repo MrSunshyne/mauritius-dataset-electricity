@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-26T17:00:54.199Z",
-  "outageCount": 3,
+  "generated": "2026-12-26T17:52:34.381Z",
+  "outageCount": 4,
   "outages": [
     {
       "date": "Le samedi 26 décembre 2026 de  13:30:00 à  22:00:00",
@@ -33,6 +33,16 @@
       "from": "2026-12-26T04:15:00.000Z",
       "to": "2026-12-26T05:30:00.000Z",
       "id": "04a08f30585536680739d5e5ef053998"
+    },
+    {
+      "date": "Le samedi 26 décembre 2026 de  21:10:00 à  00:00:00",
+      "locality": "BAIN BOEUF",
+      "localitySlug": "bain-boeuf",
+      "streets": "MORC CHETTY : AVENUE BEAU MANGUIER, CHEMIN LA ROUE CHARETTE, CHEMIN MACUMBA.",
+      "district": "rivieredurempart",
+      "from": "2026-12-26T17:10:00.000Z",
+      "to": "2026-12-25T20:00:00.000Z",
+      "id": "59962906285e359dd075ee5c90d705d0"
     }
   ]
 }
