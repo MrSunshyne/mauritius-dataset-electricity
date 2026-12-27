@@ -1,8 +1,8 @@
 {
   "date": "2026-12-27",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-27T06:00:33.080Z",
-  "outageCount": 5,
+  "generated": "2026-12-27T07:00:43.583Z",
+  "outageCount": 6,
   "outages": [
     {
       "date": "Le dimanche 27 décembre 2026 de  09:30:00 à  13:00:00",
@@ -43,6 +43,16 @@
       "from": "2026-12-27T05:00:00.000Z",
       "to": "2026-12-27T08:00:00.000Z",
       "id": "304ea01c5b2afe5ab15366a4d329ba54"
+    },
+    {
+      "date": "Le dimanche 27 décembre 2026 de  10:20:00 à  14:20:00",
+      "locality": "VACOAS",
+      "localitySlug": "vacoas",
+      "streets": "WHOLE REGION",
+      "district": "plainewilhems",
+      "from": "2026-12-27T06:20:00.000Z",
+      "to": "2026-12-27T10:20:00.000Z",
+      "id": "62b98cf04716075d61156576bb16f146"
     },
     {
       "date": "Le dimanche 27 décembre 2026 de  08:30:00 à  14:30:00",

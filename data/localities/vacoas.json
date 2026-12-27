@@ -2,11 +2,18 @@
   "slug": "vacoas",
   "name": "VACOAS",
   "district": "plainewilhems",
-  "generated": "2026-12-27T06:00:33.337Z",
-  "outageCount": 283,
+  "generated": "2026-12-27T07:00:43.824Z",
+  "outageCount": 284,
   "firstOutage": "2022-03-17",
-  "lastOutage": "2026-12-12",
+  "lastOutage": "2026-12-27",
   "outages": [
+    {
+      "date": "Le dimanche 27 décembre 2026 de  10:20:00 à  14:20:00",
+      "streets": "WHOLE REGION",
+      "from": "2026-12-27T06:20:00.000Z",
+      "to": "2026-12-27T10:20:00.000Z",
+      "id": "62b98cf04716075d61156576bb16f146"
+    },
     {
       "date": "Le samedi 12 décembre 2026 de  08:30:00 à  14:00:00",
       "streets": "Ministry of National Infrastructure, Ministry of Public Infrastructure, Land Transport and Shipping",
