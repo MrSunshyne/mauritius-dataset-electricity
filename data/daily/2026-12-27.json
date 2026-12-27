@@ -1,8 +1,8 @@
 {
   "date": "2026-12-27",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-27T17:00:27.069Z",
-  "outageCount": 11,
+  "generated": "2026-12-27T18:00:24.285Z",
+  "outageCount": 12,
   "outages": [
     {
       "date": "Le dimanche 27 décembre 2026 de  16:00:00 à  19:00:00",
@@ -13,6 +13,16 @@
       "from": "2026-12-27T12:00:00.000Z",
       "to": "2026-12-27T15:00:00.000Z",
       "id": "3c8d63e734a9f86f877cb80d356f9744"
+    },
+    {
+      "date": "Le dimanche 27 décembre 2026 de  19:00:00 à  23:00:00",
+      "locality": "CLEMENCIA",
+      "localitySlug": "clemencia",
+      "streets": "EN PARTIE LA ROUTE ROYALE DANS LES ENVIRONS A1 RIVERSIDE STORE ET SHIVALA.",
+      "district": "flacq",
+      "from": "2026-12-27T15:00:00.000Z",
+      "to": "2026-12-27T19:00:00.000Z",
+      "id": "87565c260ed93d4d1240b1ede0dec1a9"
     },
     {
       "date": "Le dimanche 27 décembre 2026 de  09:30:00 à  13:00:00",

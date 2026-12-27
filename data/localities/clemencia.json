@@ -2,11 +2,18 @@
   "slug": "clemencia",
   "name": "CLEMENCIA",
   "district": "flacq",
-  "generated": "2026-12-27T17:00:27.121Z",
-  "outageCount": 11,
+  "generated": "2026-12-27T18:00:24.333Z",
+  "outageCount": 12,
   "firstOutage": "2022-03-17",
-  "lastOutage": "2026-09-12",
+  "lastOutage": "2026-12-27",
   "outages": [
+    {
+      "date": "Le dimanche 27 décembre 2026 de  19:00:00 à  23:00:00",
+      "streets": "EN PARTIE LA ROUTE ROYALE DANS LES ENVIRONS A1 RIVERSIDE STORE ET SHIVALA.",
+      "from": "2026-12-27T15:00:00.000Z",
+      "to": "2026-12-27T19:00:00.000Z",
+      "id": "87565c260ed93d4d1240b1ede0dec1a9"
+    },
     {
       "date": "Le samedi 12 septembre 2026 de  08:30:00 à  16:00:00",
       "streets": "Village de Clemencia",
