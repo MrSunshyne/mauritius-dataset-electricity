@@ -2,11 +2,18 @@
   "slug": "henrietta",
   "name": "HENRIETTA",
   "district": "plainewilhems",
-  "generated": "2026-12-27T09:00:29.065Z",
-  "outageCount": 95,
+  "generated": "2026-12-27T10:00:28.568Z",
+  "outageCount": 96,
   "firstOutage": "2022-07-14",
-  "lastOutage": "2026-12-17",
+  "lastOutage": "2026-12-27",
   "outages": [
+    {
+      "date": "Le dimanche 27 décembre 2026 de  13:00:00 à  15:00:00",
+      "streets": "CAMP MAPOU, CAMP ROCHES, NHDC HENRIETTA, AVE DEVERGUES & SURROUNDINGS",
+      "from": "2026-12-27T09:00:00.000Z",
+      "to": "2026-12-27T11:00:00.000Z",
+      "id": "8af03bfb0b6f145fe3085c4f1f12357f"
+    },
     {
       "date": "Le jeudi 17 décembre 2026 de  09:00:00 à  15:00:00",
       "streets": "Les abonnes dHenrietta habitant aux environs du Morcellement Manguier Royal.",

@@ -2,11 +2,18 @@
   "slug": "calebasses",
   "name": "CALEBASSES",
   "district": "pamplemousses",
-  "generated": "2026-12-27T09:00:29.020Z",
-  "outageCount": 43,
+  "generated": "2026-12-27T10:00:28.498Z",
+  "outageCount": 44,
   "firstOutage": "2022-05-15",
-  "lastOutage": "2026-12-10",
+  "lastOutage": "2026-12-27",
   "outages": [
+    {
+      "date": "Le dimanche 27 décembre 2026 de  13:20:00 à  17:30:00",
+      "streets": "ARSENAL ROAD, ESPOIR RD & SURROUNDINGS",
+      "from": "2026-12-27T09:20:00.000Z",
+      "to": "2026-12-27T13:30:00.000Z",
+      "id": "75f96493fb2e56afbc5c492b740ae7d7"
+    },
     {
       "date": "Le jeudi 10 décembre 2026 de  09:00:00 à  16:00:00",
       "streets": "ARSENAL ROAD CALEBASSES",
