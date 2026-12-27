@@ -2,11 +2,18 @@
   "slug": "montagne-blanche",
   "name": "MONTAGNE BLANCHE",
   "district": "moka",
-  "generated": "2026-12-26T21:10:24.235Z",
-  "outageCount": 51,
+  "generated": "2026-12-27T06:00:33.241Z",
+  "outageCount": 52,
   "firstOutage": "2022-03-23",
-  "lastOutage": "2026-12-18",
+  "lastOutage": "2026-12-27",
   "outages": [
+    {
+      "date": "Le dimanche 27 décembre 2026 de  09:30:00 à  13:00:00",
+      "streets": "TANCREL RD-ROYAL ROAD MONTAGNE",
+      "from": "2026-12-27T05:30:00.000Z",
+      "to": "2026-12-27T09:00:00.000Z",
+      "id": "7d31f0d4c741121d1165c5c41bb0d340"
+    },
     {
       "date": "Le vendredi 18 décembre 2026 de  09:15:00 à  15:00:00",
       "streets": "Mont Ida & Volaille Tradition Poultry,Sans Souci Dam,",
