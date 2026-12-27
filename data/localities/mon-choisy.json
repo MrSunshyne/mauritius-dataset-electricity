@@ -2,11 +2,18 @@
   "slug": "mon-choisy",
   "name": "MON CHOISY",
   "district": "pamplemousses",
-  "generated": "2026-12-27T07:00:43.735Z",
-  "outageCount": 44,
+  "generated": "2026-12-27T08:00:29.788Z",
+  "outageCount": 45,
   "firstOutage": "2022-05-21",
-  "lastOutage": "2026-11-05",
+  "lastOutage": "2026-12-27",
   "outages": [
+    {
+      "date": "Le dimanche 27 décembre 2026 de  11:00:00 à  15:30:00",
+      "streets": "RESIDENCE MON CHOISY",
+      "from": "2026-12-27T07:00:00.000Z",
+      "to": "2026-12-27T11:30:00.000Z",
+      "id": "8bb92b26a1982acef38a958ff8ef18c3"
+    },
     {
       "date": "Le jeudi 5 novembre 2026 de  15:00:00 à  17:30:00",
       "streets": "COASTAL ROAD MONCHOISY",
