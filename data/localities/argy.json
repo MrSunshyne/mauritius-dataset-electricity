@@ -2,11 +2,18 @@
   "slug": "argy",
   "name": "ARGY",
   "district": "flacq",
-  "generated": "2026-12-27T12:16:09.136Z",
-  "outageCount": 27,
+  "generated": "2026-12-27T13:00:47.654Z",
+  "outageCount": 28,
   "firstOutage": "2023-04-27",
-  "lastOutage": "2026-04-28",
+  "lastOutage": "2026-12-27",
   "outages": [
+    {
+      "date": "Le dimanche 27 décembre 2026 de  16:00:00 à  18:00:00",
+      "streets": "ARGY",
+      "from": "2026-12-27T12:00:00.000Z",
+      "to": "2026-12-27T14:00:00.000Z",
+      "id": "5aa0d2840b31e40973d8b40d8f29a080"
+    },
     {
       "date": "Le mardi 28 avril 2026 de  14:00:00 à  21:00:00",
       "streets": "ARGY",
