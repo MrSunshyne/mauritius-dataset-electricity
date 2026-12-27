@@ -1,8 +1,8 @@
 {
   "date": "2026-12-27",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-27T08:00:29.670Z",
-  "outageCount": 7,
+  "generated": "2026-12-27T09:00:28.965Z",
+  "outageCount": 8,
   "outages": [
     {
       "date": "Le dimanche 27 décembre 2026 de  09:30:00 à  13:00:00",
@@ -63,6 +63,16 @@
       "from": "2026-12-27T06:20:00.000Z",
       "to": "2026-12-27T10:20:00.000Z",
       "id": "62b98cf04716075d61156576bb16f146"
+    },
+    {
+      "date": "Le dimanche 27 décembre 2026 de  12:30:00 à  16:00:00",
+      "locality": "PLAINE VERTE",
+      "localitySlug": "plaine-verte",
+      "streets": "PAUL ET VIRGINIE, RENE MAIGROT ST & SURROUNDINGS",
+      "district": "portlouis",
+      "from": "2026-12-27T08:30:00.000Z",
+      "to": "2026-12-27T12:00:00.000Z",
+      "id": "eb81beb94408413b427de436aba78561"
     },
     {
       "date": "Le dimanche 27 décembre 2026 de  08:30:00 à  14:30:00",
