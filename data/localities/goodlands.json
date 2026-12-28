@@ -2,11 +2,18 @@
   "slug": "goodlands",
   "name": "GOODLANDS",
   "district": "rivieredurempart",
-  "generated": "2026-12-28T15:00:27.155Z",
-  "outageCount": 164,
+  "generated": "2026-12-28T16:00:33.987Z",
+  "outageCount": 165,
   "firstOutage": "2022-03-27",
-  "lastOutage": "2026-12-24",
+  "lastOutage": "2026-12-28",
   "outages": [
+    {
+      "date": "Le lundi 28 décembre 2026 de  19:00:00 à  22:00:00",
+      "streets": "PETIT VILLAGE",
+      "from": "2026-12-28T15:00:00.000Z",
+      "to": "2026-12-28T18:00:00.000Z",
+      "id": "1e85f8372e5b37e856fa127f2b26aea9"
+    },
     {
       "date": "Le jeudi 24 décembre 2026 de  14:40:00 à  20:00:00",
       "streets": "CHEMIN CENTRE SOCIAL.",
