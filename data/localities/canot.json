@@ -2,11 +2,18 @@
   "slug": "canot",
   "name": "CANOT",
   "district": "blackriver",
-  "generated": "2026-12-28T09:00:23.873Z",
-  "outageCount": 11,
+  "generated": "2026-12-28T10:00:28.814Z",
+  "outageCount": 12,
   "firstOutage": "2022-11-08",
-  "lastOutage": "2026-12-18",
+  "lastOutage": "2026-12-28",
   "outages": [
+    {
+      "date": "Le lundi 28 décembre 2026 de  13:30:00 à  15:30:00",
+      "streets": "CANOT",
+      "from": "2026-12-28T09:30:00.000Z",
+      "to": "2026-12-28T11:30:00.000Z",
+      "id": "bd01bbcbb4cce3fdd984cbf23dcfc780"
+    },
     {
       "date": "Le vendredi 18 décembre 2026 de  15:00:00 à  15:45:00",
       "streets": "EN PARTIE CANOT VILLAGE",

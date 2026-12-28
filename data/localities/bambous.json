@@ -2,11 +2,18 @@
   "slug": "bambous",
   "name": "BAMBOUS",
   "district": "blackriver",
-  "generated": "2026-12-28T09:00:23.858Z",
-  "outageCount": 131,
+  "generated": "2026-12-28T10:00:28.779Z",
+  "outageCount": 132,
   "firstOutage": "2022-04-12",
-  "lastOutage": "2026-11-21",
+  "lastOutage": "2026-12-28",
   "outages": [
+    {
+      "date": "Le lundi 28 décembre 2026 de  13:45:00 à  15:00:00",
+      "streets": "NEAR SHIVALA BAMBOUS",
+      "from": "2026-12-28T09:45:00.000Z",
+      "to": "2026-12-28T11:00:00.000Z",
+      "id": "da082af39e21ef557e8f5eedffed3585"
+    },
     {
       "date": "Le samedi 21 novembre 2026 de 08:30:00 à 15:30:00",
       "streets": "MORC EAUX BONNES, ALLEE JACQUES, AVE LA PAIX, AVE CANNE A SUCRE, AVE DES FLAMBOYANTS, AVE DES BAOBABS, AVE DES COCOTIERS,AVE VAUDAGNE, AVE MANGUE VERT DOUX, PLAINE CABATE ROAD, IMPASSE PALMIER ET IMPASSE SIMONETTE",
