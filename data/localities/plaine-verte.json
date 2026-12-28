@@ -2,11 +2,18 @@
   "slug": "plaine-verte",
   "name": "PLAINE VERTE",
   "district": "portlouis",
-  "generated": "2026-12-28T10:00:28.933Z",
-  "outageCount": 43,
+  "generated": "2026-12-28T11:00:27.613Z",
+  "outageCount": 44,
   "firstOutage": "2022-12-21",
-  "lastOutage": "2026-12-27",
+  "lastOutage": "2026-12-28",
   "outages": [
+    {
+      "date": "Le lundi 28 décembre 2026 de  14:00:00 à  15:00:00",
+      "streets": "EDWARD LAURENT",
+      "from": "2026-12-28T10:00:00.000Z",
+      "to": "2026-12-28T11:00:00.000Z",
+      "id": "b685e8efc26e478a22f60e73006b59f5"
+    },
     {
       "date": "Le dimanche 27 décembre 2026 de  12:30:00 à  16:00:00",
       "streets": "PAUL ET VIRGINIE, RENE MAIGROT ST & SURROUNDINGS",

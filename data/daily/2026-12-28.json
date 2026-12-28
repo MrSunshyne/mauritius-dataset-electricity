@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-28T10:00:28.742Z",
-  "outageCount": 2,
+  "generated": "2026-12-28T11:00:27.479Z",
+  "outageCount": 3,
   "outages": [
     {
       "date": "Le lundi 28 décembre 2026 de  13:45:00 à  15:00:00",
@@ -23,6 +23,16 @@
       "from": "2026-12-28T09:30:00.000Z",
       "to": "2026-12-28T11:30:00.000Z",
       "id": "bd01bbcbb4cce3fdd984cbf23dcfc780"
+    },
+    {
+      "date": "Le lundi 28 décembre 2026 de  14:00:00 à  15:00:00",
+      "locality": "PLAINE VERTE",
+      "localitySlug": "plaine-verte",
+      "streets": "EDWARD LAURENT",
+      "district": "portlouis",
+      "from": "2026-12-28T10:00:00.000Z",
+      "to": "2026-12-28T11:00:00.000Z",
+      "id": "b685e8efc26e478a22f60e73006b59f5"
     }
   ]
 }
