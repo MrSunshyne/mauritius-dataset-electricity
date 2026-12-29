@@ -2,8 +2,8 @@
   "slug": "quatre-bornes",
   "name": "QUATRE-BORNES",
   "district": "plainewilhems",
-  "generated": "2026-12-29T07:00:38.110Z",
-  "outageCount": 434,
+  "generated": "2026-12-29T08:00:33.696Z",
+  "outageCount": 435,
   "firstOutage": "2022-04-01",
   "lastOutage": "2027-01-06",
   "outages": [
@@ -13,6 +13,13 @@
       "from": "2027-01-06T05:00:00.000Z",
       "to": "2027-01-06T10:00:00.000Z",
       "id": "780a142fc85a10c3dca727a83fbfd271"
+    },
+    {
+      "date": "Le mardi 29 décembre 2026 de  06:00:00 à  14:00:00",
+      "streets": "ROUTE BASSIN/PALMA",
+      "from": "2026-12-29T02:00:00.000Z",
+      "to": "2026-12-29T10:00:00.000Z",
+      "id": "2361968cfb9e37f7b417c8dca956f8ab"
     },
     {
       "date": "Le jeudi 17 décembre 2026 de  09:30:00 à  10:30:00",

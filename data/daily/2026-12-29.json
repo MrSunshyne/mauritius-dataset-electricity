@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-29T07:00:37.952Z",
-  "outageCount": 4,
+  "generated": "2026-12-29T08:00:33.542Z",
+  "outageCount": 6,
   "outages": [
     {
       "date": "Le mardi 29 décembre 2026 de  08:30:00 à  12:00:00",
@@ -43,6 +43,26 @@
       "from": "2026-12-29T05:05:00.000Z",
       "to": "2026-12-29T05:30:00.000Z",
       "id": "5df9cc3aadfba25c3bd1ab65351dc838"
+    },
+    {
+      "date": "Le mardi 29 décembre 2026 de  06:00:00 à  14:00:00",
+      "locality": "QUATRE-BORNES",
+      "localitySlug": "quatre-bornes",
+      "streets": "ROUTE BASSIN/PALMA",
+      "district": "plainewilhems",
+      "from": "2026-12-29T02:00:00.000Z",
+      "to": "2026-12-29T10:00:00.000Z",
+      "id": "2361968cfb9e37f7b417c8dca956f8ab"
+    },
+    {
+      "date": "Le mardi 29 décembre 2026 de  11:00:00 à  16:00:00",
+      "locality": "CUREPIPE",
+      "localitySlug": "curepipe",
+      "streets": "MANGALKHAN",
+      "district": "plainewilhems",
+      "from": "2026-12-29T07:00:00.000Z",
+      "to": "2026-12-29T12:00:00.000Z",
+      "id": "fb98d3b2e8276fe27e4be28ecd7ded9b"
     }
   ]
 }
