@@ -1,9 +1,19 @@
 {
   "date": "2026-12-29",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-29T00:04:04.257Z",
-  "outageCount": 1,
+  "generated": "2026-12-29T06:00:36.926Z",
+  "outageCount": 4,
   "outages": [
+    {
+      "date": "Le mardi 29 décembre 2026 de  08:30:00 à  12:00:00",
+      "locality": "CAMP DE MASQUE",
+      "localitySlug": "camp-de-masque",
+      "streets": "PEEROO LANE/BISSESUR/PART ROYAL ROAD /UNITE",
+      "district": "flacq",
+      "from": "2026-12-29T04:30:00.000Z",
+      "to": "2026-12-29T08:00:00.000Z",
+      "id": "22cec57e0d4412039fa0647d8345cdc9"
+    },
     {
       "date": "Le mardi 29 décembre 2026 de  08:30:00 à  14:30:00",
       "locality": "CAMP DES EMBREVADES",
@@ -13,6 +23,26 @@
       "from": "2026-12-29T04:30:00.000Z",
       "to": "2026-12-29T10:30:00.000Z",
       "id": "caec0330c0ebea4ff8c31c96faf725b9"
+    },
+    {
+      "date": "Le mardi 29 décembre 2026 de  08:20:00 à  12:30:00",
+      "locality": "D-EPINAY",
+      "localitySlug": "d-epinay",
+      "streets": "MARE DAUSTRALIA/ /VILLEBAGUE/PONT PRASLIN",
+      "district": "pamplemousses",
+      "from": "2026-12-29T04:20:00.000Z",
+      "to": "2026-12-29T08:30:00.000Z",
+      "id": "5142bcdc7daa7f3fc70c1e8f74606cd3"
+    },
+    {
+      "date": "Le mardi 29 décembre 2026 de  09:05:00 à  09:30:00",
+      "locality": "BELLE TERRE",
+      "localitySlug": "belle-terre",
+      "streets": "BELLE TERRE",
+      "district": "plainewilhems",
+      "from": "2026-12-29T05:05:00.000Z",
+      "to": "2026-12-29T05:30:00.000Z",
+      "id": "5df9cc3aadfba25c3bd1ab65351dc838"
     }
   ]
 }

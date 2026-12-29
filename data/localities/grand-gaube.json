@@ -2,11 +2,18 @@
   "slug": "grand-gaube",
   "name": "GRAND GAUBE",
   "district": "rivieredurempart",
-  "generated": "2026-12-29T00:04:04.319Z",
-  "outageCount": 86,
+  "generated": "2026-12-29T06:00:37.024Z",
+  "outageCount": 87,
   "firstOutage": "2022-06-11",
-  "lastOutage": "2026-12-24",
+  "lastOutage": "2026-12-30",
   "outages": [
+    {
+      "date": "Le mercredi 30 décembre 2026 de  09:00:00 à  17:00:00",
+      "streets": "ROYAL ROAD, JOHN KENNEDY ROAD, ROBERT KENNEDY ROAD ET CITERN ROAD.",
+      "from": "2026-12-30T05:00:00.000Z",
+      "to": "2026-12-30T13:00:00.000Z",
+      "id": "05f29dc5bbd820d70abffb2eebf9684f"
+    },
     {
       "date": "Le jeudi 24 décembre 2026 de  14:00:00 à  21:00:00",
       "streets": "EN PARTIE ROUTE ROYALE, CHEMIN TELECOM ET DANS LES ENVIRONS LA GROTTE",

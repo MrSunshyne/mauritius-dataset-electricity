@@ -2,11 +2,18 @@
   "slug": "belle-terre",
   "name": "BELLE TERRE",
   "district": "plainewilhems",
-  "generated": "2026-12-29T00:04:04.288Z",
-  "outageCount": 15,
+  "generated": "2026-12-29T06:00:36.974Z",
+  "outageCount": 16,
   "firstOutage": "2023-08-25",
-  "lastOutage": "2026-10-03",
+  "lastOutage": "2026-12-29",
   "outages": [
+    {
+      "date": "Le mardi 29 décembre 2026 de  09:05:00 à  09:30:00",
+      "streets": "BELLE TERRE",
+      "from": "2026-12-29T05:05:00.000Z",
+      "to": "2026-12-29T05:30:00.000Z",
+      "id": "5df9cc3aadfba25c3bd1ab65351dc838"
+    },
     {
       "date": "Le samedi 3 octobre 2026 de  10:30:00 à  14:00:00",
       "streets": "une partie de Morcellement Belle Terre",
