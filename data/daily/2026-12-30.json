@@ -1,9 +1,19 @@
 {
   "date": "2026-12-30",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-29T18:00:28.484Z",
-  "outageCount": 1,
+  "generated": "2026-12-29T21:38:43.791Z",
+  "outageCount": 2,
   "outages": [
+    {
+      "date": "Le mercredi 30 décembre 2026 de  00:10:00 à  03:10:00",
+      "locality": "ARSENAL",
+      "localitySlug": "arsenal",
+      "streets": "GUNGADIN,SSR,ROYAL RD",
+      "district": "pamplemousses",
+      "from": "2026-12-29T20:10:00.000Z",
+      "to": "2026-12-29T23:10:00.000Z",
+      "id": "92a3f756fbc60f0c901e9424e005f47a"
+    },
     {
       "date": "Le mercredi 30 décembre 2026 de  09:00:00 à  17:00:00",
       "locality": "GRAND GAUBE",

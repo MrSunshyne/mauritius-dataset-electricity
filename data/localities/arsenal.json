@@ -2,11 +2,18 @@
   "slug": "arsenal",
   "name": "ARSENAL",
   "district": "pamplemousses",
-  "generated": "2026-12-29T18:00:28.505Z",
-  "outageCount": 68,
+  "generated": "2026-12-29T21:38:43.813Z",
+  "outageCount": 69,
   "firstOutage": "2022-05-25",
-  "lastOutage": "2026-12-20",
+  "lastOutage": "2026-12-30",
   "outages": [
+    {
+      "date": "Le mercredi 30 décembre 2026 de  00:10:00 à  03:10:00",
+      "streets": "GUNGADIN,SSR,ROYAL RD",
+      "from": "2026-12-29T20:10:00.000Z",
+      "to": "2026-12-29T23:10:00.000Z",
+      "id": "92a3f756fbc60f0c901e9424e005f47a"
+    },
     {
       "date": "Le dimanche 20 décembre 2026 de  08:00:00 à  15:00:00",
       "streets": "Royal road Arsenal dans les environs de football playground et John Kennedy street",
