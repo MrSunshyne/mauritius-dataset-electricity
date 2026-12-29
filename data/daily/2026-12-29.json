@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-29T16:00:31.061Z",
-  "outageCount": 7,
+  "generated": "2026-12-29T17:00:27.257Z",
+  "outageCount": 8,
   "outages": [
     {
       "date": "Le mardi 29 décembre 2026 de  08:30:00 à  12:00:00",
@@ -63,6 +63,16 @@
       "from": "2026-12-29T07:00:00.000Z",
       "to": "2026-12-29T12:00:00.000Z",
       "id": "fb98d3b2e8276fe27e4be28ecd7ded9b"
+    },
+    {
+      "date": "Le mardi 29 décembre 2026 de  20:40:00 à  20:15:00",
+      "locality": "PORT-LOUIS",
+      "localitySlug": "port-louis",
+      "streets": "RAOUL RIVET, HARRIS WARD 4",
+      "district": "portlouis",
+      "from": "2026-12-29T16:40:00.000Z",
+      "to": "2026-12-29T16:15:00.000Z",
+      "id": "91b1055c93722e87b9056412b88b442f"
     },
     {
       "date": "Le mardi 29 décembre 2026 de  16:00:00 à  18:00:00",

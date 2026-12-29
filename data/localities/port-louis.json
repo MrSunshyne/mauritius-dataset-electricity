@@ -2,11 +2,18 @@
   "slug": "port-louis",
   "name": "PORT-LOUIS",
   "district": "portlouis",
-  "generated": "2026-12-29T16:00:31.255Z",
-  "outageCount": 146,
+  "generated": "2026-12-29T17:00:27.379Z",
+  "outageCount": 147,
   "firstOutage": "2022-03-21",
-  "lastOutage": "2026-12-24",
+  "lastOutage": "2026-12-29",
   "outages": [
+    {
+      "date": "Le mardi 29 décembre 2026 de  20:40:00 à  20:15:00",
+      "streets": "RAOUL RIVET, HARRIS WARD 4",
+      "from": "2026-12-29T16:40:00.000Z",
+      "to": "2026-12-29T16:15:00.000Z",
+      "id": "91b1055c93722e87b9056412b88b442f"
+    },
     {
       "date": "Le jeudi 24 décembre 2026 de  13:30:00 à  22:00:00",
       "streets": "EN PARTIE RUE DESFORGES DANS LES ENVIRONS CAFETINO ET EN PARTIE RUE EDGAR LAURENT DANS LES ENVIRONS TI LA FOIRE PAMPLEMOUSSES.",
