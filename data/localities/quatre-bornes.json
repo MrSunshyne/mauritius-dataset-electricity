@@ -2,11 +2,18 @@
   "slug": "quatre-bornes",
   "name": "QUATRE-BORNES",
   "district": "plainewilhems",
-  "generated": "2026-12-29T06:00:37.089Z",
-  "outageCount": 433,
+  "generated": "2026-12-29T07:00:38.110Z",
+  "outageCount": 434,
   "firstOutage": "2022-04-01",
-  "lastOutage": "2026-12-17",
+  "lastOutage": "2027-01-06",
   "outages": [
+    {
+      "date": "Le mercredi 6 janvier 2027 de  09:00:00 à  14:00:00",
+      "streets": "En partie Ave C. Antelme, Ave C. de LIsle, Ave Ollier, Ave Stanley et les environs",
+      "from": "2027-01-06T05:00:00.000Z",
+      "to": "2027-01-06T10:00:00.000Z",
+      "id": "780a142fc85a10c3dca727a83fbfd271"
+    },
     {
       "date": "Le jeudi 17 décembre 2026 de  09:30:00 à  10:30:00",
       "streets": "LA LOUISE, SCHOOL LANE, LA SOURCE, PALMA ROAD, WESTERN BOUNDARY, BASSIN, GOPALSINGH ET LES ENVIRONS",
