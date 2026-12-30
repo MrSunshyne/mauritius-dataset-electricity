@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-30T08:00:36.172Z",
-  "outageCount": 6,
+  "generated": "2026-12-30T09:00:28.251Z",
+  "outageCount": 7,
   "outages": [
     {
       "date": "Le mercredi 30 décembre 2026 de  09:00:00 à  12:00:00",
@@ -63,6 +63,16 @@
       "from": "2026-12-30T05:00:00.000Z",
       "to": "2026-12-30T13:00:00.000Z",
       "id": "05f29dc5bbd820d70abffb2eebf9684f"
+    },
+    {
+      "date": "Le mercredi 30 décembre 2026 de  12:00:00 à  17:00:00",
+      "locality": "GOODLANDS",
+      "localitySlug": "goodlands",
+      "streets": "GOODLANDS/PETIT RAFFRAY/GRAND GAUBE/DARUTY",
+      "district": "rivieredurempart",
+      "from": "2026-12-30T08:00:00.000Z",
+      "to": "2026-12-30T13:00:00.000Z",
+      "id": "6c8fc1063a69c411cde875d63392166c"
     }
   ]
 }
