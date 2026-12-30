@@ -2,11 +2,18 @@
   "slug": "khoyratty",
   "name": "KHOYRATTY",
   "district": "pamplemousses",
-  "generated": "2026-12-30T06:00:29.110Z",
-  "outageCount": 32,
+  "generated": "2026-12-30T07:00:27.451Z",
+  "outageCount": 33,
   "firstOutage": "2022-06-06",
-  "lastOutage": "2026-12-25",
+  "lastOutage": "2026-12-30",
   "outages": [
+    {
+      "date": "Le mercredi 30 décembre 2026 de  09:00:00 à  15:00:00",
+      "streets": "KOYRATTY",
+      "from": "2026-12-30T05:00:00.000Z",
+      "to": "2026-12-30T11:00:00.000Z",
+      "id": "1fbbca1859fe6a58bc900369e435d2b2"
+    },
     {
       "date": "Le vendredi 25 décembre 2026 de  00:15:00 à  13:30:00",
       "streets": "GOBIN MAHADEO KOYRATTY",

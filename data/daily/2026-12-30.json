@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-30T06:00:28.988Z",
-  "outageCount": 3,
+  "generated": "2026-12-30T07:00:27.375Z",
+  "outageCount": 5,
   "outages": [
     {
       "date": "Le mercredi 30 décembre 2026 de  09:00:00 à  12:00:00",
@@ -23,6 +23,26 @@
       "from": "2026-12-29T20:10:00.000Z",
       "to": "2026-12-29T23:10:00.000Z",
       "id": "92a3f756fbc60f0c901e9424e005f47a"
+    },
+    {
+      "date": "Le mercredi 30 décembre 2026 de  09:00:00 à  15:00:00",
+      "locality": "KHOYRATTY",
+      "localitySlug": "khoyratty",
+      "streets": "KOYRATTY",
+      "district": "pamplemousses",
+      "from": "2026-12-30T05:00:00.000Z",
+      "to": "2026-12-30T11:00:00.000Z",
+      "id": "1fbbca1859fe6a58bc900369e435d2b2"
+    },
+    {
+      "date": "Le mercredi 30 décembre 2026 de  10:00:00 à  15:00:00",
+      "locality": "MON CHOISY",
+      "localitySlug": "mon-choisy",
+      "streets": "MON CHOISY",
+      "district": "pamplemousses",
+      "from": "2026-12-30T06:00:00.000Z",
+      "to": "2026-12-30T11:00:00.000Z",
+      "id": "63f6ef2a93c288a7984178797bd11d4e"
     },
     {
       "date": "Le mercredi 30 décembre 2026 de  09:00:00 à  17:00:00",
