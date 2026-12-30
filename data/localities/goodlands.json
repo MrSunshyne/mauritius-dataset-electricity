@@ -2,11 +2,18 @@
   "slug": "goodlands",
   "name": "GOODLANDS",
   "district": "rivieredurempart",
-  "generated": "2026-12-30T09:00:28.314Z",
-  "outageCount": 167,
+  "generated": "2026-12-30T10:00:42.542Z",
+  "outageCount": 168,
   "firstOutage": "2022-03-27",
   "lastOutage": "2026-12-30",
   "outages": [
+    {
+      "date": "Le mercredi 30 décembre 2026 de  13:00:00 à  17:00:00",
+      "streets": "REGION GOODLANDS",
+      "from": "2026-12-30T09:00:00.000Z",
+      "to": "2026-12-30T13:00:00.000Z",
+      "id": "aee52b86b5160fa7b117dcc9855f71ab"
+    },
     {
       "date": "Le mercredi 30 décembre 2026 de  12:00:00 à  17:00:00",
       "streets": "GOODLANDS/PETIT RAFFRAY/GRAND GAUBE/DARUTY",

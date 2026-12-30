@@ -2,11 +2,18 @@
   "slug": "rouillard",
   "name": "ROUILLARD",
   "district": "pamplemousses",
-  "generated": "2026-12-30T09:00:28.363Z",
-  "outageCount": 7,
+  "generated": "2026-12-30T10:00:42.630Z",
+  "outageCount": 8,
   "firstOutage": "2022-05-08",
-  "lastOutage": "2026-09-30",
+  "lastOutage": "2026-12-30",
   "outages": [
+    {
+      "date": "Le mercredi 30 décembre 2026 de  13:00:00 à  17:00:00",
+      "streets": "REGION ROUILLARD",
+      "from": "2026-12-30T09:00:00.000Z",
+      "to": "2026-12-30T13:00:00.000Z",
+      "id": "3a19329df47c325a3fef547f642b6e8a"
+    },
     {
       "date": "Le mercredi 30 septembre 2026 de  09:30:00 à  13:00:00",
       "streets": "CWA",

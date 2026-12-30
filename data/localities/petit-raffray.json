@@ -2,11 +2,18 @@
   "slug": "petit-raffray",
   "name": "PETIT RAFFRAY",
   "district": "rivieredurempart",
-  "generated": "2026-12-30T09:00:28.343Z",
-  "outageCount": 97,
+  "generated": "2026-12-30T10:00:42.598Z",
+  "outageCount": 98,
   "firstOutage": "2022-03-25",
-  "lastOutage": "2026-12-27",
+  "lastOutage": "2026-12-30",
   "outages": [
+    {
+      "date": "Le mercredi 30 décembre 2026 de  13:00:00 à  17:00:00",
+      "streets": "REGION PETIT RAFFRAY",
+      "from": "2026-12-30T09:00:00.000Z",
+      "to": "2026-12-30T13:00:00.000Z",
+      "id": "922cbba1c2f9b5000d1a6fc82b583b27"
+    },
     {
       "date": "Le dimanche 27 décembre 2026 de  08:30:00 à  14:30:00",
       "streets": "LE VILLAGE DE PETIT RAFFRAY EN ENTIER",

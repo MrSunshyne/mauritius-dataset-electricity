@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-30T09:00:28.251Z",
-  "outageCount": 7,
+  "generated": "2026-12-30T10:00:42.460Z",
+  "outageCount": 13,
   "outages": [
     {
       "date": "Le mercredi 30 décembre 2026 de  09:00:00 à  12:00:00",
@@ -55,6 +55,26 @@
       "id": "63f6ef2a93c288a7984178797bd11d4e"
     },
     {
+      "date": "Le mercredi 30 décembre 2026 de  13:00:00 à  17:00:00",
+      "locality": "ROUILLARD",
+      "localitySlug": "rouillard",
+      "streets": "REGION ROUILLARD",
+      "district": "pamplemousses",
+      "from": "2026-12-30T09:00:00.000Z",
+      "to": "2026-12-30T13:00:00.000Z",
+      "id": "3a19329df47c325a3fef547f642b6e8a"
+    },
+    {
+      "date": "Le mercredi 30 décembre 2026 de  12:00:00 à  15:00:00",
+      "locality": "FOREST SIDE",
+      "localitySlug": "forest-side",
+      "streets": "FOREST SIDE",
+      "district": "plainewilhems",
+      "from": "2026-12-30T08:00:00.000Z",
+      "to": "2026-12-30T11:00:00.000Z",
+      "id": "3c0c7d1bbc98d1025aa64bcaf48d427e"
+    },
+    {
       "date": "Le mercredi 30 décembre 2026 de  09:00:00 à  17:00:00",
       "locality": "GRAND GAUBE",
       "localitySlug": "grand-gaube",
@@ -73,6 +93,46 @@
       "from": "2026-12-30T08:00:00.000Z",
       "to": "2026-12-30T13:00:00.000Z",
       "id": "6c8fc1063a69c411cde875d63392166c"
+    },
+    {
+      "date": "Le mercredi 30 décembre 2026 de  13:00:00 à  17:00:00",
+      "locality": "GOODLANDS",
+      "localitySlug": "goodlands",
+      "streets": "REGION GOODLANDS",
+      "district": "rivieredurempart",
+      "from": "2026-12-30T09:00:00.000Z",
+      "to": "2026-12-30T13:00:00.000Z",
+      "id": "aee52b86b5160fa7b117dcc9855f71ab"
+    },
+    {
+      "date": "Le mercredi 30 décembre 2026 de  13:00:00 à  17:00:00",
+      "locality": "ROCHE TERRE",
+      "localitySlug": "roche-terre",
+      "streets": "REGION ROCHE TERRE",
+      "district": "rivieredurempart",
+      "from": "2026-12-30T09:00:00.000Z",
+      "to": "2026-12-30T13:00:00.000Z",
+      "id": "52f8870edfeb9639cfa8689b326f7de3"
+    },
+    {
+      "date": "Le mercredi 30 décembre 2026 de  13:00:00 à  17:00:00",
+      "locality": "GRAND GAUBE",
+      "localitySlug": "grand-gaube",
+      "streets": "REGION GRAND GAUBE",
+      "district": "rivieredurempart",
+      "from": "2026-12-30T09:00:00.000Z",
+      "to": "2026-12-30T13:00:00.000Z",
+      "id": "ba8be79eb572c5642c6ca05e815788d3"
+    },
+    {
+      "date": "Le mercredi 30 décembre 2026 de  13:00:00 à  17:00:00",
+      "locality": "PETIT RAFFRAY",
+      "localitySlug": "petit-raffray",
+      "streets": "REGION PETIT RAFFRAY",
+      "district": "rivieredurempart",
+      "from": "2026-12-30T09:00:00.000Z",
+      "to": "2026-12-30T13:00:00.000Z",
+      "id": "922cbba1c2f9b5000d1a6fc82b583b27"
     }
   ]
 }

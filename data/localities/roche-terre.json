@@ -2,11 +2,18 @@
   "slug": "roche-terre",
   "name": "ROCHE TERRE",
   "district": "rivieredurempart",
-  "generated": "2026-12-30T09:00:28.360Z",
-  "outageCount": 38,
+  "generated": "2026-12-30T10:00:42.625Z",
+  "outageCount": 39,
   "firstOutage": "2022-05-30",
-  "lastOutage": "2026-05-23",
+  "lastOutage": "2026-12-30",
   "outages": [
+    {
+      "date": "Le mercredi 30 décembre 2026 de  13:00:00 à  17:00:00",
+      "streets": "REGION ROCHE TERRE",
+      "from": "2026-12-30T09:00:00.000Z",
+      "to": "2026-12-30T13:00:00.000Z",
+      "id": "52f8870edfeb9639cfa8689b326f7de3"
+    },
     {
       "date": "Le samedi 23 mai 2026 de  14:50:00 à  19:00:00",
       "streets": "MAHATMA GANDHI ROAD -EDGARD LAURENT RD- ROYAL RD ROCHE TERRE",

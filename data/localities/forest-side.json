@@ -2,11 +2,18 @@
   "slug": "forest-side",
   "name": "FOREST SIDE",
   "district": "plainewilhems",
-  "generated": "2026-12-30T09:00:28.313Z",
-  "outageCount": 119,
+  "generated": "2026-12-30T10:00:42.540Z",
+  "outageCount": 120,
   "firstOutage": "2022-07-03",
-  "lastOutage": "2026-12-15",
+  "lastOutage": "2026-12-30",
   "outages": [
+    {
+      "date": "Le mercredi 30 décembre 2026 de  12:00:00 à  15:00:00",
+      "streets": "FOREST SIDE",
+      "from": "2026-12-30T08:00:00.000Z",
+      "to": "2026-12-30T11:00:00.000Z",
+      "id": "3c0c7d1bbc98d1025aa64bcaf48d427e"
+    },
     {
       "date": "Le mardi 15 décembre 2026 de  08:30:00 à  13:00:00",
       "streets": "Les abonnés de Forest Side, habitant dans les périmètres et rues suivante : En partie de Coriolis Road, NHDC Jacynthe, Morcellement Soobanee, Ramparsad Lane, Pelican Lane et ruelles avoisinantes.",
