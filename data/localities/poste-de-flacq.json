@@ -2,11 +2,18 @@
   "slug": "poste-de-flacq",
   "name": "POSTE DE FLACQ",
   "district": "flacq",
-  "generated": "2026-12-29T21:38:43.920Z",
-  "outageCount": 45,
+  "generated": "2026-12-30T06:00:29.179Z",
+  "outageCount": 46,
   "firstOutage": "2022-06-12",
-  "lastOutage": "2026-09-26",
+  "lastOutage": "2026-12-30",
   "outages": [
+    {
+      "date": "Le mercredi 30 décembre 2026 de  09:00:00 à  12:00:00",
+      "streets": "PROVIDENCE-ALLEE MANGUE POSTE DE FLACQ",
+      "from": "2026-12-30T05:00:00.000Z",
+      "to": "2026-12-30T08:00:00.000Z",
+      "id": "472a4d7af218496246883e22d9cd631b"
+    },
     {
       "date": "Le samedi 26 septembre 2026 de  11:15:00 à  15:30:00",
       "streets": "PART OF POSTE DE FLACQ & POINTE DE FLACQ",

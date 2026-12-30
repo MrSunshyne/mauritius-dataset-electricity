@@ -1,9 +1,19 @@
 {
   "date": "2026-12-30",
   "timezone": "Indian/Mauritius",
-  "generated": "2026-12-29T21:38:43.791Z",
-  "outageCount": 2,
+  "generated": "2026-12-30T06:00:28.988Z",
+  "outageCount": 3,
   "outages": [
+    {
+      "date": "Le mercredi 30 décembre 2026 de  09:00:00 à  12:00:00",
+      "locality": "POSTE DE FLACQ",
+      "localitySlug": "poste-de-flacq",
+      "streets": "PROVIDENCE-ALLEE MANGUE POSTE DE FLACQ",
+      "district": "flacq",
+      "from": "2026-12-30T05:00:00.000Z",
+      "to": "2026-12-30T08:00:00.000Z",
+      "id": "472a4d7af218496246883e22d9cd631b"
+    },
     {
       "date": "Le mercredi 30 décembre 2026 de  00:10:00 à  03:10:00",
       "locality": "ARSENAL",
