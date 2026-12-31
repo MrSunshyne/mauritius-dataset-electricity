@@ -2,11 +2,18 @@
   "slug": "seneville",
   "name": "SENEVILLE",
   "district": "savanne",
-  "generated": "2026-12-31T13:00:30.013Z",
-  "outageCount": 1,
+  "generated": "2026-12-31T13:37:32.045Z",
+  "outageCount": 2,
   "firstOutage": "2024-07-29",
-  "lastOutage": "2024-07-29",
+  "lastOutage": "2026-12-31",
   "outages": [
+    {
+      "date": "Le jeudi 31 décembre 2026 de  17:00:00 à  21:00:00",
+      "streets": "RIVIERE DES ANGUILLES : CAMP VACOAS DANS LES ALENTOURS TERRAIN FOOT FIVE.",
+      "from": "2026-12-31T13:00:00.000Z",
+      "to": "2026-12-31T17:00:00.000Z",
+      "id": "9f0874b146cb443f91a101ca3b9149df"
+    },
     {
       "date": "Le lundi 29 juillet 2024 de  10:00:00 à  14:00:00",
       "streets": "Water Treatment Plant et les alentours",
