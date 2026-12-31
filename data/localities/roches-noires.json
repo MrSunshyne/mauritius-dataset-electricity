@@ -2,11 +2,18 @@
   "slug": "roches-noires",
   "name": "ROCHES NOIRES",
   "district": "rivieredurempart",
-  "generated": "2026-12-30T20:28:25.121Z",
-  "outageCount": 42,
+  "generated": "2026-12-31T06:00:44.378Z",
+  "outageCount": 43,
   "firstOutage": "2022-06-03",
-  "lastOutage": "2026-11-12",
+  "lastOutage": "2026-12-31",
   "outages": [
+    {
+      "date": "Le jeudi 31 décembre 2026 de  01:20:00 à  05:20:00",
+      "streets": "PARK ROAD & SURROUNDINGS",
+      "from": "2026-12-30T21:20:00.000Z",
+      "to": "2026-12-31T01:20:00.000Z",
+      "id": "b081ca47e9817e8b7a858ae1057dd2bd"
+    },
     {
       "date": "Le jeudi 12 novembre 2026 de  09:00:00 à  15:00:00",
       "streets": "COASTAL ROAD, ROCHE NOIRES, POSTE LA FAYETTE",
