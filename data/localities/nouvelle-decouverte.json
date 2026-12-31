@@ -2,11 +2,18 @@
   "slug": "nouvelle-decouverte",
   "name": "NOUVELLE DECOUVERTE",
   "district": "moka",
-  "generated": "2026-12-31T13:37:32.011Z",
-  "outageCount": 35,
+  "generated": "2026-12-31T14:00:31.657Z",
+  "outageCount": 36,
   "firstOutage": "2022-12-13",
-  "lastOutage": "2026-11-16",
+  "lastOutage": "2026-12-31",
   "outages": [
+    {
+      "date": "Le jeudi 31 décembre 2026 de  17:45:00 à  18:30:00",
+      "streets": "CHEMIN SHIVALA ET DANS LES ENVIRONS ECOLE GOUVERNEMENT.",
+      "from": "2026-12-31T13:45:00.000Z",
+      "to": "2026-12-31T14:30:00.000Z",
+      "id": "64f42f88108ddfd8f0abcc034e88159a"
+    },
     {
       "date": "Le lundi 16 novembre 2026 de  14:45:00 à  16:00:00",
       "streets": "NOUVELLE DECOUVERTE",
