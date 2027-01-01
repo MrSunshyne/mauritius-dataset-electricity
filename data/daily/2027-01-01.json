@@ -1,9 +1,19 @@
 {
   "date": "2027-01-01",
   "timezone": "Indian/Mauritius",
-  "generated": "2027-01-01T11:00:58.923Z",
-  "outageCount": 1,
+  "generated": "2027-01-01T12:01:15.052Z",
+  "outageCount": 2,
   "outages": [
+    {
+      "date": "Le vendredi 1 janvier 2027 de  15:00:00 à  18:00:00",
+      "locality": "BAMBOUS",
+      "localitySlug": "bambous",
+      "streets": "WHOLE OF BAMBOUS VILLAGE.",
+      "district": "blackriver",
+      "from": "2027-01-01T11:00:00.000Z",
+      "to": "2027-01-01T14:00:00.000Z",
+      "id": "0024d1fe4e77414ed4ea8df79181d1ec"
+    },
     {
       "date": "Le vendredi 1 janvier 2027 de  13:55:00 à  17:00:00",
       "locality": "RICHELIEU",

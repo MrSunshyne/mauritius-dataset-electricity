@@ -2,11 +2,18 @@
   "slug": "bambous",
   "name": "BAMBOUS",
   "district": "blackriver",
-  "generated": "2027-01-01T11:00:58.966Z",
-  "outageCount": 132,
+  "generated": "2027-01-01T12:01:15.087Z",
+  "outageCount": 133,
   "firstOutage": "2022-04-12",
-  "lastOutage": "2026-12-28",
+  "lastOutage": "2027-01-01",
   "outages": [
+    {
+      "date": "Le vendredi 1 janvier 2027 de  15:00:00 à  18:00:00",
+      "streets": "WHOLE OF BAMBOUS VILLAGE.",
+      "from": "2027-01-01T11:00:00.000Z",
+      "to": "2027-01-01T14:00:00.000Z",
+      "id": "0024d1fe4e77414ed4ea8df79181d1ec"
+    },
     {
       "date": "Le lundi 28 décembre 2026 de  13:45:00 à  15:00:00",
       "streets": "NEAR SHIVALA BAMBOUS",
