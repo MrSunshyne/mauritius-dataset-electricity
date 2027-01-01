@@ -2,11 +2,18 @@
   "slug": "pereybere",
   "name": "PEREYBERE",
   "district": "rivieredurempart",
-  "generated": "2027-01-01T17:00:26.582Z",
-  "outageCount": 131,
+  "generated": "2027-01-01T21:30:06.756Z",
+  "outageCount": 132,
   "firstOutage": "2022-03-25",
-  "lastOutage": "2026-12-15",
+  "lastOutage": "2027-01-02",
   "outages": [
+    {
+      "date": "Le samedi 2 janvier 2027 de  00:22:00 à  05:00:00",
+      "streets": "LES FLAMMANTS",
+      "from": "2027-01-01T20:22:00.000Z",
+      "to": "2027-01-02T01:00:00.000Z",
+      "id": "39dd4b2fb1277181398cc46e28cea742"
+    },
     {
       "date": "Le mardi 15 décembre 2026 de  11:30:00 à  15:30:00",
       "streets": "MORC SWAN PEREYBERE AVENUE CRESCERELLE/MOUETTE BEAU MANGUIER",
