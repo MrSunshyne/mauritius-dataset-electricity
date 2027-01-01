@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
   "timezone": "Indian/Mauritius",
-  "generated": "2027-01-01T13:00:46.691Z",
-  "outageCount": 2,
+  "generated": "2027-01-01T14:00:20.724Z",
+  "outageCount": 3,
   "outages": [
     {
       "date": "Le vendredi 1 janvier 2027 de  15:00:00 à  18:00:00",
@@ -15,14 +15,24 @@
       "id": "0024d1fe4e77414ed4ea8df79181d1ec"
     },
     {
-      "date": "Le vendredi 1 janvier 2027 de  13:55:00 à  17:00:00",
+      "date": "Le vendredi 1 janvier 2027 de  13:55:00 à  19:00:00",
       "locality": "RICHELIEU",
       "localitySlug": "richelieu",
       "streets": "BEETHOVEN ST ET LES ALENTOURS.",
       "district": "plainewilhems",
       "from": "2027-01-01T09:55:00.000Z",
-      "to": "2027-01-01T13:00:00.000Z",
-      "id": "2ce2943253f0a32f44c9284d2056c810"
+      "to": "2027-01-01T15:00:00.000Z",
+      "id": "23927aa7b15de7d1070f5cd3896731ac"
+    },
+    {
+      "date": "Le vendredi 1 janvier 2027 de  17:00:00 à  18:30:00",
+      "locality": "GRAND BAY",
+      "localitySlug": "grand-bay",
+      "streets": "CHEMIN VINGT PIEDS : MORC YANELLI ET DANS LES ENVIRONS QUINCAILLERIE VINGT PIED / OASIS 1-2.",
+      "district": "rivieredurempart",
+      "from": "2027-01-01T13:00:00.000Z",
+      "to": "2027-01-01T14:30:00.000Z",
+      "id": "c57694722a6b17e5248e3a9446af421c"
     }
   ]
 }

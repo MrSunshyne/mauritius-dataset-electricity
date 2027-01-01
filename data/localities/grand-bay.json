@@ -2,11 +2,18 @@
   "slug": "grand-bay",
   "name": "GRAND BAY",
   "district": "rivieredurempart",
-  "generated": "2027-01-01T13:00:46.755Z",
-  "outageCount": 140,
+  "generated": "2027-01-01T14:00:20.787Z",
+  "outageCount": 141,
   "firstOutage": "2022-03-20",
-  "lastOutage": "2026-12-15",
+  "lastOutage": "2027-01-01",
   "outages": [
+    {
+      "date": "Le vendredi 1 janvier 2027 de  17:00:00 à  18:30:00",
+      "streets": "CHEMIN VINGT PIEDS : MORC YANELLI ET DANS LES ENVIRONS QUINCAILLERIE VINGT PIED / OASIS 1-2.",
+      "from": "2027-01-01T13:00:00.000Z",
+      "to": "2027-01-01T14:30:00.000Z",
+      "id": "c57694722a6b17e5248e3a9446af421c"
+    },
     {
       "date": "Le mardi 15 décembre 2026 de  21:00:00 à  01:00:00",
       "streets": "CAMP L-AMOUR DANS LES ENVIRONS CLUB BANANA/CHEMIN LA BONNE MARMITE.",
