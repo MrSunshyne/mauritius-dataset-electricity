@@ -2,11 +2,18 @@
   "slug": "palma",
   "name": "PALMA",
   "district": "plainewilhems",
-  "generated": "2027-01-02T14:00:23.837Z",
-  "outageCount": 71,
+  "generated": "2027-01-02T15:00:52.305Z",
+  "outageCount": 72,
   "firstOutage": "2022-04-12",
-  "lastOutage": "2026-12-18",
+  "lastOutage": "2027-01-02",
   "outages": [
+    {
+      "date": "Le samedi 2 janvier 2027 de  18:15:00 à  20:15:00",
+      "streets": "CHEMIN MACHINE AND NEARBY REGION",
+      "from": "2027-01-02T14:15:00.000Z",
+      "to": "2027-01-02T16:15:00.000Z",
+      "id": "563f7744fdffdef5faba24bb1311ca69"
+    },
     {
       "date": "Le vendredi 18 décembre 2026 de  12:30:00 à  18:00:00",
       "streets": "CHEMIN MACHINE MORC FOONDUN, DANS LES ENVIRONS BOUTIQUE DOOKHUN PALMA QUATRE BORNES",
